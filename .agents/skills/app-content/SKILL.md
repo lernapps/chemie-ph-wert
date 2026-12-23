@@ -25,7 +25,9 @@ Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaeru
 
 ## Einstiege
 
-Regel: `vorgaben:konzepte/epic/einstieg.md` (Nachtrag 4). Der erste Absatz jeder Lernseite (de und en) holt jemanden ab, der die Seite als erste öffnet: Welt (Chemielabor), Rolle („Stell dir vor, du …“), neues Ding, Frage; neue Wörter erst einführen. Erste Lernseite `indikatoren`: alle Schritte in drei bis fünf kurzen Sätzen. Folgeseiten: Ort und Rolle in ein bis zwei Sätzen, kein „Du weißt jetzt“ oder „Du kennst“ als Voraussetzung. Kein Vermutungsergebnis verraten. Bei Salzsäure und Natronlauge schaut man zu oder prüft, ohne Anleitung; Gefahrenhinweise bleiben beim Versuch. `recap`-Seiten ohne Welt und Rolle.
+Regel: `vorgaben:konzepte/epic/einstieg.md` (Nachtrag 4). Der erste Absatz jeder Lernseite (de und en) holt jemanden ab, der die Seite als erste öffnet: Welt (Chemielabor), Rolle (nur auf der ersten Lernseite „Stell dir vor, du …“), neues Ding, Frage; neue Wörter erst einführen. Erste Lernseite `indikatoren`: alle Schritte in drei bis fünf kurzen Sätzen. Folgeseiten: Ort und Rolle in ein bis zwei Sätzen, kein „Du weißt jetzt“ oder „Du kennst“ als Voraussetzung. Kein Vermutungsergebnis verraten. Bei Salzsäure und Natronlauge schaut man zu oder prüft, ohne Anleitung; Gefahrenhinweise bleiben beim Versuch. `recap`-Seiten ohne Welt und Rolle.
+
+Satzbau: ein Gedanke je Satz, höchstens etwa 15 Wörter. Ein neues Wort bekommt einen eigenen Satz, keinen Einschub zwischen Kommas oder in Klammern. Höchstens zwei neue Wörter je Einstieg. „Stell dir vor“ nur auf `indikatoren`; Folgeseiten nennen den Ort einfach („Im Labor …“). Eine im Einstieg gestrichene Erklärung kommt weiter unten dorthin, wo das Wort gebraucht wird.
 
 ## Terminology
 

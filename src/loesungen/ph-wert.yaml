@@ -12,13 +12,15 @@ blocks:
       - type: text
         text:
           de: |
-            Stell dir vor, du prüfst im Chemielabor Flüssigkeiten mit Universalindikator, einem Farbstoff, der durch seine
-            Farbe zeigt, ob eine Flüssigkeit sauer ist. In drei Gläsern wird die erste gelb, die zweite rot, die dritte
-            orange: Welche ist am sauersten?
+            Im Labor stehen heute drei Gläser mit Flüssigkeiten. Du prüfst sie mit Universalindikator.
+            Das ist ein Farbstoff. Seine Farbe zeigt, ob etwas sauer ist.
+            Die erste Flüssigkeit wird gelb, die zweite rot, die dritte orange.
+            Welche ist am sauersten?
           en: |
-            Imagine you are testing liquids in a chemistry lab with universal indicator, a dye whose colour shows whether a
-            liquid is acidic. In three glasses the first turns yellow, the second red, the third orange: which is the most
-            acidic?
+            Today there are three glasses of liquid in the lab. You test them with universal indicator.
+            This is a dye. Its colour shows whether something is acidic.
+            The first liquid turns yellow, the second red, the third orange.
+            Which is the most acidic?
       - type: single-choice
         id: vermutung-sauer
         text: { de: "Welche Flüssigkeit ist am sauersten?", en: "Which liquid is the most acidic?" }
@@ -40,10 +42,10 @@ blocks:
       - type: text
         text:
           de: |
-            Sauer und alkalisch sagen nur die Richtung. Der pH-Wert sagt auch, **wie stark**: Je weiter von 7 entfernt,
+            Alkalisch ist das Gegenstück zu sauer. Sauer und alkalisch sagen nur die Richtung. Der pH-Wert sagt auch, **wie stark**: Je weiter von 7 entfernt,
             desto saurer oder alkalischer. Schiebe den Regler. Die Farben sind **Näherungen**.
           en: |
-            Acidic and alkaline only give the direction. The pH value also says **how strongly**: the further from 7, the
+            Alkaline is the counterpart of acidic. Acidic and alkaline only give the direction. The pH value also says **how strongly**: the further from 7, the
             more acidic or alkaline. Move the slider. The colours are **approximations**.
       - type: vue-component
         component: PhSkalaAnzeige

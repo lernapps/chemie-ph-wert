@@ -85,6 +85,7 @@ Alle geöffnet am 2026-12-23. Wir übernehmen Fakten, keine Sätze. Wikipedia: C
 | Verdünnungsreihe mit Salzsäure in Zehnerschritten; nahe 7 ändert sich nichts mehr, über 7 kommt man nicht | [Fortbildung Baden-Württemberg, K. Wiese (ZSL), CC BY-SA](https://lehrerfortbildung-bw.de/u_matnatech/chemie/gym/bp2016/fb8/5_lf/3_sb/4_auto/) |
 | Starke Säuren liegen verdünnt vollständig als Ionen vor | <https://de.wikipedia.org/wiki/PH-Wert>, Abschnitt „Sehr starke Säuren“ |
 | Zuckerwasser leitet praktisch nicht, weil Zucker keine Ionen bildet (Lampe aus) | [LibreTexts, Brown u. a., 4.1 „General Properties of Aqueous Solutions“](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/04%3A_Reactions_in_Aqueous_Solution/4.01%3A_General_Properties_of_Aqueous_Solutions): Saccharose ist ein Nichtelektrolyt und leitet praktisch nicht |
+| Chlorwasserstoff ist ein Gas, seine wässrige Lösung heißt Salzsäure; Natriumhydroxid ist ein weißer Feststoff, seine wässrige Lösung heißt Natronlauge | <https://de.wikipedia.org/wiki/Chlorwasserstoff>, <https://de.wikipedia.org/wiki/Natriumhydroxid> |
 
 ## Fehlvorstellungen
 

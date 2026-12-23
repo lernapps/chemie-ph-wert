@@ -14,13 +14,14 @@ blocks:
       - type: text
         text:
           de: |
-            Stell dir vor, du prüfst im Chemielabor mit einer Lampe, ob durch Zuckerwasser, Salzsäure (eine saure
-            Lösung) und Natronlauge (eine alkalische Lösung, das Gegenstück zu sauer) Strom fließt. Was steckt in diesen
-            Flüssigkeiten?
+            Im Labor stehen drei Gläser: Zuckerwasser, Salzsäure und Natronlauge. Alle drei sehen aus wie Wasser.
+            Ein Prüfgerät mit einer Lampe hilft weiter. Fließt Strom durch die Flüssigkeit, leuchtet die Lampe.
+            Was steckt in den Gläsern?
           en: |
-            Imagine you are in a chemistry lab, using a lamp to test whether a current flows through sugar water,
-            hydrochloric acid (an acidic solution) and sodium hydroxide solution (an alkaline solution, the counterpart
-            of acidic). What is in these liquids?
+            In the lab there are three glasses: sugar water, hydrochloric acid and sodium hydroxide solution.
+            All three look like water. A tester with a lamp helps.
+            If a current flows through the liquid, the lamp lights up.
+            What is in the glasses?
       - type: single-choice
         id: vermutung-lampe
         text:
@@ -61,7 +62,7 @@ blocks:
           texte:
             bild:
               {
-                de: "Ein Becherglas mit Leitfähigkeitsprüfer. Was man sieht, steht im Satz darunter.",
+                de: "Ein Becherglas mit Prüfgerät für Strom. Was man sieht, steht im Satz darunter.",
                 en: "A beaker with a conductivity tester. The sentence below says what you see.",
               }
             ebene: { de: Stoff, en: Substance }
@@ -74,7 +75,7 @@ blocks:
           schritte:
             - satz:
                 {
-                  de: "Im Glas ist Zuckerwasser. Der Prüfer mit der Lampe taucht ein, die Lampe bleibt aus.",
+                  de: "Im Glas ist Zuckerwasser. Das Prüfgerät mit der Lampe taucht ein, die Lampe bleibt aus.",
                   en: "The glass holds sugar water. The tester with the lamp dips in and the lamp stays off.",
                 }
               inhalt: { fluessig: 0.7, farbe: farblos }
@@ -105,11 +106,15 @@ blocks:
       - type: text
         text:
           de: |
+            Salzsäure ist eine saure Lösung. Natronlauge ist eine alkalische Lösung. Alkalisch ist das Gegenstück zu sauer.
+
             Strom fließt durch eine Lösung, wenn geladene Teilchen darin wandern. Salzsäure und Natronlauge enthalten also viele **Ionen**,
             Zuckerwasser fast keine. Im Teilchenbild sähe es fast wie reines Wasser aus, nur mit Zucker-Molekülen
             dazwischen. Schalte zwischen Salzsäure, reinem Wasser und Natronlauge um: Welche Ionen siehst du, und von welchem
             mehr? Das Bild ist kein Maßstab.
           en: |
+            Hydrochloric acid is an acidic solution. Sodium hydroxide solution is an alkaline solution. Alkaline is the counterpart of acidic.
+
             A current flows through a solution when charged particles move in it. So hydrochloric acid and sodium hydroxide solution
             contain many **ions**, sugar water hardly any. In a particle picture it would look almost like pure water, just with sugar molecules
             in between. Switch between hydrochloric acid, pure water and sodium hydroxide solution: which ions do you see,
@@ -244,9 +249,13 @@ blocks:
       - type: text
         text:
           de: |
-            Als Formel: Aus Chlorwasserstoff (HCl) und Wasser entstehen Ionen. Im Feststoff Natriumhydroxid (NaOH) stecken schon Ionen; im Wasser trennen sie sich.
+            Chlorwasserstoff (HCl) ist ein Gas. Als Formel: Aus HCl und Wasser entstehen Ionen. So bildet sich Salzsäure.
+
+            Natriumhydroxid (NaOH) ist ein weißer Feststoff. Darin stecken schon Ionen. Im Wasser trennen sie sich. So entsteht Natronlauge.
           en: |
-            As a formula: hydrogen chloride (HCl) and water form ions. Solid sodium hydroxide (NaOH) already consists of ions; in water they separate.
+            Hydrogen chloride (HCl) is a gas. As a formula: HCl and water form ions. This gives hydrochloric acid.
+
+            Sodium hydroxide (NaOH) is a white solid. It already consists of ions. In water they separate. This gives sodium hydroxide solution.
       - type: formula
         formula: '\ce{HCl + H2O -> H3O+ + Cl-}'
       - type: formula
