@@ -202,3 +202,5 @@ Die Befunde oben beschreiben den Stand vor den Änderungen. Die behobenen Stelle
 Die Mängel der Vorlage (Kennungen in der Wiederholung, Wortumbruch beim Ordnen, Knopf „Lösung“) bleiben.
 
 Nachprüfung 4cacece: Funde 1–7 erledigt. Die kleinen Punkte daraus sind behoben (`verduennen`: Rechenweg in `explanation`, Reihenfolge und Begründungen in `beide-verduennen`, `zehnfach` en, Versuch Schritt 3).
+
+Fund 8 nachträglich behoben (de, en): Die Vermutungen auf `ph-wert` und `ionen` sind jetzt Auswahlaufgaben wie `wohin`, mit Rückmeldungen als Fragen, die das Ergebnis nicht nennen. Das „Richtig“ bzw. die Markierung der Plattform bei der Antwort bleibt wie bei `wohin`; nicht im Browser geprüft. Dazu `beide-verduennen` (en): „diluted to 1000 times the volume“.

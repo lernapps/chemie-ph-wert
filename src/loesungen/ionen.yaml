@@ -22,19 +22,37 @@ blocks:
             current flows through the liquid. You test sugar water, hydrochloric acid (hydrogen chloride in water) and
             sodium hydroxide solution (sodium hydroxide in water). Alkaline solutions like sodium hydroxide solution are
             also called alkalis. Predict first.
-      - type: self-test
-        question:
+      - type: single-choice
+        id: vermutung-lampe
+        text:
           { de: "Bei welcher Flüssigkeit leuchtet die Lampe nicht?", en: "For which liquid does the lamp stay dark?" }
         options:
           - text: { de: "Zuckerwasser", en: "sugar water" }
             correct: true
-            info: { de: "Prüfe deine Vermutung im Versuch.", en: "Check your guess in the experiment." }
+            info:
+              {
+                de: "Was macht die Lampe bei Zuckerwasser? Prüfe das im Versuch.",
+                en: "What does the lamp do in sugar water? Check in the experiment.",
+              }
           - text: { de: "Salzsäure", en: "hydrochloric acid" }
             correct: false
-            info: { de: "Sieh dir im Versuch die Lampe an.", en: "Watch the lamp in the experiment." }
+            info:
+              {
+                de: "Was macht die Lampe bei Salzsäure? Prüfe das im Versuch.",
+                en: "What does the lamp do in hydrochloric acid? Check in the experiment.",
+              }
           - text: { de: "Natronlauge", en: "sodium hydroxide solution" }
             correct: false
-            info: { de: "Sieh dir im Versuch die Lampe an.", en: "Watch the lamp in the experiment." }
+            info:
+              {
+                de: "Was macht die Lampe bei Natronlauge? Prüfe das im Versuch.",
+                en: "What does the lamp do in sodium hydroxide solution? Check in the experiment.",
+              }
+        explanation:
+          {
+            de: "Sieh im Versuch nach, wann die Lampe leuchtet.",
+            en: "Watch in the experiment when the lamp lights up.",
+          }
       - type: vue-component
         component: VersuchAnzeige
         props:

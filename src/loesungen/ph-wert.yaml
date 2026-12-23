@@ -13,34 +13,24 @@ blocks:
         text:
           de: |
             Drei Gläser mit Universalindikator: Die erste Flüssigkeit ist gelb, die zweite rot, die dritte orange. Welche ist
-            am sauersten? Vermute, bevor du den Regler bewegst.
+            am sauersten?
           en: |
             Three glasses with universal indicator: the first liquid is yellow, the second red, the third orange. Which is the
-            most acidic? Predict before you move the slider.
-      - type: self-test
-        question: { de: "Welche Flüssigkeit ist am sauersten?", en: "Which liquid is the most acidic?" }
+            most acidic?
+      - type: single-choice
+        id: vermutung-sauer
+        text: { de: "Welche Flüssigkeit ist am sauersten?", en: "Which liquid is the most acidic?" }
         options:
           - text: { de: "die gelbe", en: "the yellow one" }
             correct: false
-            info:
-              {
-                de: "Schiebe im Abschnitt „So erklärst du es“ den Regler: Bei welchem pH-Wert wird es gelb?",
-                en: "In the section “How to explain it”, move the slider: at which pH does it turn yellow?",
-              }
+            info: { de: "Bei welchem pH-Wert wird es gelb?", en: "At which pH does it turn yellow?" }
           - text: { de: "die rote", en: "the red one" }
             correct: true
-            info:
-              {
-                de: "Rot steht am Regler ganz bei den kleinen pH-Werten.",
-                en: "On the slider red sits at the small pH values.",
-              }
+            info: { de: "Wo liegt Rot am Regler?", en: "Where is red on the slider?" }
           - text: { de: "die orange", en: "the orange one" }
             correct: false
-            info:
-              {
-                de: "Vergleiche, wo Orange und wo Rot am Regler liegen.",
-                en: "Compare where orange and red are on the slider.",
-              }
+            info: { de: "Welche Farbe ist weiter von 7 entfernt?", en: "Which colour is further from 7?" }
+        explanation: { de: "Vergleiche am Regler.", en: "Compare on the slider." }
   - type: section
     id: erklaerung
     title: { de: So erklärst du es, en: How to explain it }
