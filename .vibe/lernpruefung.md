@@ -200,3 +200,5 @@ Die Befunde oben beschreiben den Stand vor den Änderungen. Die behobenen Stelle
 | 17 | `zehnfach`: Rückmeldung für „Zahl der Durchgänge“. `wie-viel-weniger` entfällt. |
 
 Die Mängel der Vorlage (Kennungen in der Wiederholung, Wortumbruch beim Ordnen, Knopf „Lösung“) bleiben.
+
+Nachprüfung 4cacece: Funde 1–7 erledigt. Die kleinen Punkte daraus sind behoben (`verduennen`: Rechenweg in `explanation`, Reihenfolge und Begründungen in `beide-verduennen`, `zehnfach` en, Versuch Schritt 3).

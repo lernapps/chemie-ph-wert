@@ -90,8 +90,8 @@ blocks:
               stand: {}
             - satz:
                 {
-                  de: "Glas 3: aus Glas 2, noch einmal auf das 10 000-Fache verdünnt, pH etwa 7. Die Flüssigkeit ist grün.",
-                  en: "Glass 3: from glass 2, diluted 10,000 times again, pH about 7. The liquid is green.",
+                  de: "Glas 3: aus Glas 2, noch einmal auf das 10 000-Fache verdünnt, pH knapp unter 7. Die Flüssigkeit ist grün.",
+                  en: "Glass 3: from glass 2, diluted 10,000 times again, pH just below 7. The liquid is green.",
                 }
               inhalt: { fluessig: 0.7, farbe: gruen }
               stand: {}
@@ -287,7 +287,7 @@ blocks:
         task:
           text:
             de: "{{s.name}} hat pH {{s.ph}}. Du verdünnst sie {{k}}-mal nacheinander auf das Zehnfache. Welchen pH-Wert hat die Lösung dann?"
-            en: "{{s.name}} has pH {{s.ph}}. You dilute it tenfold, {{k}} time(s) in a row. What is the pH value of the solution then?"
+            en: "{{s.name}} has pH {{s.ph}}. You dilute it. Number of tenfold dilutions in a row: {{k}}. What is the pH value of the solution then?"
         answer: { value: "s.ph + s.richtung * k", compare: { number: { format: integer } } }
         mistakes:
           - value: "s.ph - s.richtung * k"
@@ -358,7 +358,11 @@ blocks:
             correct: false
             info:
               { de: "Was macht ein einziger Schritt mit den Ionen?", en: "What does one single step do to the ions?" }
-        explanation: { de: "Rechne mit pH-Schritten, nicht mit der Farbe.", en: "Count pH steps, not colours." }
+        explanation:
+          {
+            de: "pH 10 → 9 → 8: zweimal ein Zehntel, noch über 7.",
+            en: "pH 10 → 9 → 8: a tenth twice over, still above 7.",
+          }
       - type: single-choice
         id: beide-verduennen
         text:
@@ -369,44 +373,48 @@ blocks:
         options:
           - text:
               {
-                de: "Die Natronlauge, denn ihr pH-Wert war größer und kann deshalb weiter sinken.",
-                en: "The sodium hydroxide solution, because its pH value was larger and so can fall further.",
+                de: "Die Natronlauge, denn sie landet bei pH 10, die Salzsäure nur bei pH 5.",
+                en: "The sodium hydroxide solution, because it ends up at pH 10, the hydrochloric acid only at pH 5.",
               }
             correct: false
             info:
               {
-                de: "Beide machen gleich viele Schritte. Wo startet jede, und wo landet sie?",
-                en: "Both take the same number of steps. Where does each start, and where does it end up?",
+                de: "Nicht die größere Zahl zählt. Wie weit ist jede von 7 entfernt?",
+                en: "The larger number is not what counts. How far is each from 7?",
               }
           - text:
               {
-                de: "Beide gleich nah, denn beide wurden gleich stark verdünnt.",
-                en: "Both equally close, because both were diluted by the same amount.",
-              }
-            correct: false
-            info:
-              {
-                de: "Gleich viele Schritte, aber sie starten nicht gleich weit von 7 entfernt.",
-                en: "The same number of steps, but they do not start equally far from 7.",
-              }
-          - text:
-              {
-                de: "Die Salzsäure, denn sie startet näher an 7 und macht gleich viele Schritte.",
-                en: "The hydrochloric acid, because it starts closer to 7 and takes the same number of steps.",
+                de: "Die Salzsäure, denn sie landet bei pH 5, die Natronlauge bei pH 10.",
+                en: "The hydrochloric acid, because it ends up at pH 5, the sodium hydroxide solution at pH 10.",
               }
             correct: true
             info: { de: "Start, Schritte und Richtung passen.", en: "Start, steps and direction fit." }
           - text:
               {
-                de: "Die Salzsäure, denn ihr neuer pH-Wert ist die kleinere Zahl.",
-                en: "The hydrochloric acid, because its new pH value is the smaller number.",
+                de: "Beide gleich nah, denn beide landen nach der starken Verdünnung bei pH 7.",
+                en: "Both equally close, because after so much dilution both end up at pH 7.",
               }
             correct: false
-            info: { de: "Zähle für beide den Abstand zu 7.", en: "Count the distance from 7 for both." }
+            info:
+              {
+                de: "Jedes Verdünnen auf das Zehnfache ist ein Schritt. Wie viele sind es bei 1000?",
+                en: "Each tenfold dilution is one step. How many steps does 1000 make?",
+              }
+          - text:
+              {
+                de: "Die Salzsäure, denn sie landet bei pH 5, und 5 ist kleiner als 10.",
+                en: "The hydrochloric acid, because it ends up at pH 5, and 5 is smaller than 10.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die kleinere Zahl sagt nichts über die Nähe zu 7. Zähle für beide den Abstand.",
+                en: "A smaller number says nothing about closeness to 7. Count the distance for both.",
+              }
         explanation:
           {
-            de: "Erst die Schritte zur 7, dann die Abstände vergleichen.",
-            en: "First the steps towards 7, then compare distances.",
+            de: "Salzsäure 2 → 5, Abstand 2; Natronlauge 13 → 10, Abstand 3.",
+            en: "Hydrochloric acid 2 → 5, distance 2; sodium hydroxide solution 13 → 10, distance 3.",
           }
       - type: text
         text:
