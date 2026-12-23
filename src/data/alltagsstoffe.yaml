@@ -1,0 +1,21 @@
+# Weitere Marken auf der pH-Skala (C-05); Quelle wie haushaltsstoffe.yaml, docs/quellen.md.
+- name: { de: Magensäure, en: Gastric acid }
+  von: 1
+  bis: 1.5
+  quelle: { de: "Wikipedia, pH-Wert", en: "German Wikipedia: pH value" }
+  url: { de: "https://de.wikipedia.org/wiki/PH-Wert", en: "https://de.wikipedia.org/wiki/PH-Wert" }
+- name: { de: Essig, en: Vinegar }
+  von: 2.5
+  bis: 2.5
+  quelle: { de: "Wikipedia, pH-Wert", en: "German Wikipedia: pH value" }
+  url: { de: "https://de.wikipedia.org/wiki/PH-Wert", en: "https://de.wikipedia.org/wiki/PH-Wert" }
+- name: { de: Milch, en: Milk }
+  von: 6.5
+  bis: 6.5
+  quelle: { de: "Wikipedia, pH-Wert", en: "German Wikipedia: pH value" }
+  url: { de: "https://de.wikipedia.org/wiki/PH-Wert", en: "https://de.wikipedia.org/wiki/PH-Wert" }
+- name: { de: Seifenlauge, en: Soapy water }
+  von: 9
+  bis: 10
+  quelle: { de: "Wikipedia, pH-Wert", en: "German Wikipedia: pH value" }
+  url: { de: "https://de.wikipedia.org/wiki/PH-Wert", en: "https://de.wikipedia.org/wiki/PH-Wert" }

@@ -48,6 +48,7 @@ Gelb brauchen stark alkalische Lösungen. Seiten sollten sie nicht für Haushalt
 | Magensäure (nüchterner Magen) | 1,0 bis 1,5 | <https://de.wikipedia.org/wiki/PH-Wert>, Beispieltabelle |
 | Essig | 2,5 | ebenda |
 | Milch | 6,5 | ebenda |
+| Apfelsaft 3,5, Kaffee 5, Tee 5,5, Regen 5,6, saure Milch 4,5, Mineralwasser 6, Blut 7,4, Pankreassaft 8,3, Haushaltsammoniak 11,5, Bleichmittel 12,5 | wie links | <https://de.wikipedia.org/wiki/PH-Wert>, Beispieltabelle (`src/data/loesungen.yaml`) |
 | Leitungswasser | 6,5 bis 9,5 | <https://www.gesetze-im-internet.de/trinkwv_2023/anlage_3.html>: „≥ 6,5 und ≤ 9,5“ (Grenzwerte, keine Messung) |
 
 Die Seiten zu pH-Wert und Trinkwasserverordnung wurden über ein Abrufwerkzeug gelesen, das Auszüge zurückgibt. Magensäure, Essig und Milch: Wikitext der Seite pH-Wert direkt abgerufen (2026-12-23).
