@@ -43,10 +43,11 @@ Acidic solutions contain oxonium ions, alkaline ones hydroxide ions.
 
 ### What you see
 
-You now know **how** acidic a solution is, but not what is in it. A tester helps: its lamp lights up when a
-current flows through the liquid. You test sugar water, hydrochloric acid (hydrogen chloride in water) and
-sodium hydroxide solution (sodium hydroxide in water). Alkaline solutions like sodium hydroxide solution are
-also called alkalis. Predict first.
+Imagine you are examining solutions in a chemistry lab, that is, liquids with substances dissolved in them. You
+can test whether a solution is acidic, but what is in it? A small device helps, the tester: its lamp lights up
+when a current flows through the liquid. You test sugar water, hydrochloric acid (hydrogen chloride in water) and
+sodium hydroxide solution (sodium hydroxide in water). Sodium hydroxide solution is alkaline, the counterpart of
+acidic; such solutions are also called alkalis. Predict first.
 
 - Exercise `vermutung-lampe` (below)
 

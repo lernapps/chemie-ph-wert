@@ -43,8 +43,9 @@ Use the pH value to compare how acidic or alkaline solutions are.
 
 ### Predict first
 
-Three glasses with universal indicator: the first liquid is yellow, the second red, the third orange. Which is the
-most acidic?
+Imagine you are testing liquids in a chemistry lab with universal indicator, a dye whose colour shows whether a
+liquid is acidic. In three glasses the first turns yellow, the second red, the third orange: which is the most
+acidic?
 
 - Exercise `vermutung-sauer` (below)
 

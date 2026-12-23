@@ -43,8 +43,9 @@ Mit dem pH-Wert vergleichen, wie sauer oder alkalisch Lösungen sind.
 
 ### Vermute zuerst
 
-Drei Gläser mit Universalindikator: Die erste Flüssigkeit ist gelb, die zweite rot, die dritte orange. Welche ist
-am sauersten?
+Stell dir vor, du prüfst im Chemielabor Flüssigkeiten mit Universalindikator, einem Farbstoff, der durch seine
+Farbe zeigt, ob eine Flüssigkeit sauer ist. In drei Gläsern wird die erste gelb, die zweite rot, die dritte
+orange: Welche ist am sauersten?
 
 - Aufgabe `vermutung-sauer` (unten)
 

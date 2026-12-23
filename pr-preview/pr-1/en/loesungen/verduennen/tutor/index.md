@@ -43,8 +43,9 @@ What happens to the pH value when you dilute acidic or alkaline solutions.
 
 ### What you see
 
-You know the ions in hydrochloric acid. Now water is added. Predict first, then watch. The acid is diluted with
-freshly boiled distilled water.
+Imagine you are watching in a chemistry lab: hydrochloric acid, an acidic solution with charged particles called
+oxonium ions H₃O⁺, is diluted with water. What happens to its pH value, the number for how acidic it is? Predict
+first, then watch. The acid is diluted with freshly boiled distilled water.
 
 - Exercise `wohin` (below)
 

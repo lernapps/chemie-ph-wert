@@ -43,9 +43,11 @@ Saure Lösungen enthalten Oxonium-Ionen, alkalische Hydroxid-Ionen.
 
 ### Das siehst du
 
-Du weißt jetzt, **wie** sauer eine Lösung ist, aber nicht, was in ihr steckt. Ein Prüfer hilft: Seine Lampe leuchtet, wenn
-durch die Flüssigkeit Strom fließt. Geprüft werden Zuckerwasser, Salzsäure (Chlorwasserstoff in Wasser) und
-Natronlauge (Natriumhydroxid in Wasser). Alkalische Lösungen wie Natronlauge heißen auch Laugen. Vermute zuerst.
+Stell dir vor, du untersuchst im Chemielabor Lösungen, also Flüssigkeiten mit gelösten Stoffen. Du kannst prüfen,
+ob eine Lösung sauer ist, aber was steckt in ihr? Dabei hilft ein kleines Gerät, der Prüfer: Seine Lampe leuchtet,
+wenn durch die Flüssigkeit Strom fließt. Geprüft werden Zuckerwasser, Salzsäure (Chlorwasserstoff in Wasser) und
+Natronlauge (Natriumhydroxid in Wasser). Natronlauge ist alkalisch, das Gegenstück zu sauer; solche Lösungen
+heißen auch Laugen. Vermute zuerst.
 
 - Aufgabe `vermutung-lampe` (unten)
 

@@ -43,9 +43,9 @@ Use indicators to tell whether a solution is acidic, neutral or alkaline.
 
 ### What you see
 
-Three bottles without a label: A, B and C. They contain lemon juice, tap water and soapy water (water
-with soap). In the lab you never taste anything. So a dye helps, the **universal indicator**. First
-describe only what you see.
+Chemistry often happens in a laboratory. Imagine you work in one and find three bottles without a label: A, B
+and C. They contain lemon juice, tap water and soapy water (water with soap), but which is which? In the lab you
+never taste anything, so a dye helps you, the **universal indicator**. First describe only what you see.
 
 Interactive: Experiment with safety goggles. With universal indicator the liquid from bottle A turns blue, the one from B red (slightly yellow before) and the one from C green.
 

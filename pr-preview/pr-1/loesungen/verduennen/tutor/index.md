@@ -43,8 +43,9 @@ Was mit dem pH-Wert passiert, wenn du saure oder alkalische Lösungen verdünnst
 
 ### Das siehst du
 
-Du kennst die Ionen in Salzsäure. Jetzt kommt Wasser dazu. Vermute zuerst, sieh dann zu. Verdünnt wird mit
-frisch abgekochtem destilliertem Wasser.
+Stell dir vor, du schaust im Chemielabor zu: Salzsäure, eine saure Lösung mit geladenen Teilchen, den
+Oxonium-Ionen H₃O⁺, wird mit Wasser verdünnt. Was passiert dabei mit ihrem pH-Wert, der Zahl dafür, wie sauer
+sie ist? Vermute zuerst, sieh dann zu. Verdünnt wird mit frisch abgekochtem destilliertem Wasser.
 
 - Aufgabe `wohin` (unten)
 
