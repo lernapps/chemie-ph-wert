@@ -149,7 +149,7 @@ Nr. | s.name | s.ph | k | Lösung | F1 | F2 | F3
   - ✓ In gleich viel Lösung ist noch ein Hundertstel der Hydroxid-Ionen, und sie überwiegen weiterhin. – Zweimal ein Zehntel, und noch alkalisch.
   - ✗ In gleich viel Lösung ist noch die Hälfte der Hydroxid-Ionen, denn du hast zweimal verdünnt. – Was macht ein einziger Schritt mit den Ionen?
 - Lösung: In gleich viel Lösung ist noch ein Hundertstel der Hydroxid-Ionen, und sie überwiegen weiterhin.
-- Erklärung: Rechne mit pH-Schritten, nicht mit der Farbe.
+- Erklärung: pH 10 → 9 → 8: zweimal ein Zehntel, noch über 7.
 - Link: [../?via=tutor#blau-bleibt](../?via=tutor#blau-bleibt)
 
 ### Aufgabe beide-verduennen
@@ -157,10 +157,10 @@ Nr. | s.name | s.ph | k | Lösung | F1 | F2 | F3
 - Aufgabe: Salzsäure mit pH 2 und Natronlauge mit pH 13 werden beide auf das 1000-Fache verdünnt. Welche ist danach näher an neutral, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Natronlauge, denn ihr pH-Wert war größer und kann deshalb weiter sinken. – Beide machen gleich viele Schritte. Wo startet jede, und wo landet sie?
-  - ✗ Beide gleich nah, denn beide wurden gleich stark verdünnt. – Gleich viele Schritte, aber sie starten nicht gleich weit von 7 entfernt.
-  - ✓ Die Salzsäure, denn sie startet näher an 7 und macht gleich viele Schritte. – Start, Schritte und Richtung passen.
-  - ✗ Die Salzsäure, denn ihr neuer pH-Wert ist die kleinere Zahl. – Zähle für beide den Abstand zu 7.
-- Lösung: Die Salzsäure, denn sie startet näher an 7 und macht gleich viele Schritte.
-- Erklärung: Erst die Schritte zur 7, dann die Abstände vergleichen.
+  - ✗ Die Natronlauge, denn sie landet bei pH 10, die Salzsäure nur bei pH 5. – Nicht die größere Zahl zählt. Wie weit ist jede von 7 entfernt?
+  - ✓ Die Salzsäure, denn sie landet bei pH 5, die Natronlauge bei pH 10. – Start, Schritte und Richtung passen.
+  - ✗ Beide gleich nah, denn beide landen nach der starken Verdünnung bei pH 7. – Jedes Verdünnen auf das Zehnfache ist ein Schritt. Wie viele sind es bei 1000?
+  - ✗ Die Salzsäure, denn sie landet bei pH 5, und 5 ist kleiner als 10. – Die kleinere Zahl sagt nichts über die Nähe zu 7. Zähle für beide den Abstand.
+- Lösung: Die Salzsäure, denn sie landet bei pH 5, die Natronlauge bei pH 10.
+- Erklärung: Salzsäure 2 → 5, Abstand 2; Natronlauge 13 → 10, Abstand 3.
 - Link: [../?via=tutor#beide-verduennen](../?via=tutor#beide-verduennen)

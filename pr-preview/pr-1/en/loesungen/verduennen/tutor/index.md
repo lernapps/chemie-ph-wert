@@ -104,7 +104,7 @@ Looking back: the colour shows the state, the pH value says how strongly, and th
 
 ### Exercise zehnfach
 
-- Task: „{s.name} has pH {s.ph}. You dilute it tenfold, {k} time(s) in a row. What is the pH value of the solution then?“
+- Task: „{s.name} has pH {s.ph}. You dilute it. Number of tenfold dilutions in a row: {k}. What is the pH value of the solution then?“
 - Answer format: type a number
 - The app's hint: „Diluting tenfold is one pH step. Think about which direction 7 is in.“
 - Steps of the solution:
@@ -148,7 +148,7 @@ No. | s.name | s.ph | k | Solution | F1 | F2 | F3
   - ✓ The same amount of solution holds a hundredth of the hydroxide ions, and they still predominate. – A tenth twice over, and still alkaline.
   - ✗ The same amount of solution holds half of the hydroxide ions, because you diluted twice. – What does one single step do to the ions?
 - Solution: The same amount of solution holds a hundredth of the hydroxide ions, and they still predominate.
-- Explanation: Count pH steps, not colours.
+- Explanation: pH 10 → 9 → 8: a tenth twice over, still above 7.
 - Link: [../?via=tutor#blau-bleibt](../?via=tutor#blau-bleibt)
 
 ### Exercise beide-verduennen
@@ -156,10 +156,10 @@ No. | s.name | s.ph | k | Solution | F1 | F2 | F3
 - Task: Hydrochloric acid with pH 2 and sodium hydroxide solution with pH 13 are both diluted 1000 times. Which is closer to neutral afterwards, and why?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The sodium hydroxide solution, because its pH value was larger and so can fall further. – Both take the same number of steps. Where does each start, and where does it end up?
-  - ✗ Both equally close, because both were diluted by the same amount. – The same number of steps, but they do not start equally far from 7.
-  - ✓ The hydrochloric acid, because it starts closer to 7 and takes the same number of steps. – Start, steps and direction fit.
-  - ✗ The hydrochloric acid, because its new pH value is the smaller number. – Count the distance from 7 for both.
-- Solution: The hydrochloric acid, because it starts closer to 7 and takes the same number of steps.
-- Explanation: First the steps towards 7, then compare distances.
+  - ✗ The sodium hydroxide solution, because it ends up at pH 10, the hydrochloric acid only at pH 5. – The larger number is not what counts. How far is each from 7?
+  - ✓ The hydrochloric acid, because it ends up at pH 5, the sodium hydroxide solution at pH 10. – Start, steps and direction fit.
+  - ✗ Both equally close, because after so much dilution both end up at pH 7. – Each tenfold dilution is one step. How many steps does 1000 make?
+  - ✗ The hydrochloric acid, because it ends up at pH 5, and 5 is smaller than 10. – A smaller number says nothing about closeness to 7. Count the distance for both.
+- Solution: The hydrochloric acid, because it ends up at pH 5, the sodium hydroxide solution at pH 10.
+- Explanation: Hydrochloric acid 2 → 5, distance 2; sodium hydroxide solution 13 → 10, distance 3.
 - Link: [../?via=tutor#beide-verduennen](../?via=tutor#beide-verduennen)
