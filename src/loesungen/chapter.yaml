@@ -4,3 +4,16 @@ summary:
   de: Flaschen ohne Etikett kannst du mit Farbe, Zahl und Teilchen einordnen.
   en: You can sort unlabelled bottles with colour, number and particles.
 pages: [das-brauchst-du, indikatoren, ph-wert, ionen, verduennen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /loesungen/indikatoren/#farbe-zuordnen
+        - /loesungen/indikatoren/#zwei-indikatoren
+        - /loesungen/ph-wert/#welche-naeher
+    - exercises:
+        - /loesungen/ph-wert/#hoher-ph
+        - /loesungen/ionen/#teilchen-zuordnen
+        - /loesungen/ionen/#salzsaeure-inhalt
+    - exercises:
+        - /loesungen/verduennen/#zehnfach
+        - /loesungen/verduennen/#wie-viel-weniger
