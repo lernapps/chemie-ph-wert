@@ -1,4 +1,4 @@
-# Lernendenprüfung Musterseite `indikatoren` (Klasse 9/10, 2026-12-23)
+# Lernendenprüfung Musterseite `indikatoren` (2026-12-23)
 
 Stand 638d4f2, gebaut, Vorschau, Chromium 360 und 1280 px, de und en. Versuch durchgeklickt, Regler auf mehrere Werte
 (inkl. 0 und 14), Aufgaben richtig, falsch, naiv, unvollständig. Kein Code geändert. Nicht geprüft: Dunkelmodus, KI-Tutor,

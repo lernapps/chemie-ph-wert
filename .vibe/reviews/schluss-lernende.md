@@ -1,4 +1,4 @@
-# Schlussprüfung Lernende, ganze App (Klasse 9/10, 2026-12-23)
+# Schlussprüfung Lernende, ganze App (2026-12-23)
 
 Stand 3c5737d, eigener Build, Vorschau auf Port 4291, Chromium. Alle Seiten in de und en, 360 und 1280 px, hell und
 dunkel aufgenommen. Übungen in de und en richtig, falsch und naiv gelöst, Versuche durchgeklickt, Regler, Teilchenbilder,
