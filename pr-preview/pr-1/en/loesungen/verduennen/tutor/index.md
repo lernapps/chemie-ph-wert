@@ -43,7 +43,7 @@ What happens to the pH value when you dilute acidic or alkaline solutions.
 
 ### What you see
 
-You know the ions in hydrochloric acid. Now water is added. Guess first, then watch. The acid is diluted with
+You know the ions in hydrochloric acid. Now water is added. Predict first, then watch. The acid is diluted with
 freshly boiled distilled water.
 
 - Exercise `wohin` (below)
@@ -52,21 +52,28 @@ Interactive: Experiment with safety goggles. Hydrochloric acid with pH 2 is red 
 
 ### How to explain it
 
-- **dilute**: To mix a solution with more water. Diluting ten times means: at the end there is ten times as much solution.
+- **dilute**: To mix a solution with more water. Diluting tenfold means: at the end there is ten times as much solution.
 
 **Remember: Safety**
 
-When diluting concentrated acids or alkaline solutions: the water goes into the container first, then you
+When diluting acids or alkalis that are not yet diluted: the water goes into the container first, then you
 pour the acid or alkaline solution into it, never the other way round.
 
 Interactive: Before diluting: The section holds 4 oxonium ions and 4 chloride ions between water molecules. After diluting: A section of the same size now holds only 1 ion of each kind, the rest is water. The picture shows a dilution to four times the amount, not ten times.
 
-The ions do not disappear, they spread over more solution. One **pH step** up means: ten times fewer oxonium ions in the same
-amount of solution. One step down means ten times as many. The hydroxide ions change the opposite way. So the
-ratio of the two changes a hundredfold per step.
+The ions do not disappear, they spread over more solution. One **pH step** up means: the same amount of solution
+holds only a tenth of the oxonium ions. One step down means ten times as many. The hydroxide ions change the
+opposite way. So the ratio of the two changes a hundredfold per step.
 
-With strong acids like hydrochloric acid the pH therefore rises by 1 when you dilute ten times. Close to 7, however, the ions
-of water count too: you never get above 7. Alkaline solutions like sodium hydroxide solution approach 7 from above in the same way.
+With hydrochloric acid the pH value therefore rises by 1 when you dilute it tenfold. Close to 7, however, the
+ions of water count too: you never get above 7. Sodium hydroxide solution approaches 7 from above in the same way.
+
+**Remember: Example: working through the experiment**
+
+**Glass 2:** 10,000 = 10 · 10 · 10 · 10, so four steps: pH 2 → 3 → 4 → 5 → 6.
+
+**Glass 3:** Four more steps would give pH 10. That is impossible, because close to 7 the ions of water
+count too: the solution stays just below 7.
 
 Interactive: At pH 7 oxonium and hydroxide ions are equal in number. Each step down, oxonium ions predominate more; each step up, hydroxide ions. The colours are approximations.
 
@@ -76,9 +83,9 @@ Move the slider and read the sentence about the ions. The colours are **approxim
 
 - Exercise `zehnfach` (below)
 
-- Exercise `wie-viel-weniger` (below)
+- Exercise `blau-bleibt` (below)
 
-- Exercise `sehr-oft` (below)
+- Exercise `beide-verduennen` (below)
 
 Looking back: the colour shows the state, the pH value says how strongly, and the ions explain both.
 
@@ -97,60 +104,62 @@ Looking back: the colour shows the state, the pH value says how strongly, and th
 
 ### Exercise zehnfach
 
-- Task: „{s.name} has pH {s.ph}. You dilute it tenfold, then again, and so on. Number of rounds: {k}. What is the pH value of the solution then?“
+- Task: „{s.name} has pH {s.ph}. You dilute it tenfold, {k} time(s) in a row. What is the pH value of the solution then?“
 - Answer format: type a number
-- The app's hint: „Diluting ten times is one pH step. Think about which direction 7 is in.“
+- The app's hint: „Diluting tenfold is one pH step. Think about which direction 7 is in.“
 - Steps of the solution:
   - Each round is one pH step towards 7. Start at pH {s.ph}, number of steps: {k}.
 - Typical mistakes and what the app says:
   - F1: „Wrong direction: diluting moves the pH value towards 7, not away from it.“
   - F2: „With more water there are fewer ions in the same amount of solution, so the pH value changes.“
+  - F3: „That is the number of rounds, not the pH value. Where does the solution start?“
 - Link to number n: `../?zehnfach=n&via=tutor#zehnfach`
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there.
 
 ```
-No. | s.name | s.ph | k | Solution | F1 | F2
-1 | Hydrochloric acid | 1 | 1 | 2 | 0 | 1
-2 | Sodium hydroxide solution | 11 | 2 | 9 | 13 | 11
-3 | Hydrochloric acid | 1 | 2 | 3 | -1 | 1
-4 | Hydrochloric acid | 3 | 1 | 4 | 2 | 3
-5 | Sodium hydroxide solution | 12 | 2 | 10 | 14 | 12
-6 | Hydrochloric acid | 2 | 2 | 4 | 0 | 2
-7 | Sodium hydroxide solution | 13 | 1 | 12 | 14 | 13
-8 | Sodium hydroxide solution | 12 | 3 | 9 | 15 | 12
-9 | Sodium hydroxide solution | 13 | 2 | 11 | 15 | 13
-10 | Hydrochloric acid | 3 | 2 | 5 | 1 | 3
-11 | Sodium hydroxide solution | 13 | 3 | 10 | 16 | 13
-12 | Hydrochloric acid | 1 | 3 | 4 | -2 | 1
-13 | Sodium hydroxide solution | 11 | 1 | 10 | 12 | 11
-14 | Hydrochloric acid | 2 | 1 | 3 | 1 | 2
-15 | Hydrochloric acid | 2 | 3 | 5 | -1 | 2
-16 | Hydrochloric acid | 3 | 3 | 6 | 0 | 3
-17 | Sodium hydroxide solution | 11 | 3 | 8 | 14 | 11
-18 | Sodium hydroxide solution | 12 | 1 | 11 | 13 | 12
+No. | s.name | s.ph | k | Solution | F1 | F2 | F3
+1 | Hydrochloric acid | 1 | 1 | 2 | 0 | 1 | 1
+2 | Sodium hydroxide solution | 11 | 2 | 9 | 13 | 11 | 2
+3 | Hydrochloric acid | 1 | 2 | 3 | -1 | 1 | 2
+4 | Hydrochloric acid | 3 | 1 | 4 | 2 | 3 | 1
+5 | Sodium hydroxide solution | 12 | 2 | 10 | 14 | 12 | 2
+6 | Hydrochloric acid | 2 | 2 | 4 | 0 | 2 | 2
+7 | Sodium hydroxide solution | 13 | 1 | 12 | 14 | 13 | 1
+8 | Sodium hydroxide solution | 12 | 3 | 9 | 15 | 12 | 3
+9 | Sodium hydroxide solution | 13 | 2 | 11 | 15 | 13 | 2
+10 | Hydrochloric acid | 3 | 2 | 5 | 1 | 3 | 2
+11 | Sodium hydroxide solution | 13 | 3 | 10 | 16 | 13 | 3
+12 | Hydrochloric acid | 1 | 3 | 4 | -2 | 1 | 3
+13 | Sodium hydroxide solution | 11 | 1 | 10 | 12 | 11 | 1
+14 | Hydrochloric acid | 2 | 1 | 3 | 1 | 2 | 1
+15 | Hydrochloric acid | 2 | 3 | 5 | -1 | 2 | 3
+16 | Hydrochloric acid | 3 | 3 | 6 | 0 | 3 | 3
+17 | Sodium hydroxide solution | 11 | 3 | 8 | 14 | 11 | 3
+18 | Sodium hydroxide solution | 12 | 1 | 11 | 13 | 12 | 1
 ```
 
-### Exercise wie-viel-weniger
+### Exercise blau-bleibt
 
-- Task: Hydrochloric acid is diluted from pH 2 to pH 4. How many times fewer oxonium ions are then in the same amount of solution?
-- Answer format: type a number
-- Solution: 100
-- Explanation: Each pH step stands for a factor of 10, and several steps multiply.
-- The app's hint: Think about what a single step means and apply it for each step.
-- Typical mistakes and what the app says:
-  - 2: That is the number of steps. Each step stands for a factor of 10, and the factors are multiplied.
-  - 20: You added the tens. The factors of the steps are multiplied.
-- Link: [../?via=tutor#wie-viel-weniger](../?via=tutor#wie-viel-weniger)
-
-### Exercise sehr-oft
-
-- Task: Hydrochloric acid with pH 5 is diluted another 1000 times. What is its pH value roughly?
+- Task: An unknown cleaner has pH 10. You dilute a sample tenfold twice (work it out as for sodium hydroxide solution). Universal indicator stays blue. What is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ 8 – Above 7 the solution would be alkaline. Water brings no surplus of hydroxide ions.
-  - ✗ 5 – With more water the value does not stay the same.
-  - ✓ close to 7 – Close to 7 the ions of water count too.
-  - ✗ 2 – A smaller number means more acidic. Water does not make it more acidic.
-- Solution: close to 7
-- Explanation: Diluting leads ever closer to 7, but not beyond.
-- Link: [../?via=tutor#sehr-oft](../?via=tutor#sehr-oft)
+  - ✗ The pH value is still 10, because the colour has not changed. – Blue stands for several pH values. Count the steps.
+  - ✗ Now oxonium ions predominate, because there are far fewer hydroxide ions. – On which side of 7 is the new pH value?
+  - ✓ The same amount of solution holds a hundredth of the hydroxide ions, and they still predominate. – A tenth twice over, and still alkaline.
+  - ✗ The same amount of solution holds half of the hydroxide ions, because you diluted twice. – What does one single step do to the ions?
+- Solution: The same amount of solution holds a hundredth of the hydroxide ions, and they still predominate.
+- Explanation: Count pH steps, not colours.
+- Link: [../?via=tutor#blau-bleibt](../?via=tutor#blau-bleibt)
+
+### Exercise beide-verduennen
+
+- Task: Hydrochloric acid with pH 2 and sodium hydroxide solution with pH 13 are both diluted 1000 times. Which is closer to neutral afterwards, and why?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ The sodium hydroxide solution, because its pH value was larger and so can fall further. – Both take the same number of steps. Where does each start, and where does it end up?
+  - ✗ Both equally close, because both were diluted by the same amount. – The same number of steps, but they do not start equally far from 7.
+  - ✓ The hydrochloric acid, because it starts closer to 7 and takes the same number of steps. – Start, steps and direction fit.
+  - ✗ The hydrochloric acid, because its new pH value is the smaller number. – Count the distance from 7 for both.
+- Solution: The hydrochloric acid, because it starts closer to 7 and takes the same number of steps.
+- Explanation: First the steps towards 7, then compare distances.
+- Link: [../?via=tutor#beide-verduennen](../?via=tutor#beide-verduennen)

@@ -45,7 +45,8 @@ Acidic solutions contain oxonium ions, alkaline ones hydroxide ions.
 
 You now know **how** acidic a solution is, but not what is in it. A tester helps: its lamp lights up when a
 current flows through the liquid. You test sugar water, hydrochloric acid (hydrogen chloride in water) and
-sodium hydroxide solution (sodium hydroxide in water). Guess first.
+sodium hydroxide solution (sodium hydroxide in water). Alkaline solutions like sodium hydroxide solution are
+also called alkalis. Predict first.
 
 Short test: For which liquid does the lamp stay dark?
 - sugar water ✓: Check your guess in the experiment.
@@ -57,7 +58,9 @@ Interactive: Experiment with safety goggles. The lamp stays off in sugar water a
 ### How to explain it
 
 A current flows through a solution when charged particles move in it. So hydrochloric acid and sodium hydroxide solution
-contain many **ions**, sugar water hardly any. Switch between the three solutions and count. The picture is not to scale.
+contain many **ions**, sugar water hardly any. In a particle picture it would look almost like pure water, just with sugar molecules
+in between. Switch between hydrochloric acid, pure water and sodium hydroxide solution: which ions do you see,
+and which are there more of? The picture is not to scale.
 
 Interactive: Hydrochloric acid: Many oxonium ions and chloride ions between water molecules. The very few hydroxide ions are not drawn. Pure water: Almost only water molecules, plus equal numbers of oxonium and hydroxide ions. In reality they are much rarer. Sodium hydroxide solution: Many hydroxide ions and sodium ions between water molecules. The very few oxonium ions are not drawn.
 
@@ -72,6 +75,9 @@ As a formula: hydrogen chloride (HCl) and water form ions. Solid sodium hydroxid
 $\ce{HCl + H2O -> H3O+ + Cl-}$
 
 $\ce{NaOH -> Na+ + OH-}$
+
+**Acidic:** more oxonium ions than hydroxide ions. **Alkaline:** more hydroxide ions than oxonium ions.
+**Neutral:** equally many. The lamp shows any kind of ion, chloride and sodium ions too.
 
 - **Base**: A particle that can take up a hydrogen ion. The hydroxide ion is one: when it takes one up, it becomes a water molecule. So alkaline solutions contain this base.
 

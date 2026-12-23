@@ -56,17 +56,25 @@ Interaktiv: Versuch mit Schutzbrille. Salzsäure mit pH 2 ist mit Universalindik
 
 **Merke: Sicherheit**
 
-Beim Verdünnen konzentrierter Säuren oder Laugen gilt: Erst kommt das Wasser ins Gefäß, dann gießt du die
+Beim Verdünnen unverdünnter Säuren oder Laugen gilt: Erst kommt das Wasser ins Gefäß, dann gießt du die
 Säure oder Lauge hinein, nie umgekehrt.
 
 Interaktiv: Vor dem Verdünnen: Im Ausschnitt sind 4 Oxonium-Ionen und 4 Chlorid-Ionen zwischen Wasser-Molekülen. Nach dem Verdünnen: Im gleich großen Ausschnitt ist nur noch je 1 Ion davon, der Rest ist Wasser. Das Bild zeigt eine Verdünnung auf das Vierfache, nicht auf das Zehnfache.
 
-Die Ionen verschwinden nicht, sie verteilen sich auf mehr Lösung. Ein **pH-Schritt** nach oben heißt: zehnmal so wenige
-Oxonium-Ionen in gleich viel Lösung. Ein Schritt nach unten heißt zehnmal so viele. Die Hydroxid-Ionen ändern sich
-dabei umgekehrt. Deshalb ändert sich das Verhältnis der beiden pro Schritt um das Hundertfache.
+Die Ionen verschwinden nicht, sie verteilen sich auf mehr Lösung. Ein **pH-Schritt** nach oben heißt: In gleich
+viel Lösung ist nur noch ein Zehntel der Oxonium-Ionen. Ein Schritt nach unten heißt zehnmal so viele. Die
+Hydroxid-Ionen ändern sich dabei umgekehrt. Deshalb ändert sich das Verhältnis der beiden pro Schritt um das
+Hundertfache.
 
-Bei starken Säuren wie Salzsäure steigt der pH-Wert deshalb um 1, wenn du auf das Zehnfache verdünnst. Nahe 7 zählen aber die
-Ionen des Wassers mit: Über 7 kommst du nie. Laugen wie Natronlauge laufen genauso von oben auf 7 zu.
+Bei Salzsäure steigt der pH-Wert deshalb um 1, wenn du sie auf das Zehnfache verdünnst. Nahe 7 zählen aber die
+Ionen des Wassers mit: Über 7 kommst du nie. Natronlauge läuft genauso von oben auf 7 zu.
+
+**Merke: Beispiel: der Versuch nachgerechnet**
+
+**Glas 2:** 10 000 = 10 · 10 · 10 · 10, also vier Schritte: pH 2 → 3 → 4 → 5 → 6.
+
+**Glas 3:** Vier weitere Schritte ergäben pH 10. Das geht nicht, weil nahe 7 die Ionen des Wassers
+mitzählen: Die Lösung bleibt knapp unter 7.
 
 Interaktiv: Bei pH 7 sind Oxonium- und Hydroxid-Ionen gleich viele. Bei jedem Schritt nach unten überwiegen die Oxonium-Ionen stärker, nach oben die Hydroxid-Ionen. Die Farben sind Näherungen.
 
@@ -76,9 +84,9 @@ Schiebe den Regler und lies den Satz zu den Ionen. Die Farben sind **Näherungen
 
 - Aufgabe `zehnfach` (unten)
 
-- Aufgabe `wie-viel-weniger` (unten)
+- Aufgabe `blau-bleibt` (unten)
 
-- Aufgabe `sehr-oft` (unten)
+- Aufgabe `beide-verduennen` (unten)
 
 Rückblick: Die Farbe zeigt den Zustand, der pH-Wert sagt wie stark, und die Ionen erklären beides.
 
@@ -97,7 +105,7 @@ Rückblick: Die Farbe zeigt den Zustand, der pH-Wert sagt wie stark, und die Ion
 
 ### Aufgabe zehnfach
 
-- Aufgabe: „{s.name} hat pH {s.ph}. Du verdünnst sie auf das Zehnfache, dann wieder, und so weiter. Anzahl der Durchgänge: {k}. Welchen pH-Wert hat die Lösung dann?“
+- Aufgabe: „{s.name} hat pH {s.ph}. Du verdünnst sie {k}-mal nacheinander auf das Zehnfache. Welchen pH-Wert hat die Lösung dann?“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Ein Verdünnen auf das Zehnfache ist ein pH-Schritt. Überlege, in welche Richtung 7 liegt.“
 - Lösungsweg:
@@ -105,52 +113,54 @@ Rückblick: Die Farbe zeigt den Zustand, der pH-Wert sagt wie stark, und die Ion
 - Typische Fehler und was die App sagt:
   - F1: „Falsche Richtung: Verdünnen rückt den pH-Wert zur 7 hin, nicht von ihr weg.“
   - F2: „Mit mehr Wasser sind weniger Ionen in gleich viel Lösung, also ändert sich der pH-Wert.“
+  - F3: „Das ist die Zahl der Durchgänge, nicht der pH-Wert. Wo startet die Lösung?“
 - Link zu Nummer n: `../?zehnfach=n&via=tutor#zehnfach`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | s.name | s.ph | k | Lösung | F1 | F2
-1 | Salzsäure | 1 | 1 | 2 | 0 | 1
-2 | Natronlauge | 11 | 2 | 9 | 13 | 11
-3 | Salzsäure | 1 | 2 | 3 | −1 | 1
-4 | Salzsäure | 3 | 1 | 4 | 2 | 3
-5 | Natronlauge | 12 | 2 | 10 | 14 | 12
-6 | Salzsäure | 2 | 2 | 4 | 0 | 2
-7 | Natronlauge | 13 | 1 | 12 | 14 | 13
-8 | Natronlauge | 12 | 3 | 9 | 15 | 12
-9 | Natronlauge | 13 | 2 | 11 | 15 | 13
-10 | Salzsäure | 3 | 2 | 5 | 1 | 3
-11 | Natronlauge | 13 | 3 | 10 | 16 | 13
-12 | Salzsäure | 1 | 3 | 4 | −2 | 1
-13 | Natronlauge | 11 | 1 | 10 | 12 | 11
-14 | Salzsäure | 2 | 1 | 3 | 1 | 2
-15 | Salzsäure | 2 | 3 | 5 | −1 | 2
-16 | Salzsäure | 3 | 3 | 6 | 0 | 3
-17 | Natronlauge | 11 | 3 | 8 | 14 | 11
-18 | Natronlauge | 12 | 1 | 11 | 13 | 12
+Nr. | s.name | s.ph | k | Lösung | F1 | F2 | F3
+1 | Salzsäure | 1 | 1 | 2 | 0 | 1 | 1
+2 | Natronlauge | 11 | 2 | 9 | 13 | 11 | 2
+3 | Salzsäure | 1 | 2 | 3 | −1 | 1 | 2
+4 | Salzsäure | 3 | 1 | 4 | 2 | 3 | 1
+5 | Natronlauge | 12 | 2 | 10 | 14 | 12 | 2
+6 | Salzsäure | 2 | 2 | 4 | 0 | 2 | 2
+7 | Natronlauge | 13 | 1 | 12 | 14 | 13 | 1
+8 | Natronlauge | 12 | 3 | 9 | 15 | 12 | 3
+9 | Natronlauge | 13 | 2 | 11 | 15 | 13 | 2
+10 | Salzsäure | 3 | 2 | 5 | 1 | 3 | 2
+11 | Natronlauge | 13 | 3 | 10 | 16 | 13 | 3
+12 | Salzsäure | 1 | 3 | 4 | −2 | 1 | 3
+13 | Natronlauge | 11 | 1 | 10 | 12 | 11 | 1
+14 | Salzsäure | 2 | 1 | 3 | 1 | 2 | 1
+15 | Salzsäure | 2 | 3 | 5 | −1 | 2 | 3
+16 | Salzsäure | 3 | 3 | 6 | 0 | 3 | 3
+17 | Natronlauge | 11 | 3 | 8 | 14 | 11 | 3
+18 | Natronlauge | 12 | 1 | 11 | 13 | 12 | 1
 ```
 
-### Aufgabe wie-viel-weniger
+### Aufgabe blau-bleibt
 
-- Aufgabe: Salzsäure wird von pH 2 auf pH 4 verdünnt. Wie viel Mal weniger Oxonium-Ionen sind dann in gleich viel Lösung?
-- Antwortformat: eine Zahl eintippen
-- Lösung: 100
-- Erklärung: Jeder pH-Schritt steht für den Faktor 10, und mehrere Schritte multiplizieren sich.
-- Tipp der App: Überlege, was ein einzelner Schritt bedeutet, und wende ihn für jeden Schritt an.
-- Typische Fehler und was die App sagt:
-  - 2: Das ist die Zahl der Schritte. Jeder Schritt steht für den Faktor 10, und die Faktoren werden malgenommen.
-  - 20: Du hast die Zehner addiert. Die Faktoren der Schritte werden malgenommen.
-- Link: [../?via=tutor#wie-viel-weniger](../?via=tutor#wie-viel-weniger)
-
-### Aufgabe sehr-oft
-
-- Aufgabe: Salzsäure mit pH 5 wird noch auf das 1000-Fache verdünnt. Welchen pH-Wert hat sie etwa?
+- Aufgabe: Ein unbekannter Reiniger hat pH 10. Du verdünnst eine Probe zweimal auf das Zehnfache (rechne wie bei Natronlauge). Universalindikator bleibt blau. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ 8 – Über 7 wäre die Lösung alkalisch. Wasser bringt keine zusätzlichen Hydroxid-Ionen als Überschuss mit.
-  - ✗ 5 – Mit mehr Wasser bleibt der Wert nicht gleich.
-  - ✓ nahe 7 – Nahe 7 zählen die Ionen des Wassers mit.
-  - ✗ 2 – Kleinere Zahl heißt saurer. Wasser macht nicht saurer.
-- Lösung: nahe 7
-- Erklärung: Verdünnen führt immer näher an 7, aber nicht darüber hinaus.
-- Link: [../?via=tutor#sehr-oft](../?via=tutor#sehr-oft)
+  - ✗ Der pH-Wert ist noch 10, denn die Farbe hat sich nicht geändert. – Blau steht für mehrere pH-Werte. Rechne die Schritte.
+  - ✗ Jetzt überwiegen die Oxonium-Ionen, denn die Hydroxid-Ionen sind viel weniger geworden. – Auf welcher Seite der 7 liegt der neue pH-Wert?
+  - ✓ In gleich viel Lösung ist noch ein Hundertstel der Hydroxid-Ionen, und sie überwiegen weiterhin. – Zweimal ein Zehntel, und noch alkalisch.
+  - ✗ In gleich viel Lösung ist noch die Hälfte der Hydroxid-Ionen, denn du hast zweimal verdünnt. – Was macht ein einziger Schritt mit den Ionen?
+- Lösung: In gleich viel Lösung ist noch ein Hundertstel der Hydroxid-Ionen, und sie überwiegen weiterhin.
+- Erklärung: Rechne mit pH-Schritten, nicht mit der Farbe.
+- Link: [../?via=tutor#blau-bleibt](../?via=tutor#blau-bleibt)
+
+### Aufgabe beide-verduennen
+
+- Aufgabe: Salzsäure mit pH 2 und Natronlauge mit pH 13 werden beide auf das 1000-Fache verdünnt. Welche ist danach näher an neutral, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Natronlauge, denn ihr pH-Wert war größer und kann deshalb weiter sinken. – Beide machen gleich viele Schritte. Wo startet jede, und wo landet sie?
+  - ✗ Beide gleich nah, denn beide wurden gleich stark verdünnt. – Gleich viele Schritte, aber sie starten nicht gleich weit von 7 entfernt.
+  - ✓ Die Salzsäure, denn sie startet näher an 7 und macht gleich viele Schritte. – Start, Schritte und Richtung passen.
+  - ✗ Die Salzsäure, denn ihr neuer pH-Wert ist die kleinere Zahl. – Zähle für beide den Abstand zu 7.
+- Lösung: Die Salzsäure, denn sie startet näher an 7 und macht gleich viele Schritte.
+- Erklärung: Erst die Schritte zur 7, dann die Abstände vergleichen.
+- Link: [../?via=tutor#beide-verduennen](../?via=tutor#beide-verduennen)

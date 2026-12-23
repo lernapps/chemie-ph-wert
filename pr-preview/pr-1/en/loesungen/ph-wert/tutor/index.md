@@ -41,10 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Use the pH value to compare how acidic or alkaline solutions are.
 
-### Guess first
+### Predict first
 
 Three glasses with universal indicator: the first liquid is yellow, the second red, the third orange. Which is the
-most acidic? Guess before you move the slider.
+most acidic? Predict before you move the slider.
 
 Short test: Which liquid is the most acidic?
 - the yellow one: In the section “How to explain it”, move the slider: at which pH does it turn yellow?
@@ -60,22 +60,35 @@ Interactive: The pH scale runs from 0 to 14. Gastric acid is at 1.0 to 1.5, vine
 
 - **pH value**: A number, usually from 0 to 14: below 7 a solution is acidic, 7 is neutral, above 7 alkaline (at 25 °C).
 
+- **Acid**: Here: a substance whose solution in water is acidic.
+
+- **Alkali**: An alkaline solution.
+
 **Remember: Safety**
 
-Not only acids are dangerous: alkaline solutions also call for safety goggles and care. The pH value alone
+Not only acids are dangerous: alkalis (alkaline solutions) also call for safety goggles and care. The pH value alone
 does not tell you how dangerous a solution is.
 
 ### Practice
+
+- Exercise `hoher-ph` (below)
 
 - Exercise `welche-naeher` (below)
 
 - Exercise `stoffe-ordnen` (below)
 
-- Exercise `hoher-ph` (below)
-
 - Exercise `nur-saeuren` (below)
 
 You can now sort solutions by their pH value. But what is in them? The next page shows it.
+
+### Exercise hoher-ph
+
+- Task: A solution with pH 9 is further from neutral than a solution with pH 4.
+- Answer format: choose “true” or “false”
+- Solution: The statement is false.
+- Explanation: It is not the larger number that decides but how far it is from 7.
+- The app's hint: For both values count the steps to 7, in whichever direction.
+- Link: [../?via=tutor#hoher-ph](../?via=tutor#hoher-ph)
 
 ### Exercise welche-naeher
 
@@ -165,21 +178,12 @@ No. | a.name | a.ph | b.name | b.ph | c.name | c.ph | d.name | d.ph | a.abstand 
 
 ### Exercise stoffe-ordnen
 
-- Task: Sort from most acidic to most alkaline. Use the colours in the table and the slider in the section “How to explain it”.
+- Task: Four unknown samples were tested with red cabbage juice. Sort from most acidic to most alkaline.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Gastric acid, 2. Vinegar, 3. Milk, 4. Soapy water
-- Explanation: The colour leads to a pH value on the scale. The smaller it is, the more acidic the sample.
-- The app's hint: Find on the slider at which pH red cabbage juice shows each colour. A smaller value means more acidic.
+- Solution: 1. Sample M, 2. Sample L, 3. Sample N, 4. Sample K
+- Explanation: The colour leads to a pH value on the slider. The smaller it is, the more acidic the sample.
+- The app's hint: Find each colour on the slider in the section “How to explain it”, in the line for red cabbage juice. With red cabbage juice, yellow means something different than with universal indicator.
 - Link: [../?via=tutor#stoffe-ordnen](../?via=tutor#stoffe-ordnen)
-
-### Exercise hoher-ph
-
-- Task: A solution with pH 9 is further from neutral than a solution with pH 4.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: It is not the larger number that decides but how far it is from 7.
-- The app's hint: For both values count the steps to 7, in whichever direction.
-- Link: [../?via=tutor#hoher-ph](../?via=tutor#hoher-ph)
 
 ### Exercise nur-saeuren
 

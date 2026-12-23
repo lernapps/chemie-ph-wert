@@ -57,7 +57,9 @@ Interaktiv: Versuch mit Schutzbrille. Die Lampe bleibt bei Zuckerwasser aus und 
 ### So erklärst du es
 
 Strom fließt durch eine Lösung, wenn geladene Teilchen darin wandern. Salzsäure und Natronlauge enthalten also viele **Ionen**,
-Zuckerwasser fast keine. Schalte zwischen den drei Lösungen um und zähle. Das Bild ist kein Maßstab.
+Zuckerwasser fast keine. Im Teilchenbild sähe es fast wie reines Wasser aus, nur mit Zucker-Molekülen
+dazwischen. Schalte zwischen Salzsäure, reinem Wasser und Natronlauge um: Welche Ionen siehst du, und von welchem
+mehr? Das Bild ist kein Maßstab.
 
 Interaktiv: Salzsäure: Viele Oxonium-Ionen und Chlorid-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Hydroxid-Ionen fehlen im Bild. Reines Wasser: Fast nur Wasser-Moleküle, dazu gleich viele Oxonium-Ionen und Hydroxid-Ionen. In echt sind sie viel seltener. Natronlauge: Viele Hydroxid-Ionen und Natrium-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Oxonium-Ionen fehlen im Bild.
 
@@ -72,6 +74,9 @@ Als Formel: Aus Chlorwasserstoff (HCl) und Wasser entstehen Ionen. Im Feststoff 
 $\ce{HCl + H2O -> H3O+ + Cl-}$
 
 $\ce{NaOH -> Na+ + OH-}$
+
+**Sauer:** mehr Oxonium-Ionen als Hydroxid-Ionen. **Alkalisch:** mehr Hydroxid-Ionen als Oxonium-Ionen.
+**Neutral:** gleich viele. Die Lampe zeigt jede Art von Ionen, auch Chlorid- und Natrium-Ionen.
 
 - **Base**: Ein Teilchen, das ein Wasserstoff-Ion aufnehmen kann. Das Hydroxid-Ion ist eine: Nimmt es eines auf, wird es zum Wasser-Molekül. Alkalische Lösungen enthalten also diese Base.
 

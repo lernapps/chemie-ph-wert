@@ -52,11 +52,14 @@ Interactive: Experiment with safety goggles. With universal indicator the liquid
 ### How to explain it
 
 All three liquids have substances dissolved in water: they are **solutions**. The colour of the indicator
-shows their state. The colour before does not count. Red cabbage juice is an indicator too, with **its own colours**.
+shows whether they are acidic, neutral or alkaline: we call this
+their **state**. The colour before does not count. Red cabbage juice is an indicator too, with **its own colours**.
 
 - **Solution**: A liquid in which substances are spread so finely that you cannot see them one by one. The liquid is usually water.
 
 - **Indicator**: A dye whose colour shows whether a solution is acidic, neutral or alkaline.
+
+- **Universal indicator**: A mixture of indicators that shows a different colour depending on the pH value.
 
 Colours of universal indicator and red cabbage juice:
 - State | Universal | Cabbage
@@ -115,6 +118,7 @@ Now you can sort the three bottles. Next you compare solutions using the pH valu
   - ✓ The liquid from B was slightly yellow before. – You could see that.
   - ✗ Bottle B contains lemon juice. – You only saw colours. The content is an interpretation.
   - ✓ With universal indicator, the liquid from C was green. – This too is a colour you can see.
+  - ✗ With universal indicator, the liquid from A was red. – That would be an observation. But check the first step of the experiment for the colour.
   - ✗ The liquid from A is alkaline. – You do not see alkaline. You infer it from the colour.
 - Solution: The liquid from B was slightly yellow before.; With universal indicator, the liquid from C was green.
 - Explanation: Observing means saying what you see. Only then do you interpret the colour.
@@ -135,7 +139,7 @@ Now you can sort the three bottles. Next you compare solutions using the pH valu
 - Answer format: match each item on the left with one on the right
 - Solution: Universal indicator turns yellow – acidic; Universal indicator turns green – neutral; Red cabbage juice turns green – alkaline; Red cabbage juice turns violet – neutral or slightly acidic
 - Explanation: Each indicator has its own colours. The table in the section “How to explain it” shows them.
-- The app's hint: Green means neutral only with universal indicator. For red cabbage juice, look in the cabbage column of the table in the section “How to explain it”.
+- The app's hint: In the table in the section “How to explain it”, read each colour in the column of its indicator. Is a colour listed in two rows?
 - Link: [../?via=tutor#farbe-zuordnen](../?via=tutor#farbe-zuordnen)
 
 ### Exercise zwei-indikatoren

@@ -56,4 +56,4 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A5: exercise teilchen-zuordnen of the page “Ions in solutions” (always the same task, on its page too: right may be remembered)
 - A6: exercise salzsaeure-inhalt of the page “Ions in solutions” (always the same task, on its page too: right may be remembered)
 - A7: exercise zehnfach of the page “Diluting”
-- A8: exercise wie-viel-weniger of the page “Diluting” (always the same task, on its page too: right may be remembered)
+- A8: exercise beide-verduennen of the page “Diluting” (always the same task, on its page too: right may be remembered)

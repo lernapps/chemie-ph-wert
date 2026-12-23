@@ -60,22 +60,35 @@ Interaktiv: Die pH-Skala reicht von 0 bis 14. Magensäure liegt bei 1,0 bis 1,5,
 
 - **pH-Wert**: Eine Zahl, meist von 0 bis 14: Unter 7 ist eine Lösung sauer, 7 ist neutral, über 7 alkalisch (bei 25 °C).
 
+- **Säure**: Hier: ein Stoff, dessen Lösung in Wasser sauer ist.
+
+- **Lauge**: Eine alkalische Lösung.
+
 **Merke: Sicherheit**
 
-Nicht nur Säuren sind gefährlich: Auch Laugen (alkalische Lösungen) musst du mit Schutzbrille und Sorgfalt
+Nicht nur Säuren sind gefährlich: Auch Laugen musst du mit Schutzbrille und Sorgfalt
 anwenden. Der pH-Wert allein sagt nicht, wie gefährlich eine Lösung ist.
 
 ### Übung
+
+- Aufgabe `hoher-ph` (unten)
 
 - Aufgabe `welche-naeher` (unten)
 
 - Aufgabe `stoffe-ordnen` (unten)
 
-- Aufgabe `hoher-ph` (unten)
-
 - Aufgabe `nur-saeuren` (unten)
 
 Du kannst Lösungen jetzt nach dem pH-Wert ordnen. Was steckt aber in ihnen? Das zeigt die nächste Seite.
+
+### Aufgabe hoher-ph
+
+- Aufgabe: Eine Lösung mit pH 9 ist weiter von neutral entfernt als eine Lösung mit pH 4.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Nicht die größere Zahl entscheidet, sondern wie weit sie von 7 entfernt ist.
+- Tipp der App: Zähle für beide Werte die Schritte bis 7, egal in welche Richtung.
+- Link: [../?via=tutor#hoher-ph](../?via=tutor#hoher-ph)
 
 ### Aufgabe welche-naeher
 
@@ -165,21 +178,12 @@ Nr. | a.name | a.ph | b.name | b.ph | c.name | c.ph | d.name | d.ph | a.abstand 
 
 ### Aufgabe stoffe-ordnen
 
-- Aufgabe: Ordne vom sauersten zum am stärksten alkalischen. Nutze die Farben in der Tabelle und den Regler im Abschnitt „So erklärst du es“.
+- Aufgabe: Vier unbekannte Proben wurden mit Rotkohlsaft geprüft. Ordne vom sauersten zum am stärksten alkalischen.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Magensäure, 2. Essig, 3. Milch, 4. Seifenlauge
-- Erklärung: Die Farbe führt auf der Skala zu einem pH-Wert. Je kleiner er ist, desto saurer ist die Probe.
-- Tipp der App: Stelle am Regler ein, bei welchem pH-Wert Rotkohlsaft jede Farbe zeigt. Kleiner Wert heißt saurer.
+- Lösung: 1. Probe M, 2. Probe L, 3. Probe N, 4. Probe K
+- Erklärung: Die Farbe führt am Regler zu einem pH-Wert. Je kleiner er ist, desto saurer ist die Probe.
+- Tipp der App: Suche jede Farbe am Regler im Abschnitt „So erklärst du es“, in der Zeile für Rotkohlsaft. Gelb heißt bei Rotkohlsaft etwas anderes als beim Universalindikator.
 - Link: [../?via=tutor#stoffe-ordnen](../?via=tutor#stoffe-ordnen)
-
-### Aufgabe hoher-ph
-
-- Aufgabe: Eine Lösung mit pH 9 ist weiter von neutral entfernt als eine Lösung mit pH 4.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Nicht die größere Zahl entscheidet, sondern wie weit sie von 7 entfernt ist.
-- Tipp der App: Zähle für beide Werte die Schritte bis 7, egal in welche Richtung.
-- Link: [../?via=tutor#hoher-ph](../?via=tutor#hoher-ph)
 
 ### Aufgabe nur-saeuren
 

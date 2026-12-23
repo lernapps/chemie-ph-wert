@@ -56,4 +56,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A5: Aufgabe teilchen-zuordnen der Seite „Ionen in Lösungen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe salzsaeure-inhalt der Seite „Ionen in Lösungen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe zehnfach der Seite „Verdünnen“
-- A8: Aufgabe wie-viel-weniger der Seite „Verdünnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A8: Aufgabe beide-verduennen der Seite „Verdünnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

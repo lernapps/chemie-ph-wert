@@ -52,12 +52,15 @@ Interaktiv: Versuch mit Schutzbrille. Mit Universalindikator wird die Flüssigke
 ### So erklärst du es
 
 In allen drei Flüssigkeiten sind Stoffe in Wasser gelöst: Es sind **Lösungen**. Die Farbe des Indikators
-zeigt ihren Zustand. Die Eigenfarbe vorher zählt nicht. Auch Saft aus Rotkohl ist ein Indikator, mit
+zeigt, ob sie sauer, neutral oder alkalisch sind: Das nennen wir
+ihren **Zustand**. Die Eigenfarbe vorher zählt nicht. Auch Saft aus Rotkohl ist ein Indikator, mit
 **eigenen Farben**.
 
 - **Lösung**: Eine Flüssigkeit, in der Stoffe so fein verteilt sind, dass du sie nicht einzeln siehst. Meist ist die Flüssigkeit Wasser.
 
 - **Indikator**: Ein Farbstoff, der durch seine Farbe anzeigt, ob eine Lösung sauer, neutral oder alkalisch ist.
+
+- **Universalindikator**: Ein Gemisch aus Indikatoren, das je nach pH-Wert eine andere Farbe zeigt.
 
 Farben von Universalindikator und Rotkohlsaft:
 - Zustand | Universal | Rotkohl
@@ -116,6 +119,7 @@ Jetzt kannst du die drei Flaschen einordnen. Als Nächstes vergleichst du Lösun
   - ✓ Die Flüssigkeit aus B war vorher leicht gelb. – Das konntest du sehen.
   - ✗ In Flasche B ist Zitronensaft. – Gesehen hast du nur Farben. Der Inhalt ist eine Deutung.
   - ✓ Die Flüssigkeit aus C war mit Universalindikator grün. – Auch das ist eine Farbe, die du sehen kannst.
+  - ✗ Die Flüssigkeit aus A war mit Universalindikator rot. – Das wäre eine Beobachtung. Aber sieh im ersten Schritt des Versuchs nach, welche Farbe es war.
   - ✗ Die Flüssigkeit aus A ist alkalisch. – Alkalisch siehst du nicht. Du schließt es aus der Farbe.
 - Lösung: Die Flüssigkeit aus B war vorher leicht gelb.; Die Flüssigkeit aus C war mit Universalindikator grün.
 - Erklärung: Beobachten heißt sagen, was du siehst. Erst danach deutest du die Farbe.
@@ -136,7 +140,7 @@ Jetzt kannst du die drei Flaschen einordnen. Als Nächstes vergleichst du Lösun
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Universalindikator wird gelb – sauer; Universalindikator wird grün – neutral; Rotkohlsaft wird grün – alkalisch; Rotkohlsaft wird violett – neutral oder schwach sauer
 - Erklärung: Jeder Indikator hat eigene Farben. Die Tabelle im Abschnitt „So erklärst du es“ zeigt sie.
-- Tipp der App: Grün heißt nur beim Universalindikator neutral. Schau für Rotkohlsaft in der Tabelle im Abschnitt „So erklärst du es“ in die Spalte Rotkohl.
+- Tipp der App: Lies jede Farbe in der Tabelle im Abschnitt „So erklärst du es“ in der Spalte ihres Indikators. Steht eine Farbe in zwei Zeilen?
 - Link: [../?via=tutor#farbe-zuordnen](../?via=tutor#farbe-zuordnen)
 
 ### Aufgabe zwei-indikatoren
