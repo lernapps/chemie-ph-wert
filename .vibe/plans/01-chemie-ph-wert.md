@@ -80,7 +80,7 @@ Drin: Indikatoren (Universalindikator, Rotkohlsaft), pH-Skala 0 bis 14 bei 25 °
 
 Alle Quellen mit Stand in `docs/quellen.md`. Ungeprüft oder nicht erreichbar:
 
-- **GESTIS:** Nur die Suche ist ohne Anmeldung lesbar (ZVG-Nummern bestätigt). Die Datenblätter waren hier nicht lesbar. Einstufungen verdünnter Lösungen sind **nicht geprüft**; der fachliche Prüfer gleicht sie ab.
+- **Gefahren:** nur mit RiSU belegt (`docs/quellen.md`); Gefahrzeichen der gezeigten Lösungen ungeprüft (Nachtrag 2).
 - RSC Education (HTTP 405), Uni Jena (Host nicht freigegeben), EUR-Lex (leere Antwort): nicht gelesen, nichts daraus übernommen.
 - `.vibe/research-chemie.md` in lernapps/apps: kein Zugriff aus dieser Session, nicht gelesen.
 - serlo.org: kein passender Artikel gefunden; Zweitquellen sind Wikipedia-Artikel.
@@ -203,7 +203,7 @@ Voraussetzungen, die die App nicht übt: nur die zwei auf `das-brauchst-du`. Der
 
 ### Darstellungen (Lernhandlung)
 
-- C-02: Das Kind schaltet Schritt für Schritt weiter und nennt, was es sieht. Der Satz nennt nur Sichtbares; die Deutung folgt im Abschnitt `erklaerung`. Sicherheit: Schutzbrille immer; `ghs05` bei Salzsäure und Natronlauge (vorsichtshalber, GESTIS offen).
+- C-02: Das Kind schaltet Schritt für Schritt weiter und nennt, was es sieht. Der Satz nennt nur Sichtbares; die Deutung folgt im Abschnitt `erklaerung`. Sicherheit: Schutzbrille immer; kein Gefahrzeichen, weil ohne Sicherheitsdatenblatt nicht belegt (Nachtrag 2).
 - C-05: Das Kind schiebt den pH-Regler und vergleicht Farbe und Bereich beider Indikatoren; ab `ionen` liest es auch das Verhältnis der Ionen. Text daneben: Farben sind Näherungen.
 - C-01 `ion` (später): Das Kind schaltet sauer, neutral, alkalisch um und zählt H₃O⁺ und OH⁻. Kein Maßstab; das steht dabei.
 - Tabellen mit `rowHeaders` tragen Teilchenzahlen und Verdünnungsschritte, auch ohne Bild lösbar.
@@ -243,7 +243,7 @@ Salzsäure pH 2 → auf das Zehnfache verdünnt pH 3 → 4 → 5 → 6 → nahe 
 
 ### Sicherheit
 
-Nachmachen zu Hause nur Rotkohlsaft mit Zitronensaft, fester Seife (Kernseife; Flüssigseife ist oft hautneutral) und Leitungswasser (kann leicht alkalisch färben), ausdrücklich so genannt, mit Hinweis: nichts trinken, Seifenlauge und Zitronensaft nicht in die Augen, Reiniger nie mischen. Salzsäure und Natronlauge zeigt die App nur. Einstufung vor dem Bau der Seite mit GESTIS abgleichen; was nicht abgeglichen ist, steht im PR als ungeprüft.
+Nachmachen zu Hause nur Rotkohlsaft mit Zitronensaft, fester Seife (Kernseife; Flüssigseife ist oft hautneutral) und Leitungswasser (kann leicht alkalisch färben), ausdrücklich so genannt, mit Hinweis: nichts trinken, Seifenlauge und Zitronensaft nicht in die Augen, Reiniger nie mischen. Salzsäure und Natronlauge zeigt die App nur. Gefahren mit Sicherheitsdatenblatt, ECHA oder RiSU belegen; was nicht belegt ist, steht im PR als ungeprüft.
 
 ### Glossar (je ein `definition`-Block, beim ersten Vorkommen)
 

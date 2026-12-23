@@ -11,7 +11,7 @@ Explainer zu lernapps/apps#424, Branch `work` (nie auf `main` pushen). Recherche
 - Texte mit Komma oder `: ` in `{ … }` in Anführungszeichen.
 - Rotkohlsaft: Violett heißt neutral oder schwach sauer; Aufgaben nicht so bauen, dass man das verwechseln muss.
 - Für `ph-wert`: Werte für Magensäure, Essig, Milch stehen in `docs/quellen.md`, noch nicht in `src/data/haushaltsstoffe.yaml` (die Datei nutzt auch `indikatoren`).
-- Offen: Lernendenprüfung der Musterseite (frischer Agent), zwei Schlussprüfungen vor dem PR, GESTIS-Abgleich.
+- Offen: Lernendenprüfung der Musterseite (frischer Agent), zwei Schlussprüfungen vor dem PR und Gefahrzeichen-Beleg.
 
 ## Befehle
 
@@ -82,7 +82,7 @@ C-01 `TeilchenAnzeige` (nur `kugel`) ist nicht kopiert: Keine geplante Seite bra
 ## Offen
 
 - C-01 `ion` kommt von #420; die Teilchenbilder auf `ionen` und `verduennen` bleiben bis dahin offen.
-- GESTIS-Datenblätter abgleichen (`docs/quellen.md`, Gefahren).
+- Gefahrzeichen der gezeigten Lösungen ungeprüft (`docs/quellen.md`, Gefahren).
 - Vier Seiten, Glossar-Rest, Lernenden- und Fachprüfung.
 - Die C-05-Aufgabe und die Seiten-Aufgabe stehen doppelt im Plan; `lernapps plan` kann Aufgaben weder löschen noch einen Haken zurücknehmen, und die Prüfung `plan-file` lehnt es von Hand ab.
 

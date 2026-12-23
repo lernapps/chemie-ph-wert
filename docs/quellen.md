@@ -92,13 +92,17 @@ Alle geöffnet am 2026-12-23. Wir übernehmen Fakten, keine Sätze. Wikipedia: C
 
 ## Gefahren
 
-[GESTIS](https://gestis.dguv.de/): Die offene Suche bestätigt die Nummern (ZVG): Natriumhydroxid 001270, Salzsäure 520030, Essigsäure 011400, Citronensäure 035230. Die Datenblätter waren nicht lesbar. Die folgenden Angaben stehen in den Stoffkästen der deutschen Wikipedia, die GESTIS nennt, und gelten für den dort beschriebenen, nicht für jeden verdünnten Stoff; **an GESTIS selbst ungeprüft**:
+Belegt wird nur mit Sicherheitsdatenblättern, ECHA oder der RiSU (regeln.md, Nachtrag 2). Gelesen am 2026-12-23:
+[RiSU, KMK, Beschluss vom 09.09.1994 i. d. F. vom 21.09.2023](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf).
 
-| Stoff | Piktogramme | H-Sätze |
-|---|---|---|
-| Natriumhydroxid, Natronlauge | GHS05 | 290, 314 |
-| Salzsäure | GHS05, GHS07 | 290, 314, 335 |
-| Essigsäure (rein; Speiseessig ist stark verdünnt) | GHS02, GHS05 | 226, 314 |
-| Citronensäure (Feststoff) | GHS07 | 319, 335 |
+| Aussage in der App | Stelle in der RiSU |
+|---|---|
+| Unbekannte Stoffe nie kosten | I – 3 und II – 1.9: Geschmacksproben verboten |
+| Schutzbrille bei reizenden oder ätzenden Stoffen | I – 3 und Hinweise zum Augenschutz |
+| Auch Laugen mit Schutzbrille und Sorgfalt anwenden | II – 7.7 |
+| Konzentrierte Salzsäure ist eine starke Säure mit hoher Gefahr | I – 3.4.3 |
+| Hypochlorit (Chlorreiniger) setzt in saurem Milieu Chlor frei | II – 2 |
 
-Nicht gelesen: RSC Education (HTTP 405), Uni Jena (Netz nicht freigegeben), EUR-Lex (leere Antwort), `.vibe/research-chemie.md` in lernapps/apps (kein Zugriff).
+Nicht belegt und deshalb nicht in der App: Piktogramme und H-Sätze für die gezeigten Lösungen. ECHA (HTTP 403) und ein
+Hersteller-Sicherheitsdatenblatt (Carl Roth, HTTP 403) waren nicht offen. **Offen für den PR:** Einstufung verdünnter
+Salzsäure und Natronlauge (Gefahrzeichen) ungeprüft; die Versuche zeigen nur die Schutzbrille.

@@ -46,7 +46,7 @@ Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaeru
 
 ## Sources
 
-`docs/quellen.md`: je Aussage eine geöffnete Quelle, Annahmen mit (guess). Gefahren aus GESTIS; die Datenblätter waren noch nicht lesbar, die Einstufungen sind ungeprüft. Nichts aus dem Gedächtnis als belegt.
+`docs/quellen.md`: je Aussage eine geöffnete Quelle, Annahmen mit (guess). Gefahren nur mit Sicherheitsdatenblatt, ECHA oder RiSU (regeln.md, Nachtrag 2); Einstufungen der gezeigten Lösungen sind ungeprüft. Nichts aus dem Gedächtnis als belegt.
 
 ## Adding a chapter or round
 
