@@ -179,7 +179,7 @@ blocks:
 
                 - Gib in Glas 1 Zitronensaft. Der Rotkohlsaft wird rot oder rosa.
                 - Gib in Glas 2 Leitungswasser. Er bleibt violett oder wird bläulich, denn Leitungswasser kann leicht alkalisch sein.
-                - Gib in Glas 3 etwas feste Seife (Kernseife), in Wasser gelöst. Er wird blau oder blaugrün.
+                - Gib in Glas 3 etwas feste Seife (Kernseife), in Wasser gelöst. Er wird blau, blaugrün oder grün.
 
                 Keine Flüssigseife: Sie ist oft fast neutral oder leicht sauer.
               en: |
@@ -188,7 +188,7 @@ blocks:
 
                 - Add lemon juice to glass 1. The cabbage juice turns red or pink.
                 - Add tap water to glass 2. It stays violet or turns bluish, because tap water can be slightly alkaline.
-                - Add some solid soap (curd soap), dissolved in water, to glass 3. It turns blue or blue-green.
+                - Add some solid soap (curd soap), dissolved in water, to glass 3. It turns blue, blue-green or green.
 
                 No liquid soap: it is often nearly neutral or slightly acidic.
           - type: text

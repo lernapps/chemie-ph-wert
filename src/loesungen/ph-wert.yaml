@@ -131,6 +131,16 @@ blocks:
                 de: "Die größte Zahl ist nicht am neutralsten. Es zählt der Abstand zu 7, nach oben oder unten.",
                 en: "The largest number is not the most neutral. What counts is the distance from 7, up or down.",
               }
+          - value: "sortBy([a, b, c, d], abstand)[1].name"
+            message:
+              &abstand {
+                de: "Eine andere Flüssigkeit liegt näher an neutral. Rechne für alle vier den Abstand zu 7 (unter 7: 7 minus pH, über 7: pH minus 7) und vergleiche die Abstände, nicht die pH-Zahlen.",
+                en: "Another liquid is closer to neutral. For all four, work out the distance from 7 (below 7: 7 minus pH, above 7: pH minus 7) and compare the distances, not the pH numbers.",
+              }
+          - value: "sortBy([a, b, c, d], abstand)[2].name"
+            message: *abstand
+          - value: "sortBy([a, b, c, d], abstand)[3].name"
+            message: *abstand
         steps:
           - de: "Abstand zu 7: {{a.name}} {{a.abstand}}, {{b.name}} {{b.abstand}}, {{c.name}} {{c.abstand}}, {{d.name}} {{d.abstand}}. Der kleinste Abstand gewinnt."
             en: "Distance from 7: {{a.name}} {{a.abstand}}, {{b.name}} {{b.abstand}}, {{c.name}} {{c.abstand}}, {{d.name}} {{d.abstand}}. The smallest distance wins."
