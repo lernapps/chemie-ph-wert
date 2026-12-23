@@ -14,14 +14,17 @@ blocks:
       - type: text
         text:
           de: |
-            Du weißt jetzt, **wie** sauer eine Lösung ist, aber nicht, was in ihr steckt. Ein Prüfer hilft: Seine Lampe leuchtet, wenn
-            durch die Flüssigkeit Strom fließt. Geprüft werden Zuckerwasser, Salzsäure (Chlorwasserstoff in Wasser) und
-            Natronlauge (Natriumhydroxid in Wasser). Alkalische Lösungen wie Natronlauge heißen auch Laugen. Vermute zuerst.
+            Stell dir vor, du untersuchst im Chemielabor Lösungen, also Flüssigkeiten mit gelösten Stoffen. Du kannst prüfen,
+            ob eine Lösung sauer ist, aber was steckt in ihr? Dabei hilft ein kleines Gerät, der Prüfer: Seine Lampe leuchtet,
+            wenn durch die Flüssigkeit Strom fließt. Geprüft werden Zuckerwasser, Salzsäure (Chlorwasserstoff in Wasser) und
+            Natronlauge (Natriumhydroxid in Wasser). Natronlauge ist alkalisch, das Gegenstück zu sauer; solche Lösungen
+            heißen auch Laugen. Vermute zuerst.
           en: |
-            You now know **how** acidic a solution is, but not what is in it. A tester helps: its lamp lights up when a
-            current flows through the liquid. You test sugar water, hydrochloric acid (hydrogen chloride in water) and
-            sodium hydroxide solution (sodium hydroxide in water). Alkaline solutions like sodium hydroxide solution are
-            also called alkalis. Predict first.
+            Imagine you are examining solutions in a chemistry lab, that is, liquids with substances dissolved in them. You
+            can test whether a solution is acidic, but what is in it? A small device helps, the tester: its lamp lights up
+            when a current flows through the liquid. You test sugar water, hydrochloric acid (hydrogen chloride in water) and
+            sodium hydroxide solution (sodium hydroxide in water). Sodium hydroxide solution is alkaline, the counterpart of
+            acidic; such solutions are also called alkalis. Predict first.
       - type: single-choice
         id: vermutung-lampe
         text:

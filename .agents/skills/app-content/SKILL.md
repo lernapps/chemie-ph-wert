@@ -23,6 +23,10 @@ Kapitel `loesungen`, Seiten in `src/loesungen/`:
 
 Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaerung` („So erklärst du es“), `uebung`. Erst Versuch, dann Deutung. Jedes Bild trägt die Marke Stoff, Teilchen oder Formel. Ziel der Seite am Anfang, nächster Schritt am Ende. Mindestens vier Übungen, höchstens 350 Wörter Lesetext. Musterseite: `indikatoren` (Aufbau abschauen: Geschichte, C-02, Begriffe als `definition`, Figur zwischen die Textblöcke, Hinweisbox für zu Hause, Schlusssatz mit nächstem Schritt).
 
+## Einstiege
+
+Regel: `vorgaben:konzepte/epic/einstieg.md` (Nachtrag 4). Der erste Absatz jeder Lernseite (de und en) holt jemanden ab, der die Seite als erste öffnet: Welt (Chemielabor), Rolle („Stell dir vor, du …“), neues Ding, Frage; neue Wörter erst einführen. Erste Lernseite `indikatoren`: alle Schritte in drei bis fünf kurzen Sätzen. Folgeseiten: Ort und Rolle in ein bis zwei Sätzen, kein „Du weißt jetzt“ oder „Du kennst“ als Voraussetzung. Kein Vermutungsergebnis verraten. Bei Salzsäure und Natronlauge schaut man zu oder prüft, ohne Anleitung; Gefahrenhinweise bleiben beim Versuch. `recap`-Seiten ohne Welt und Rolle.
+
 ## Terminology
 
 „du“/„you“, Deutsch und Englisch vollständig. „alkalisch“ (Lösung), „Base“ (Teilchen), nie „basische Lösung“. „Oxonium-Ion H₃O⁺“, „Hydroxid-Ion OH⁻“, nie Hydronium oder H⁺ als Teilchen in Wasser. „Wasser“ Stoff, „Wasser-Molekül“ Teilchen. „Kochsalz (Natriumchlorid)“ beim ersten Mal. Fachwörter je Seite kurz erklären, einmal als `definition` ins Glossar. pH ohne Einheit, Komma im Deutschen. Werte gelten bei 25 °C.
