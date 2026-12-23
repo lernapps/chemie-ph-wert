@@ -43,21 +43,25 @@ What happens to the pH value when you dilute acidic or alkaline solutions.
 
 ### What you see
 
-Imagine you are watching in a chemistry lab: hydrochloric acid, an acidic solution with charged particles called
-oxonium ions H₃O⁺, is diluted with water. What happens to its pH value, the number for how acidic it is? Predict
-first, then watch. The acid is diluted with freshly boiled distilled water.
+Today hydrochloric acid is diluted with water in the lab. You watch. Hydrochloric acid is an acidic solution.
+The pH value is the number for how acidic it is.
+What happens to this number during dilution? Predict first, then watch.
 
 - Exercise `wohin` (below)
 
-Interactive: Experiment with safety goggles. Hydrochloric acid with pH 2 is red with universal indicator, strongly diluted yellow, diluted even more green.
+Interactive: Experiment with safety goggles. Hydrochloric acid with pH 2 is red with universal indicator, strongly diluted with freshly boiled distilled water yellow, diluted even more green.
 
 ### How to explain it
 
 - **dilute**: To mix a solution with more water. Diluting tenfold means: at the end there is ten times as much solution.
 
+Hydrochloric acid contains oxonium ions (H₃O⁺). These are charged particles. They make the solution acidic.
+
+Hydroxide ions (OH⁻) are other charged particles. Alkaline is the counterpart of acidic.
+
 **Remember: Safety**
 
-When diluting acids or alkalis that are not yet diluted: the water goes into the container first, then you
+Alkalis are alkaline solutions. When diluting acids or alkalis that are not yet diluted: the water goes into the container first, then you
 pour the acid or alkaline solution into it, never the other way round.
 
 Interactive: Before diluting: The section holds 4 oxonium ions and 4 chloride ions between water molecules. After diluting: A section of the same size now holds only 1 ion of each kind, the rest is water. The picture shows a dilution to four times the amount, not ten times.
@@ -95,12 +99,12 @@ Looking back: the colour shows the state, the pH value says how strongly, and th
 - Task: Hydrochloric acid with pH 2 is diluted with a lot of water. Where does the pH value go?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ It stays at 2. – Then the number of oxonium ions per amount of solution would have stayed the same.
-  - ✗ It drops below 2. – A smaller number means more acidic. Does water make the solution more acidic?
-  - ✓ It rises to close to 7. – The solution becomes less and less acidic.
-  - ✗ It rises far above 7. – Above 7 would be alkaline. Where would the hydroxide ions come from?
+  - ✗ It stays at 2. – Does the liquid then stay just as acidic? Check in the experiment.
+  - ✗ It drops below 2. – Can water make the solution even more acidic? Check in the experiment.
+  - ✓ It rises to close to 7. – Does the solution become less acidic with a lot of water? Check in the experiment.
+  - ✗ It rises far above 7. – Can water lift the number above 7? Check in the experiment.
 - Solution: It rises to close to 7.
-- Explanation: Water makes an acid less acidic, but never alkaline.
+- Explanation: Watch the colour in the experiment.
 - Link: [../?via=tutor#wohin](../?via=tutor#wohin)
 
 ### Exercise zehnfach

@@ -43,11 +43,10 @@ Acidic solutions contain oxonium ions, alkaline ones hydroxide ions.
 
 ### What you see
 
-Imagine you are examining solutions in a chemistry lab, that is, liquids with substances dissolved in them. You
-can test whether a solution is acidic, but what is in it? A small device helps, the tester: its lamp lights up
-when a current flows through the liquid. You test sugar water, hydrochloric acid (hydrogen chloride in water) and
-sodium hydroxide solution (sodium hydroxide in water). Sodium hydroxide solution is alkaline, the counterpart of
-acidic; such solutions are also called alkalis. Predict first.
+In the lab there are three glasses: sugar water, hydrochloric acid and sodium hydroxide solution.
+All three look like water. A tester with a lamp helps.
+If a current flows through the liquid, the lamp lights up.
+What is in the glasses?
 
 - Exercise `vermutung-lampe` (below)
 
@@ -55,10 +54,13 @@ Interactive: Experiment with safety goggles. The lamp stays off in sugar water a
 
 ### How to explain it
 
+Hydrochloric acid is an acidic solution. Sodium hydroxide solution is an alkaline solution. Alkaline is the counterpart of acidic.
+
 A current flows through a solution when charged particles move in it. So hydrochloric acid and sodium hydroxide solution
 contain many **ions**, sugar water hardly any. In a particle picture it would look almost like pure water, just with sugar molecules
 in between. Switch between hydrochloric acid, pure water and sodium hydroxide solution: which ions do you see,
 and which are there more of? The picture is not to scale.
+The names in the picture are explained below it.
 
 Interactive: Hydrochloric acid: Many oxonium ions and chloride ions between water molecules. The very few hydroxide ions are not drawn. Pure water: Almost only water molecules, plus equal numbers of oxonium and hydroxide ions. In reality they are much rarer. Sodium hydroxide solution: Many hydroxide ions and sodium ions between water molecules. The very few oxonium ions are not drawn.
 
@@ -68,7 +70,9 @@ Interactive: Hydrochloric acid: Many oxonium ions and chloride ions between wate
 
 - **Hydroxide ion (OH⁻)**: A negatively charged particle of O and H. Alkaline solutions contain more of them than pure water.
 
-As a formula: hydrogen chloride (HCl) and water form ions. Solid sodium hydroxide (NaOH) already consists of ions; in water they separate.
+Hydrogen chloride (HCl) is a gas. As a formula: HCl and water form ions. This gives hydrochloric acid.
+
+Sodium hydroxide (NaOH) is a white solid. It already consists of ions. In water they separate. This gives sodium hydroxide solution.
 
 $\ce{HCl + H2O -> H3O+ + Cl-}$
 

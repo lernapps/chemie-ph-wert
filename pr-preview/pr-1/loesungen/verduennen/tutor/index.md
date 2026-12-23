@@ -43,21 +43,25 @@ Was mit dem pH-Wert passiert, wenn du saure oder alkalische Lösungen verdünnst
 
 ### Das siehst du
 
-Stell dir vor, du schaust im Chemielabor zu: Salzsäure, eine saure Lösung mit geladenen Teilchen, den
-Oxonium-Ionen H₃O⁺, wird mit Wasser verdünnt. Was passiert dabei mit ihrem pH-Wert, der Zahl dafür, wie sauer
-sie ist? Vermute zuerst, sieh dann zu. Verdünnt wird mit frisch abgekochtem destilliertem Wasser.
+Im Labor wird heute Salzsäure mit Wasser verdünnt. Du schaust zu. Salzsäure ist eine saure Lösung.
+Der pH-Wert ist die Zahl dafür, wie sauer sie ist.
+Was passiert beim Verdünnen mit dieser Zahl? Vermute zuerst, sieh dann zu.
 
 - Aufgabe `wohin` (unten)
 
-Interaktiv: Versuch mit Schutzbrille. Salzsäure mit pH 2 ist mit Universalindikator rot, stark verdünnt gelb, noch stärker verdünnt grün.
+Interaktiv: Versuch mit Schutzbrille. Salzsäure mit pH 2 ist mit Universalindikator rot, mit frisch abgekochtem destilliertem Wasser stark verdünnt gelb, noch stärker verdünnt grün.
 
 ### So erklärst du es
 
 - **verdünnen**: Eine Lösung mit mehr Wasser mischen. Auf das Zehnfache verdünnen heißt: Am Ende ist es zehnmal so viel Lösung.
 
+Salzsäure enthält Oxonium-Ionen (H₃O⁺). Das sind geladene Teilchen. Sie machen die Lösung sauer.
+
+Hydroxid-Ionen (OH⁻) sind andere geladene Teilchen. Alkalisch ist das Gegenstück zu sauer.
+
 **Merke: Sicherheit**
 
-Beim Verdünnen unverdünnter Säuren oder Laugen gilt: Erst kommt das Wasser ins Gefäß, dann gießt du die
+Laugen sind alkalische Lösungen. Beim Verdünnen unverdünnter Säuren oder Laugen gilt: Erst kommt das Wasser ins Gefäß, dann gießt du die
 Säure oder Lauge hinein, nie umgekehrt.
 
 Interaktiv: Vor dem Verdünnen: Im Ausschnitt sind 4 Oxonium-Ionen und 4 Chlorid-Ionen zwischen Wasser-Molekülen. Nach dem Verdünnen: Im gleich großen Ausschnitt ist nur noch je 1 Ion davon, der Rest ist Wasser. Das Bild zeigt eine Verdünnung auf das Vierfache, nicht auf das Zehnfache.
@@ -96,12 +100,12 @@ Rückblick: Die Farbe zeigt den Zustand, der pH-Wert sagt wie stark, und die Ion
 - Aufgabe: Salzsäure mit pH 2 wird mit sehr viel Wasser verdünnt. Wohin läuft der pH-Wert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er bleibt bei 2. – Dann wäre die Zahl der Oxonium-Ionen je Menge Lösung gleich geblieben.
-  - ✗ Er sinkt unter 2. – Kleinere Zahl heißt saurer. Wird die Lösung durch Wasser saurer?
-  - ✓ Er steigt auf nahe 7. – Die Lösung wird immer weniger sauer.
-  - ✗ Er steigt bis weit über 7. – Über 7 wäre alkalisch. Woher kämen die Hydroxid-Ionen?
+  - ✗ Er bleibt bei 2. – Bleibt die Flüssigkeit dann gleich sauer? Prüfe das im Versuch.
+  - ✗ Er sinkt unter 2. – Kann Wasser die Lösung noch saurer machen? Prüfe das im Versuch.
+  - ✓ Er steigt auf nahe 7. – Wird die Lösung mit viel Wasser weniger sauer? Prüfe das im Versuch.
+  - ✗ Er steigt bis weit über 7. – Kann Wasser die Zahl über 7 heben? Prüfe das im Versuch.
 - Lösung: Er steigt auf nahe 7.
-- Erklärung: Wasser macht eine Säure weniger sauer, aber nie alkalisch.
+- Erklärung: Achte im Versuch auf die Farbe.
 - Link: [../?via=tutor#wohin](../?via=tutor#wohin)
 
 ### Aufgabe zehnfach

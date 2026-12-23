@@ -43,11 +43,9 @@ Saure Lösungen enthalten Oxonium-Ionen, alkalische Hydroxid-Ionen.
 
 ### Das siehst du
 
-Stell dir vor, du untersuchst im Chemielabor Lösungen, also Flüssigkeiten mit gelösten Stoffen. Du kannst prüfen,
-ob eine Lösung sauer ist, aber was steckt in ihr? Dabei hilft ein kleines Gerät, der Prüfer: Seine Lampe leuchtet,
-wenn durch die Flüssigkeit Strom fließt. Geprüft werden Zuckerwasser, Salzsäure (Chlorwasserstoff in Wasser) und
-Natronlauge (Natriumhydroxid in Wasser). Natronlauge ist alkalisch, das Gegenstück zu sauer; solche Lösungen
-heißen auch Laugen. Vermute zuerst.
+Im Labor stehen drei Gläser: Zuckerwasser, Salzsäure und Natronlauge. Alle drei sehen aus wie Wasser.
+Ein Prüfgerät mit einer Lampe hilft weiter. Fließt Strom durch die Flüssigkeit, leuchtet die Lampe.
+Was steckt in den Gläsern?
 
 - Aufgabe `vermutung-lampe` (unten)
 
@@ -55,10 +53,13 @@ Interaktiv: Versuch mit Schutzbrille. Die Lampe bleibt bei Zuckerwasser aus und 
 
 ### So erklärst du es
 
+Salzsäure ist eine saure Lösung. Natronlauge ist eine alkalische Lösung. Alkalisch ist das Gegenstück zu sauer.
+
 Strom fließt durch eine Lösung, wenn geladene Teilchen darin wandern. Salzsäure und Natronlauge enthalten also viele **Ionen**,
 Zuckerwasser fast keine. Im Teilchenbild sähe es fast wie reines Wasser aus, nur mit Zucker-Molekülen
 dazwischen. Schalte zwischen Salzsäure, reinem Wasser und Natronlauge um: Welche Ionen siehst du, und von welchem
 mehr? Das Bild ist kein Maßstab.
+Die Namen im Bild werden darunter erklärt.
 
 Interaktiv: Salzsäure: Viele Oxonium-Ionen und Chlorid-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Hydroxid-Ionen fehlen im Bild. Reines Wasser: Fast nur Wasser-Moleküle, dazu gleich viele Oxonium-Ionen und Hydroxid-Ionen. In echt sind sie viel seltener. Natronlauge: Viele Hydroxid-Ionen und Natrium-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Oxonium-Ionen fehlen im Bild.
 
@@ -68,7 +69,9 @@ Interaktiv: Salzsäure: Viele Oxonium-Ionen und Chlorid-Ionen zwischen Wasser-Mo
 
 - **Hydroxid-Ion (OH⁻)**: Ein negativ geladenes Teilchen aus O und H. Alkalische Lösungen enthalten mehr davon als reines Wasser.
 
-Als Formel: Aus Chlorwasserstoff (HCl) und Wasser entstehen Ionen. Im Feststoff Natriumhydroxid (NaOH) stecken schon Ionen; im Wasser trennen sie sich.
+Chlorwasserstoff (HCl) ist ein Gas. Als Formel: Aus HCl und Wasser entstehen Ionen. So bildet sich Salzsäure.
+
+Natriumhydroxid (NaOH) ist ein weißer Feststoff. Darin stecken schon Ionen. Im Wasser trennen sie sich. So entsteht Natronlauge.
 
 $\ce{HCl + H2O -> H3O+ + Cl-}$
 

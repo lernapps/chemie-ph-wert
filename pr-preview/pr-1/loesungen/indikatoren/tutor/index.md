@@ -44,9 +44,9 @@ Mit Indikatoren erkennen, ob eine Lösung sauer, neutral oder alkalisch ist.
 ### Das siehst du
 
 Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest in einem und findest drei Flaschen ohne
-Etikett: A, B und C. Darin sind Zitronensaft, Leitungswasser und Seifenlauge (Wasser mit Seife), doch was ist wo?
-Kosten darfst du im Labor nie, deshalb hilft dir ein Farbstoff, der **Universalindikator**. Beschreibe zuerst nur,
-was du siehst.
+Etikett: A, B und C. Darin sind Zitronensaft, Leitungswasser und Seifenlauge (Wasser mit Seife), doch was
+ist wo? Kosten darfst du im Labor nie. Deshalb hilft dir ein Farbstoff: der **Universalindikator**. Er ändert
+je nach Flüssigkeit seine Farbe. Beschreibe zuerst nur, was du siehst.
 
 Interaktiv: Versuch mit Schutzbrille. Mit Universalindikator wird die Flüssigkeit aus Flasche A blau, die aus B rot (vorher leicht gelb) und die aus C grün.
 

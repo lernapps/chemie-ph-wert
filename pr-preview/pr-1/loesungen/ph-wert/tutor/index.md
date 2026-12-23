@@ -43,15 +43,17 @@ Mit dem pH-Wert vergleichen, wie sauer oder alkalisch Lösungen sind.
 
 ### Vermute zuerst
 
-Stell dir vor, du prüfst im Chemielabor Flüssigkeiten mit Universalindikator, einem Farbstoff, der durch seine
-Farbe zeigt, ob eine Flüssigkeit sauer ist. In drei Gläsern wird die erste gelb, die zweite rot, die dritte
-orange: Welche ist am sauersten?
+Im Labor stehen heute drei Gläser mit Flüssigkeiten. Du prüfst sie mit Universalindikator.
+Das ist ein Farbstoff. Seine Farbe zeigt, ob etwas sauer ist.
+Die erste Flüssigkeit wird gelb, die zweite rot, die dritte orange.
+Welche Flüssigkeit ist am sauersten?
+Wie sauer etwas ist, sagt eine Zahl: der pH-Wert.
 
 - Aufgabe `vermutung-sauer` (unten)
 
 ### So erklärst du es
 
-Sauer und alkalisch sagen nur die Richtung. Der pH-Wert sagt auch, **wie stark**: Je weiter von 7 entfernt,
+Alkalisch ist das Gegenstück zu sauer. Sauer und alkalisch sagen nur die Richtung. Der pH-Wert sagt auch, **wie stark**: Je weiter von 7 entfernt,
 desto saurer oder alkalischer. Schiebe den Regler. Die Farben sind **Näherungen**.
 
 Interaktiv: Die pH-Skala reicht von 0 bis 14. Magensäure liegt bei 1,0 bis 1,5, Essig bei 2,5, Milch bei 6,5 und Seifenlauge bei 9 bis 10.
