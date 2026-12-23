@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: chemie/stoffe-und-teilchen
+title: { de: "Sauer, neutral, alkalisch", en: "Acidic, neutral, alkaline" }
+intro:
+  de: Wie findest du heraus, ob eine Lösung sauer, neutral oder alkalisch ist?
+  en: How can you find out whether a solution is acidic, neutral or alkaline?
+languages: [de, en]
+chapters: [thema]

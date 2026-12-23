@@ -1,0 +1,21 @@
+# Marken auf der pH-Skala (C-05), abgerufen 2026-12-23, Belege in docs/quellen.md.
+- name: { de: Zitronensaft, en: Lemon juice }
+  von: 2.4
+  bis: 2.4
+  quelle: { de: "Wikipedia, pH-Wert", en: "German Wikipedia, pH-Wert" }
+  url: { de: "https://de.wikipedia.org/wiki/PH-Wert", en: "https://de.wikipedia.org/wiki/PH-Wert" }
+- name: { de: Leitungswasser, en: Tap water }
+  von: 6.5
+  bis: 9.5
+  quelle:
+    { de: "Trinkwasserverordnung, Anlage 3 (Grenzwerte)", en: "German Drinking Water Ordinance, annex 3 (limits)" }
+  url:
+    {
+      de: "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_3.html",
+      en: "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_3.html",
+    }
+- name: { de: Seifenlauge, en: Soapy water }
+  von: 9
+  bis: 10
+  quelle: { de: "Wikipedia, pH-Wert (Eintrag Seife)", en: "German Wikipedia, pH-Wert (entry Seife)" }
+  url: { de: "https://de.wikipedia.org/wiki/PH-Wert", en: "https://de.wikipedia.org/wiki/PH-Wert" }

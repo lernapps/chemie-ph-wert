@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Sauer, neutral oder alkalisch", en: "Acidic, neutral or alkaline" }
+summary: { de: "Platzhalter: zeigt nur die pH-Skala.", en: "Placeholder: shows only the pH scale." }
+pages: [einstieg]
