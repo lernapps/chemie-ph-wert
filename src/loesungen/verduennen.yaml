@@ -1,0 +1,327 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Verdünnen", en: "Diluting" }
+description:
+  {
+    de: "Was mit dem pH-Wert passiert, wenn du saure oder alkalische Lösungen verdünnst.",
+    en: "What happens to the pH value when you dilute acidic or alkaline solutions.",
+  }
+competencies: [ionen-in-sauren-und-alkalischen-loesungen]
+blocks:
+  - type: section
+    id: versuch
+    title: { de: "Das siehst du", en: "What you see" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Du kennst die Ionen in Salzsäure. Jetzt kommt Wasser dazu. Vermute zuerst, sieh dann zu.
+          en: |
+            You know the ions in hydrochloric acid. Now water is added. Guess first, then watch.
+      - type: single-choice
+        id: wohin
+        text:
+          {
+            de: "Salzsäure mit pH 2 wird mit sehr viel Wasser verdünnt. Wohin läuft der pH-Wert?",
+            en: "Hydrochloric acid with pH 2 is diluted with a lot of water. Where does the pH value go?",
+          }
+        options:
+          - text: { de: "Er bleibt bei 2.", en: "It stays at 2." }
+            correct: false
+            info:
+              {
+                de: "Dann wäre die Zahl der Oxonium-Ionen je Menge Lösung gleich geblieben.",
+                en: "Then the number of oxonium ions per amount of solution would have stayed the same.",
+              }
+          - text: { de: "Er sinkt unter 2.", en: "It drops below 2." }
+            correct: false
+            info:
+              {
+                de: "Kleinere Zahl heißt saurer. Wird die Lösung durch Wasser saurer?",
+                en: "A smaller number means more acidic. Does water make the solution more acidic?",
+              }
+          - text: { de: "Er steigt auf nahe 7.", en: "It rises to close to 7." }
+            correct: true
+            info: { de: "Die Lösung wird immer weniger sauer.", en: "The solution becomes less and less acidic." }
+          - text: { de: "Er steigt bis weit über 7.", en: "It rises far above 7." }
+            correct: false
+            info:
+              {
+                de: "Über 7 wäre alkalisch. Woher kämen die Hydroxid-Ionen?",
+                en: "Above 7 would be alkaline. Where would the hydroxide ions come from?",
+              }
+        explanation:
+          {
+            de: "Wasser macht eine Säure weniger sauer, aber nie alkalisch.",
+            en: "Water makes an acid less acidic, but never alkaline.",
+          }
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: []
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              {
+                de: "Ein Becherglas mit Flüssigkeit. Was man sieht, steht im Satz darunter.",
+                en: "A beaker with liquid. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+          schritte:
+            - satz:
+                {
+                  de: "Glas 1: Salzsäure mit pH 2 und Universalindikator. Die Flüssigkeit ist rot.",
+                  en: "Glass 1: hydrochloric acid with pH 2 and universal indicator. The liquid is red.",
+                }
+              inhalt: { fluessig: 0.7, farbe: rot }
+              stand: {}
+            - satz:
+                {
+                  de: "Glas 2: aus Glas 1, auf das 10 000-Fache verdünnt, mit Universalindikator. Die Flüssigkeit ist gelb.",
+                  en: "Glass 2: from glass 1, diluted 10,000 times, with universal indicator. The liquid is yellow.",
+                }
+              inhalt: { fluessig: 0.7, farbe: gelb }
+              stand: {}
+            - satz:
+                {
+                  de: "Glas 3: aus Glas 2, noch einmal auf das 10 000-Fache verdünnt. Die Flüssigkeit ist grün.",
+                  en: "Glass 3: from glass 2, diluted 10,000 times again. The liquid is green.",
+                }
+              inhalt: { fluessig: 0.7, farbe: gruen }
+              stand: {}
+        nojs:
+          {
+            de: "Versuch mit Schutzbrille. Salzsäure mit pH 2 ist mit Universalindikator rot, stark verdünnt gelb, noch stärker verdünnt grün.",
+            en: "Experiment with safety goggles. Hydrochloric acid with pH 2 is red with universal indicator, strongly diluted yellow, diluted even more green.",
+          }
+  - type: section
+    id: erklaerung
+    title: { de: "So erklärst du es", en: "How to explain it" }
+    blocks:
+      - type: definition
+        term: { de: "verdünnen", en: "dilute" }
+        explanation:
+          {
+            de: "Wasser zu einer Lösung geben. Auf das Zehnfache verdünnen heißt: Am Ende ist es zehnmal so viel Lösung.",
+            en: "To add water to a solution. Diluting ten times means: at the end there is ten times as much solution.",
+          }
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: ion
+          texte:
+            ebene: { de: Teilchen, en: Particles }
+            wahl: { de: Lösung, en: Solution }
+            pause: { de: Pause, en: Pause }
+            weiter: { de: Bewegen, en: Move }
+          arten:
+            - id: w
+              name: { de: "Wasser-Molekül", en: "water molecule" }
+              kugeln:
+                [
+                  { symbol: { de: H, en: H }, x: -18, y: 13 },
+                  { symbol: { de: H, en: H }, x: 18, y: 13 },
+                  { symbol: { de: O, en: O }, x: 0, y: 0 },
+                ]
+            - id: h3o
+              name: { de: "Oxonium-Ion", en: "oxonium ion" }
+              ladung: 1
+              kugeln:
+                [
+                  { symbol: { de: H, en: H }, x: -18, y: 13 },
+                  { symbol: { de: H, en: H }, x: 18, y: 13 },
+                  { symbol: { de: H, en: H }, x: 0, y: -20 },
+                  { symbol: { de: O, en: O }, x: 0, y: 0 },
+                ]
+            - id: cl
+              name: { de: "Chlorid-Ion", en: "chloride ion" }
+              ladung: -1
+              kugeln: [{ symbol: { de: Cl, en: Cl }, x: 0, y: 0 }]
+          szenen:
+            - id: vorher
+              name: { de: "Vor dem Verdünnen", en: "Before diluting" }
+              anordnung: geloest
+              satz:
+                {
+                  de: "Im Ausschnitt sind 8 Oxonium-Ionen und 8 Chlorid-Ionen zwischen Wasser-Molekülen.",
+                  en: "The section holds 8 oxonium ions and 8 chloride ions between water molecules.",
+                }
+              teilchen: [{ art: w, anzahl: 8 }, { art: h3o, anzahl: 8 }, { art: cl, anzahl: 8 }]
+            - id: nachher
+              name: { de: "Nach dem Verdünnen", en: "After diluting" }
+              anordnung: geloest
+              satz:
+                {
+                  de: "Im gleich großen Ausschnitt ist nur noch je 1 Ion davon, der Rest ist Wasser. Das Bild ist kein Maßstab.",
+                  en: "A section of the same size now holds only 1 ion of each kind, the rest is water. The picture is not to scale.",
+                }
+              teilchen: [{ art: w, anzahl: 18 }, { art: h3o, anzahl: 1 }, { art: cl, anzahl: 1 }]
+        nojs:
+          de: |
+            Vor dem Verdünnen: Im Ausschnitt sind 8 Oxonium-Ionen und 8 Chlorid-Ionen zwischen Wasser-Molekülen. Nach dem Verdünnen: Im gleich großen Ausschnitt ist nur noch je 1 Ion davon, der Rest ist Wasser. Das Bild ist kein Maßstab.
+          en: |
+            Before diluting: The section holds 8 oxonium ions and 8 chloride ions between water molecules. After diluting: A section of the same size now holds only 1 ion of each kind, the rest is water. The picture is not to scale.
+      - type: text
+        text:
+          de: |
+            Die Ionen verschwinden nicht, sie verteilen sich auf mehr Lösung. Ein **pH-Schritt** nach oben heißt: zehnmal so wenige
+            Oxonium-Ionen in gleich viel Lösung. Ein Schritt nach unten heißt zehnmal so viele.
+
+            Bei starken Säuren wie Salzsäure steigt der pH-Wert deshalb um 1, wenn du auf das Zehnfache verdünnst. Nahe 7 zählen aber die
+            Ionen des Wassers mit: Über 7 kommst du nie. Laugen wie Natronlauge laufen genauso von oben auf 7 zu.
+          en: |
+            The ions do not disappear, they spread over more solution. One **pH step** up means: ten times fewer oxonium ions in the same
+            amount of solution. One step down means ten times as many.
+
+            With strong acids like hydrochloric acid the pH therefore rises by 1 when you dilute ten times. Close to 7, however, the ions
+            of water count too: you never get above 7. Alkaline solutions like sodium hydroxide solution approach 7 from above in the same way.
+      - type: vue-component
+        component: PhSkalaAnzeige
+        props:
+          indikatoren: { data: indikatoren }
+          ionen: true
+          wert: 2
+          texte:
+            regler: { de: pH-Wert, en: pH value }
+            sauer: { de: sauer, en: acidic }
+            neutral: { de: neutral, en: neutral }
+            alkalisch: { de: alkalisch, en: alkaline }
+            satz: { de: "pH {ph}: {bereich}.", en: "pH {ph}: {bereich}." }
+            ionenNeutral:
+              de: Oxonium-Ionen (H₃O⁺) und Hydroxid-Ionen (OH⁻) sind gleich viele, von beiden nur sehr wenige.
+              en: There are equal numbers of oxonium ions (H₃O⁺) and hydroxide ions (OH⁻), and very few of each.
+            ionenSauer:
+              de: "Es gibt mehr Oxonium-Ionen (H₃O⁺) als Hydroxid-Ionen (OH⁻), und zwar {faktor}-mal so viele (eine 1 mit {nullen} Nullen)."
+              en: "There are more oxonium ions (H₃O⁺) than hydroxide ions (OH⁻): {faktor} times as many (a 1 with {nullen} zeros)."
+            ionenAlkalisch:
+              de: "Es gibt mehr Hydroxid-Ionen (OH⁻) als Oxonium-Ionen (H₃O⁺), und zwar {faktor}-mal so viele (eine 1 mit {nullen} Nullen)."
+              en: "There are more hydroxide ions (OH⁻) than oxonium ions (H₃O⁺): {faktor} times as many (a 1 with {nullen} zeros)."
+            stoffe: { de: "Die drei Flüssigkeiten auf der Skala", en: The three liquids on the scale }
+            punkt: { de: "pH etwa {von}", en: "pH about {von}" }
+            spanne: { de: "pH {von} bis {bis}", en: "pH {von} to {bis}" }
+            quelle: { de: Quelle, en: Source }
+            dezimal: { de: ",", en: "." }
+        nojs:
+          {
+            de: "Bei pH 7 sind Oxonium- und Hydroxid-Ionen gleich viele. Bei jedem Schritt nach unten überwiegen die Oxonium-Ionen stärker, nach oben die Hydroxid-Ionen. Die Farben sind Näherungen.",
+            en: "At pH 7 oxonium and hydroxide ions are equal in number. Each step down, oxonium ions predominate more; each step up, hydroxide ions. The colours are approximations.",
+          }
+      - type: text
+        text:
+          de: |
+            Schiebe den Regler und lies den Satz zu den Ionen. Die Farben sind **Näherungen**.
+          en: |
+            Move the slider and read the sentence about the ions. The colours are **approximations**.
+  - type: section
+    id: uebung
+    title: { de: "Übung", en: "Practice" }
+    blocks:
+      - type: generated
+        id: zehnfach
+        given:
+          s: { pick: 1, from: { data: verduennungen } }
+          k: { int: [1, 3] }
+        where:
+          - "(s.richtung == 1 and s.ph + k <= 6) or (s.richtung == 0 - 1 and s.ph - k >= 8)"
+        task:
+          text:
+            de: "{{s.name}} hat pH {{s.ph}}. Du verdünnst {{k}}-mal nacheinander auf das Zehnfache. Welchen pH-Wert hat die Lösung dann?"
+            en: "{{s.name}} has pH {{s.ph}}. You dilute it ten times, {{k}} time(s) in a row. What is the pH value of the solution then?"
+        answer: { value: "s.ph + s.richtung * k", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "s.ph - s.richtung * k"
+            message:
+              {
+                de: "Falsche Richtung: Verdünnen rückt den pH-Wert zur 7 hin, nicht von ihr weg.",
+                en: "Wrong direction: diluting moves the pH value towards 7, not away from it.",
+              }
+          - value: "s.ph"
+            message:
+              {
+                de: "Mit mehr Wasser sind weniger Ionen in gleich viel Lösung, also ändert sich der pH-Wert.",
+                en: "With more water there are fewer ions in the same amount of solution, so the pH value changes.",
+              }
+        hint:
+          {
+            de: "Ein Verdünnen auf das Zehnfache ist ein pH-Schritt. Überlege, in welche Richtung 7 liegt.",
+            en: "Diluting ten times is one pH step. Think about which direction 7 is in.",
+          }
+      - type: number
+        id: wie-viel-weniger
+        text:
+          {
+            de: "Salzsäure wird von pH 2 auf pH 5 verdünnt. Wie viel Mal weniger Oxonium-Ionen sind dann in gleich viel Lösung?",
+            en: "Hydrochloric acid is diluted from pH 2 to pH 5. How many times fewer oxonium ions are then in the same amount of solution?",
+          }
+        answer: 1000
+        tolerance: 0
+        mistakes:
+          - answer: 3
+            message:
+              {
+                de: "Das ist die Zahl der Schritte. Jeder Schritt steht für den Faktor 10, und die Faktoren werden malgenommen.",
+                en: "That is the number of steps. Each step stands for a factor of 10, and the factors are multiplied.",
+              }
+          - answer: 30
+            message:
+              {
+                de: "Du hast die Zehner addiert. Die Faktoren der Schritte werden malgenommen.",
+                en: "You added the tens. The factors of the steps are multiplied.",
+              }
+        hint:
+          {
+            de: "Überlege, was ein einzelner Schritt bedeutet, und wende ihn für jeden Schritt an.",
+            en: "Think about what a single step means and apply it for each step.",
+          }
+        explanation:
+          {
+            de: "Jeder pH-Schritt steht für den Faktor 10, und mehrere Schritte multiplizieren sich.",
+            en: "Each pH step stands for a factor of 10, and several steps multiply.",
+          }
+      - type: single-choice
+        id: sehr-oft
+        text:
+          {
+            de: "Salzsäure mit pH 5 wird noch auf das 1000-Fache verdünnt. Welchen pH-Wert hat sie etwa?",
+            en: "Hydrochloric acid with pH 5 is diluted another 1000 times. What is its pH value roughly?",
+          }
+        options:
+          - text: { de: "8", en: "8" }
+            correct: false
+            info:
+              {
+                de: "Über 7 wäre die Lösung alkalisch. Wasser bringt keine zusätzlichen Hydroxid-Ionen als Überschuss mit.",
+                en: "Above 7 the solution would be alkaline. Water brings no surplus of hydroxide ions.",
+              }
+          - text: { de: "5", en: "5" }
+            correct: false
+            info:
+              {
+                de: "Mit mehr Wasser bleibt der Wert nicht gleich.",
+                en: "With more water the value does not stay the same.",
+              }
+          - text: { de: "nahe 7", en: "close to 7" }
+            correct: true
+            info: { de: "Nahe 7 zählen die Ionen des Wassers mit.", en: "Close to 7 the ions of water count too." }
+          - text: { de: "2", en: "2" }
+            correct: false
+            info:
+              {
+                de: "Kleinere Zahl heißt saurer. Wasser macht nicht saurer.",
+                en: "A smaller number means more acidic. Water does not make it more acidic.",
+              }
+        explanation:
+          {
+            de: "Verdünnen führt immer näher an 7, aber nicht darüber hinaus.",
+            en: "Diluting leads ever closer to 7, but not beyond.",
+          }
+      - type: text
+        text:
+          de: |
+            Rückblick: Die Farbe zeigt den Zustand, der pH-Wert sagt wie stark, und die Ionen erklären beides.
+          en: |
+            Looking back: the colour shows the state, the pH value says how strongly, and the ions explain both.

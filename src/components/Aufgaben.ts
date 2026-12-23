@@ -6,3 +6,9 @@ export const naivNaeher = {
   groesste: (l: { name: string; ph: number }[]) => l.reduce((a, b) => (b.ph > a.ph ? b : a)).name,
   erste: (l: { name: string }[]) => l[0]!.name,
 };
+
+/** zehnfach: die größte Zahl der Aufgabe, oder die zuerst genannte (beides der Ausgangswert oder die Schritte). */
+export const naivZehnfach = {
+  groesste: (ph: number, k: number) => Math.max(ph, k),
+  erste: (ph: number) => ph,
+};

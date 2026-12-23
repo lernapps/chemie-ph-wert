@@ -1,0 +1,8 @@
+# Ausgangslösungen für den Generator `zehnfach`: starke Säure und starke Lauge (ganze pH-Werte, 25 °C).
+# richtung: wohin sich der pH-Wert beim Verdünnen bewegt. Beleg in docs/quellen.md (Verdünnungsreihe).
+- { name: { de: Salzsäure, en: Hydrochloric acid }, ph: 1, richtung: 1 }
+- { name: { de: Salzsäure, en: Hydrochloric acid }, ph: 2, richtung: 1 }
+- { name: { de: Salzsäure, en: Hydrochloric acid }, ph: 3, richtung: 1 }
+- { name: { de: Natronlauge, en: Sodium hydroxide solution }, ph: 11, richtung: -1 }
+- { name: { de: Natronlauge, en: Sodium hydroxide solution }, ph: 12, richtung: -1 }
+- { name: { de: Natronlauge, en: Sodium hydroxide solution }, ph: 13, richtung: -1 }

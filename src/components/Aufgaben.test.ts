@@ -4,7 +4,7 @@ import { parse } from "yaml";
 import { generate } from "../../node_modules/@lernapps/app-templates/runtime/explainer/generated/values.ts";
 import { Localized } from "../../node_modules/@lernapps/app-templates/runtime/explainer/expression.ts";
 import { Fraction } from "../../node_modules/@lernapps/app-templates/runtime/explainer/fraction.ts";
-import { naivNaeher } from "./Aufgaben.ts";
+import { naivNaeher, naivZehnfach } from "./Aufgaben.ts";
 
 const SEEDS = 67;
 const dateien = import.meta.glob<string>("../{data,loesungen}/*.yaml", {
@@ -38,6 +38,28 @@ describe("welche-naeher", () => {
       const q = quoten(
         richtig,
         l.map((liste) => JSON.stringify(loeser(liste))),
+      );
+      expect(q.falsch).toBeGreaterThanOrEqual(0.7);
+      expect(q.haeufigste).toBeLessThanOrEqual(0.3);
+    });
+  }
+});
+
+describe("zehnfach", () => {
+  const spec = aufgabe("verduennen", "zehnfach");
+  const data = { verduennungen: lies("data/verduennungen.yaml") };
+  const tasks = Array.from({ length: SEEDS }, (_, seed) => generate(spec, seed, data));
+  const gezogen = tasks.map((t) => ({
+    ph: (einfach(t.values["s"]) as { ph: number }).ph,
+    k: einfach(t.values["k"]) as number,
+  }));
+  const richtig = tasks.map((t) => String(einfach(t.answer)));
+
+  for (const [art, loeser] of Object.entries(naivZehnfach)) {
+    it(`naiv (${art}) liegt meist falsch`, () => {
+      const q = quoten(
+        richtig,
+        gezogen.map((g) => String(loeser(g.ph, g.k))),
       );
       expect(q.falsch).toBeGreaterThanOrEqual(0.7);
       expect(q.haeufigste).toBeLessThanOrEqual(0.3);
