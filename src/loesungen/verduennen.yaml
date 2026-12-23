@@ -16,11 +16,11 @@ blocks:
           de: |
             Stell dir vor, du schaust im Chemielabor zu: Salzsäure, eine saure Lösung mit geladenen Teilchen, den
             Oxonium-Ionen H₃O⁺, wird mit Wasser verdünnt. Was passiert dabei mit ihrem pH-Wert, der Zahl dafür, wie sauer
-            sie ist? Vermute zuerst, sieh dann zu. Verdünnt wird mit frisch abgekochtem destilliertem Wasser.
+            sie ist? Vermute zuerst, sieh dann zu.
           en: |
             Imagine you are watching in a chemistry lab: hydrochloric acid, an acidic solution with charged particles called
             oxonium ions H₃O⁺, is diluted with water. What happens to its pH value, the number for how acidic it is? Predict
-            first, then watch. The acid is diluted with freshly boiled distilled water.
+            first, then watch.
       - type: single-choice
         id: wohin
         text:
@@ -85,8 +85,8 @@ blocks:
               stand: {}
             - satz:
                 {
-                  de: "Glas 2: aus Glas 1, auf das 10 000-Fache verdünnt, pH etwa 6. Mit Universalindikator ist die Flüssigkeit gelb.",
-                  en: "Glass 2: from glass 1, diluted 10,000 times, pH about 6. With universal indicator the liquid is yellow.",
+                  de: "Glas 2: aus Glas 1, mit frisch abgekochtem destilliertem Wasser auf das 10 000-Fache verdünnt, pH etwa 6. Mit Universalindikator ist die Flüssigkeit gelb.",
+                  en: "Glass 2: from glass 1, diluted 10,000 times with freshly boiled distilled water, pH about 6. With universal indicator the liquid is yellow.",
                 }
               inhalt: { fluessig: 0.7, farbe: gelb }
               stand: {}
@@ -99,8 +99,8 @@ blocks:
               stand: {}
         nojs:
           {
-            de: "Versuch mit Schutzbrille. Salzsäure mit pH 2 ist mit Universalindikator rot, stark verdünnt gelb, noch stärker verdünnt grün.",
-            en: "Experiment with safety goggles. Hydrochloric acid with pH 2 is red with universal indicator, strongly diluted yellow, diluted even more green.",
+            de: "Versuch mit Schutzbrille. Salzsäure mit pH 2 ist mit Universalindikator rot, mit frisch abgekochtem destilliertem Wasser stark verdünnt gelb, noch stärker verdünnt grün.",
+            en: "Experiment with safety goggles. Hydrochloric acid with pH 2 is red with universal indicator, strongly diluted with freshly boiled distilled water yellow, diluted even more green.",
           }
   - type: section
     id: erklaerung
