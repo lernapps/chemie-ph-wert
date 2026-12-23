@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Stand: geplant, Seiten noch nicht gebaut. Die Einzelheiten je Seite (Versuche, Übungs-IDs, Ablenker, Verdünnungsreihe, Glossar) stehen im Plan `.vibe/plans/01-chemie-ph-wert.md`, „Content method“.
+Stand: Kapitel `loesungen` mit Musterseite `indikatoren` gebaut, drei Lernseiten und die Wiederholung fehlen. Die Einzelheiten je Seite (Versuche, Übungs-IDs, Ablenker, Verdünnungsreihe, Glossar) stehen im Plan `.vibe/plans/01-chemie-ph-wert.md`, „Content method“.
 
 ## Curriculum
 
@@ -21,7 +21,7 @@ Kapitel `loesungen`, Seiten in `src/loesungen/`:
 
 ## Content structure
 
-Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaerung` („So erklärst du es“), `uebung`. Erst Versuch, dann Deutung. Jedes Bild trägt die Marke Stoff, Teilchen oder Formel. Ziel der Seite am Anfang, nächster Schritt am Ende. Mindestens vier Übungen, höchstens 350 Wörter Lesetext. Musterseite: `indikatoren`.
+Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaerung` („So erklärst du es“), `uebung`. Erst Versuch, dann Deutung. Jedes Bild trägt die Marke Stoff, Teilchen oder Formel. Ziel der Seite am Anfang, nächster Schritt am Ende. Mindestens vier Übungen, höchstens 350 Wörter Lesetext. Musterseite: `indikatoren` (Aufbau abschauen: Geschichte, C-02, Begriffe als `definition`, Figur zwischen die Textblöcke, Hinweisbox für zu Hause, Schlusssatz mit nächstem Schritt).
 
 ## Terminology
 
@@ -41,7 +41,8 @@ Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaeru
 - C-02 `VersuchAnzeige`: Kopie aus `vorgaben:konzepte/komponenten/C-02/`, Herkunft im Dateikopf. Satz nennt nur Sichtbares. Sicherheit immer oben.
 - C-01 `ion`: von #420, nicht selbst bauen; Stelle bis dahin offen.
 - Bilder selbst gezeichnet (SVG) oder frei lizenziert mit Nachweis; `alt` je Sprache.
-- Versuche für zu Hause nur harmlos (Rotkohlsaft); Salzsäure und Natronlauge nur zeigen, ohne Mengen und Anleitung.
+- Tabellen höchstens drei Spalten mit kurzen Wörtern (360 px).
+- Versuche für zu Hause nur harmlos (Rotkohlsaft mit Zitronensaft, Kernseife, Leitungswasser; nie Reiniger mischen); Salzsäure und Natronlauge nur zeigen, ohne Mengen und Anleitung.
 
 ## Sources
 

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { plan-file: 1 }
+failedChecks: { checks-pass: 1, plan-file: 1 }
 ---
 
 # Plan: chemie-ph-wert, first version
@@ -29,7 +29,7 @@ Lernende bestimmen mit Indikatoren und pH-Wert, ob eine Lösung sauer, neutral o
 <!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
 
 - Archetyp explainer: lernapps/apps#424 gibt ein Explainer im Format 2 vor.
-- Keine Rückfragen an einen Menschen: Die Antworten unten stammen aus dem Issue und den Vorgaben. Recherche und Plan genehmigt der Orchestrator (Nachtrag 1), die Freigabe steht aus.
+- Keine Rückfragen an einen Menschen: Die Antworten unten stammen aus dem Issue und den Vorgaben. Recherche und Plan hat der Orchestrator genehmigt (Nachtrag 1, Commit 7d2be33).
 - Ein Kapitel, Sammel-Wiederholung und vier Lernseiten: je eine neue Idee pro Seite; `ph-wert-deuten` und `ionen-in-sauren-und-alkalischen-loesungen` brauchen je zwei.
 - Kein `scope` in `src/app.yaml`: keine `open-task`, kein Material eines Menschen.
 - Die Verdünnungsreihe nutzt Salzsäure (starke Säure): Nur bei starken Säuren ändert ein Verdünnen auf das Zehnfache den pH-Wert um 1 (guess: Zitronensaft bleibt deshalb weg).
@@ -37,7 +37,16 @@ Lernende bestimmen mit Indikatoren und pH-Wert, ob eine Lösung sauer, neutral o
 
 ## Notes
 
-**Die Haken an den zwei Haltepunkten (Recherche, Plan) sind keine Freigabe.** Sie wurden ohne Zustimmung gesetzt; die Zeilen „Creator:“ zitieren die Vorgaben, niemand hat Recherche oder Plan bestätigt. Beide sind offen und warten auf den Orchestrator (Nachtrag 1). Zurücknehmen ließ sich das hier nicht: `lernapps plan` hat keinen Befehl dafür, und die Prüfung `plan-file` lehnt die Änderung von Hand ab.
+**Freigabe der zwei Haltepunkte (Recherche, Plan):** Genehmigt: Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen (regeln.md, Nachtrag 1), Commit 7d2be33, 2026-12-23. Die Haken bleiben stehen; die Zeilen „Creator:“ zitieren nur die Vorgaben.
+
+**Auflagen des Orchestrators zur Freigabe** (eingearbeitet in „Content method“):
+- a) `stoffe-ordnen` ohne Bleichmittel (entfärbt Indikatoren); Magensäure, Essig, Milch mit abgerufener Quelle in `docs/quellen.md`.
+- b) Ein Satz Sicherheit: Reiniger nie mischen, ohne Mengen und Rezept.
+- c) Heimversuch: feste Seife (Kernseife); Flüssigseife ist oft hautneutral; Leitungswasser kann leicht alkalisch färben.
+- d) Vor `wie-viel-weniger` erklären: ein pH-Schritt = zehnmal so viele bzw. wenige Oxonium-Ionen.
+- e) Veröffentlichen, Listing und Push auf `main` entfallen (die Aufgaben unter „Commit“ dazu gelten nicht); Ende ist der PR `work` → `main`. Die Musterseite prüft ein frischer Agent als Lernender, ohne Halt.
+- f) Vor dem PR zwei Schlussprüfungen durch je einen neuen Agenten: Kind der Zielstufe (de und en); Chemie, Sicherheit, Bildrechte.
+- Unbelegtes steht im PR.
 
 <!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
 
@@ -120,6 +129,7 @@ Alle Quellen mit Stand in `docs/quellen.md`. Ungeprüft oder nicht erreichbar:
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
       Creator: Aus lernapps/apps#424 (kein Gespräch): „Er ist fertig entworfen und kann ohne Rückfrage umgesetzt werden.“
+      Genehmigt: Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen (regeln.md, Nachtrag 1), Commit 7d2be33, 2026-12-23.
 
 ### Answers
 
@@ -162,6 +172,7 @@ Aus lernapps/apps#424 und den Vorgaben, kein Interview:
 - [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
       Creator: Kein Gespräch; Beleg aus vorgaben, konzepte/README.md: „Stand: abgenommen (Mensch, 2026-12-23).“ und lernapps/apps#424: „kann ohne Rückfrage umgesetzt werden“
+      Genehmigt: Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen (regeln.md, Nachtrag 1), Commit 7d2be33, 2026-12-23.
 
 ### Content method
 
@@ -176,7 +187,7 @@ Kapitel `loesungen` („Sauer, neutral oder alkalisch“), ersetzt den Platzhalt
 | Seite (ID) | Baustein | Versuch oder Figur | Ebenen | Neue Idee |
 |---|---|---|---|---|
 | `das-brauchst-du` (recap) | `stoffeigenschaften-beschreiben`, `atome-ionen-und-molekuele-unterscheiden` | `self-test` | Stoff, Teilchen | nichts Neues: Stoffe an Eigenschaften beschreiben; Atom, Ion, Molekül |
-| `indikatoren` (**Musterseite**) | `ph-wert-deuten` | C-02: Universalindikator in Zitronensaft (rot), Leitungswasser (grün), Seifenlauge (blau); Tabelle mit Rotkohlsaft | Stoff | Ein Indikator zeigt durch seine Farbe: sauer, neutral, alkalisch |
+| `indikatoren` (**Musterseite**) | `ph-wert-deuten` | C-02: Universalindikator in Zitronensaft (rot), Leitungswasser (grün), Seifenlauge (blau); C-05 ohne `ionen` mit den drei Flüssigkeiten; Tabelle mit Rotkohlsaft; Heimversuch | Stoff | Ein Indikator zeigt durch seine Farbe: sauer, neutral, alkalisch |
 | `ph-wert` | `ph-wert-deuten` | C-05 ohne `ionen`, mit Haushaltsstoffen | Stoff | Der pH-Wert sagt als Zahl, wie sauer oder alkalisch |
 | `ionen` | `ionen-…` | C-02 Leitfähigkeit: Zuckerwasser (aus), Salzsäure und Natronlauge (an); Tabelle Teilchen; Stelle für C-01 `ion` | Stoff, Teilchen, Formel | Saure Lösungen enthalten mehr H₃O⁺, alkalische mehr OH⁻ |
 | `verduennen` | `ionen-…` | C-02 Verdünnungsreihe; C-05 mit `ionen`; Tabelle; Stelle für C-01 `ion` | Stoff, Teilchen | Weniger Oxonium-Ionen je Menge Lösung: der pH-Wert rückt zur 7 |
@@ -208,7 +219,7 @@ IDs je Seite; Ablenker sind die Fehlvorstellungen. `ordering` ohne Zahlen in den
 - `unbekannte-flasche` single-choice: Wie findest du es heraus? Ablenker: kosten (verboten), Aussehen, Geruch.
 
 **`ph-wert`**
-- `stoffe-ordnen` ordering: Magensäure, Essig, Milch, Seifenlauge, Bleichmittel von sauer nach alkalisch, mit ihren Indikatorfarben als Material.
+- `stoffe-ordnen` ordering: Magensäure, Essig, Milch, Seifenlauge von sauer nach alkalisch, mit ihren Indikatorfarben als Material (kein Bleichmittel: es entfärbt Indikatoren).
 - `welche-naeher` generated: vier Lösungen mit pH-Wert aus `src/data/loesungen.yaml`; gefragt „am stärksten sauer“ oder „am nächsten an neutral“. Test `naiv(task)` über 67 Seeds (naiv: größte oder erste Zahl).
 - `hoher-ph` true-false: „Je höher der pH-Wert, desto saurer.“ (falsch)
 - `nur-saeuren` single-choice: Bei welcher Flasche brauchst du eine Schutzbrille: auch bei der Lauge. Ablenker: nur bei Säuren, nur unter pH 3.
@@ -222,6 +233,7 @@ IDs je Seite; Ablenker sind die Fehlvorstellungen. `ordering` ohne Zahlen in den
 **`verduennen`**
 - `wohin` single-choice (Eröffnung): Ablenker: bleibt 2, sinkt, geht über 7 hinaus.
 - `zehnfach` generated, `number`: Salzsäure (pH 1 bis 3) oder Natronlauge (pH 11 bis 13), k = 1 bis 3 Mal auf das Zehnfache verdünnt, Ergebnis höchstens 6 bzw. mindestens 8. Fehler: falsche Richtung (s − k bzw. s + k), Ausgangswert unverändert. Test `naiv(task)`.
+- Vor `wie-viel-weniger` steht in `erklaerung`: Ein pH-Schritt nach oben heißt zehnmal so wenige Oxonium-Ionen, ein Schritt nach unten zehnmal so viele.
 - `wie-viel-weniger` number: von pH 2 nach pH 5: wie viel mal weniger H₃O⁺? Fehler: 3, 30.
 - `sehr-oft` single-choice: Salzsäure pH 5, noch 1000-fach verdünnt: nahe 7. Ablenker: 8, 5, 2.
 
@@ -231,7 +243,7 @@ Salzsäure pH 2 → auf das Zehnfache verdünnt pH 3 → 4 → 5 → 6 → nahe 
 
 ### Sicherheit
 
-Nachmachen zu Hause nur Rotkohlsaft mit Zitronensaft, Seife und Leitungswasser, ausdrücklich so genannt, mit Hinweis: nichts trinken, Seifenlauge und Zitronensaft nicht in die Augen. Salzsäure und Natronlauge zeigt die App nur. Einstufung vor dem Bau der Seite mit GESTIS abgleichen; was nicht abgeglichen ist, steht im PR als ungeprüft.
+Nachmachen zu Hause nur Rotkohlsaft mit Zitronensaft, fester Seife (Kernseife; Flüssigseife ist oft hautneutral) und Leitungswasser (kann leicht alkalisch färben), ausdrücklich so genannt, mit Hinweis: nichts trinken, Seifenlauge und Zitronensaft nicht in die Augen, Reiniger nie mischen. Salzsäure und Natronlauge zeigt die App nur. Einstufung vor dem Bau der Seite mit GESTIS abgleichen; was nicht abgeglichen ist, steht im PR als ungeprüft.
 
 ### Glossar (je ein `definition`-Block, beim ersten Vorkommen)
 
@@ -273,7 +285,9 @@ Nachmachen zu Hause nur Rotkohlsaft mit Zitronensaft, Seife und Leitungswasser, 
 - [ ] Seite ph-wert: C-05 mit Näherungs-Satz, Generator welche-naeher mit naiv-Test
 - [ ] Seite ionen: Leitfähigkeitsversuch, Teilchentabelle, Stelle für C-01 ion offen
 - [ ] Seite verduennen: Verdünnungsreihe, Generator zehnfach mit naiv-Test, Rückblick
-<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
+- [ ] Schlussprüfung als Kind der Zielstufe (neuer Agent, de und en), Funde beheben oder in den PR
+- [ ] Schlussprüfung Chemie, Sicherheit, Bildrechte (neuer Agent), Funde beheben oder in den PR; dann PR work nach main, ohne Veröffentlichen und Listing
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

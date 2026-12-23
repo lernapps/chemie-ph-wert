@@ -1,7 +1,17 @@
 # Stand
 
-Explainer zu lernapps/apps#424, Branch `work` (nie auf `main` pushen). Gerüst steht, C-05 ist gebaut, C-02 kopiert. Die Seiten fehlen:
-`src/thema/einstieg.yaml` ist ein Platzhalter, der den Einbau zeigt und ersetzt wird.
+Explainer zu lernapps/apps#424, Branch `work` (nie auf `main` pushen). Recherche und Plan sind genehmigt (Orchestrator, Commit 7d2be33, Auflagen im Plan unter „Notes“). Kapitel `loesungen` mit der Musterseite `indikatoren` (de, en) ist gebaut; der Platzhalter ist weg.
+
+## Für die nächsten Seiten
+
+- Reihenfolge in `src/loesungen/chapter.yaml`: `das-brauchst-du`, `indikatoren`, `ph-wert`, `ionen`, `verduennen`.
+- Muster: `src/loesungen/indikatoren.yaml`. Die Seite führt Lösung, Indikator, sauer, neutral, alkalisch ein und nennt den pH-Wert nur kurz („mehr“ gehört auf `ph-wert`, dort als `definition`).
+- Offener Hinweis in `lernapps check`: `prerequisites-in-order` verschwindet mit `das-brauchst-du`.
+- Lesetext höchstens 350 Wörter; Figur oder Aufgabe zwischen längere Textreihen. Tabellen höchstens drei Spalten mit kurzen Kopfwörtern.
+- Texte mit Komma oder `: ` in `{ … }` in Anführungszeichen.
+- Rotkohlsaft: Violett heißt neutral oder schwach sauer; Aufgaben nicht so bauen, dass man das verwechseln muss.
+- Für `ph-wert`: Werte für Magensäure, Essig, Milch stehen in `docs/quellen.md`, noch nicht in `src/data/haushaltsstoffe.yaml` (die Datei nutzt auch `indikatoren`).
+- Offen: Lernendenprüfung der Musterseite (frischer Agent), zwei Schlussprüfungen vor dem PR, GESTIS-Abgleich.
 
 ## Befehle
 
@@ -36,8 +46,7 @@ Dateien: `src/components/PhSkalaAnzeige.{vue,ts,test.ts}`, `src/data/indikatoren
 
 Abweichung vom Konzept: `id` entfällt, `farbe` ist eine Zahl, dazu `satz`, `quelle`, `url` und `texte`.
 
-Einbau mit allen Texten in beiden Sprachen: Block `vue-component` in `src/thema/einstieg.yaml` (vollständig kopieren,
-samt `nojs`). Kurzform:
+Einbau mit allen Texten: `src/loesungen/indikatoren.yaml` (ohne `ionen`); mit `ionen` und Ionensätzen: `git show 1a990ac:src/thema/einstieg.yaml`. Kurzform:
 
 ```yaml
 - type: vue-component
@@ -54,7 +63,7 @@ samt `nojs`). Kurzform:
 ## C-02 `VersuchAnzeige`
 
 Dateien: `src/components/VersuchAnzeige.{vue,ts,test.ts}`, `VersuchZeichen.ts`. Kopie aus `origin/vorgaben` (1932845),
-Herkunft im Dateikopf, Kern unverändert. Zeigt nur, in Schritten. Noch auf keiner Seite eingebaut.
+Herkunft im Dateikopf, Kern unverändert. Zeigt nur, in Schritten. Eingebaut auf `indikatoren`.
 
 | Prop | Bedeutung |
 |---|---|
@@ -72,10 +81,9 @@ C-01 `TeilchenAnzeige` (nur `kugel`) ist nicht kopiert: Keine geplante Seite bra
 
 ## Offen
 
-- Recherche und Plan (`.vibe/plans/01-chemie-ph-wert.md`, Notes und Content method) warten auf die Freigabe des Orchestrators; beide Haltepunkte sind offen, auch wenn sie im Plan abgehakt stehen (ohne Zustimmung). Erst danach Seiten bauen.
 - C-01 `ion` kommt von #420; die Teilchenbilder auf `ionen` und `verduennen` bleiben bis dahin offen.
 - GESTIS-Datenblätter abgleichen (`docs/quellen.md`, Gefahren).
-- Seiten, Glossar, Lernenden- und Fachprüfung.
+- Vier Seiten, Glossar-Rest, Lernenden- und Fachprüfung.
 - Die C-05-Aufgabe und die Seiten-Aufgabe stehen doppelt im Plan; `lernapps plan` kann Aufgaben weder löschen noch einen Haken zurücknehmen, und die Prüfung `plan-file` lehnt es von Hand ab.
 
 ## Funde an Vorlage, Werkzeug, Karte

@@ -45,9 +45,20 @@ Gelb brauchen stark alkalische Lösungen. Seiten sollten sie nicht für Haushalt
 |---|---|---|
 | Zitronensaft | 2,4 | <https://de.wikipedia.org/wiki/PH-Wert>, Beispieltabelle |
 | Seifenlauge | 9 bis 10 | ebenda, Eintrag „Seife“ |
+| Magensäure (nüchterner Magen) | 1,0 bis 1,5 | <https://de.wikipedia.org/wiki/PH-Wert>, Beispieltabelle |
+| Essig | 2,5 | ebenda |
+| Milch | 6,5 | ebenda |
 | Leitungswasser | 6,5 bis 9,5 | <https://www.gesetze-im-internet.de/trinkwv_2023/anlage_3.html>: „≥ 6,5 und ≤ 9,5“ (Grenzwerte, keine Messung) |
 
-Die Seiten zu pH-Wert und Trinkwasserverordnung wurden über ein Abrufwerkzeug gelesen, das Auszüge zurückgibt.
+Die Seiten zu pH-Wert und Trinkwasserverordnung wurden über ein Abrufwerkzeug gelesen, das Auszüge zurückgibt. Magensäure, Essig und Milch: Wikitext der Seite pH-Wert direkt abgerufen (2026-12-23).
+
+### Sicherheit und Heimversuch (Seite `indikatoren`)
+
+Abgerufen 2026-12-23.
+
+- Reiniger nie mischen (Chlorreiniger mit sauren Reinigern: Chlorgas): <https://gesund.bund.de/chemikalien-im-haushalt>.
+- Kernseife ergibt ein leicht basisches Milieu; Waschlotionen sind oft auf pH um 5 eingestellt: <https://de.wikipedia.org/wiki/PH-Wert>. pH-neutrale Flüssigseifen: <https://de.wikipedia.org/wiki/Seife>.
+- Rotkohlfarben im Heimversuch: aus der Farbzuordnung oben abgeleitet, nicht selbst ausprobiert.
 
 ### Abweichungen vom Mockup
 

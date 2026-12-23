@@ -1,0 +1,304 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Indikatoren", en: "Indicators" }
+description:
+  de: "Mit Indikatoren erkennen, ob eine Lösung sauer, neutral oder alkalisch ist."
+  en: "Use indicators to tell whether a solution is acidic, neutral or alkaline."
+competencies: [ph-wert-deuten]
+blocks:
+  - type: section
+    id: versuch
+    title: { de: Das siehst du, en: What you see }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Drei Flaschen haben kein Etikett. Darin sind Zitronensaft, Leitungswasser und Seifenlauge (Wasser mit Seife).
+            Welche Flasche ist welche? Kosten darfst du im Labor nie. Deshalb hilft ein Farbstoff: der
+            **Universalindikator**. Schau dir an, was passiert.
+          en: |
+            Three bottles have no label. They contain lemon juice, tap water and soapy water (water with soap).
+            Which bottle is which? In the lab you never taste anything. So a dye helps: **universal indicator**.
+            Watch what happens.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: []
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              de: Ein Becherglas mit Flüssigkeit. Was man sieht, steht im Satz darunter.
+              en: A beaker with liquid. The sentence below says what you see.
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+          schritte:
+            - satz:
+                de: Im Glas ist Zitronensaft, noch ohne Indikator.
+                en: The glass holds lemon juice, still without indicator.
+              inhalt: { fluessig: 0.7, farbe: gelb }
+              stand: {}
+            - satz:
+                de: Ein paar Tropfen Universalindikator kommen dazu. Der Zitronensaft wird rot.
+                en: A few drops of universal indicator are added. The lemon juice turns red.
+              inhalt: { fluessig: 0.7, farbe: rot }
+              stand: {}
+            - satz:
+                de: Neues Glas mit Leitungswasser und Universalindikator. Die Flüssigkeit ist grün.
+                en: A new glass with tap water and universal indicator. The liquid is green.
+              inhalt: { fluessig: 0.7, farbe: gruen }
+              stand: {}
+            - satz:
+                de: Neues Glas mit Seifenlauge und Universalindikator. Die Flüssigkeit ist blau.
+                en: A new glass with soapy water and universal indicator. The liquid is blue.
+              inhalt: { fluessig: 0.7, farbe: blau }
+              stand: {}
+        nojs:
+          de: |
+            Versuch mit Schutzbrille. Universalindikator färbt Zitronensaft rot, Leitungswasser grün und Seifenlauge
+            blau.
+          en: |
+            Experiment with safety goggles. Universal indicator turns lemon juice red, tap water green and soapy water
+            blue.
+  - type: section
+    id: erklaerung
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Alle drei Flüssigkeiten sind **Lösungen**: In Wasser sind Stoffe gelöst. Die Farbe des Indikators sagt dir,
+            in welchem von drei Zuständen eine Lösung ist: sauer, neutral oder alkalisch.
+          en: |
+            All three liquids are **solutions**: substances are dissolved in water. The colour of the indicator tells you
+            which of three states a solution is in: acidic, neutral or alkaline.
+      - type: definition
+        term: { de: Lösung, en: Solution }
+        explanation:
+          de: Eine Flüssigkeit, in der Stoffe so fein verteilt sind, dass du sie nicht einzeln siehst. Meist ist die Flüssigkeit Wasser.
+          en: A liquid in which substances are spread so finely that you cannot see them one by one. The liquid is usually water.
+      - type: definition
+        term: { de: Indikator, en: Indicator }
+        explanation:
+          de: Ein Farbstoff, der durch seine Farbe anzeigt, ob eine Lösung sauer, neutral oder alkalisch ist.
+          en: A dye whose colour shows whether a solution is acidic, neutral or alkaline.
+      - type: text
+        text:
+          de: |
+            Es gibt mehr als einen Indikator, und jeder hat **eigene Farben**. Auch Saft aus Rotkohl ist ein Indikator.
+            Schiebe den Regler und vergleiche: Welche Farbe haben beide, wenn die Lösung sauer, neutral oder alkalisch
+            ist? Die Zahl am Regler heißt **pH-Wert**. Unter 7 ist sauer, 7 ist neutral, über 7 ist alkalisch.
+          en: |
+            There is more than one indicator, and each has **its own colours**. Red cabbage juice is an indicator too.
+            Move the slider and compare: which colour does each show when the solution is acidic, neutral or alkaline?
+            The number on the slider is called the **pH value**. Below 7 is acidic, 7 is neutral, above 7 is alkaline.
+      - type: vue-component
+        component: PhSkalaAnzeige
+        props:
+          indikatoren: { data: indikatoren }
+          stoffe: { data: haushaltsstoffe }
+          wert: 7
+          texte:
+            regler: { de: pH-Wert, en: pH value }
+            sauer: { de: sauer, en: acidic }
+            neutral: { de: neutral, en: neutral }
+            alkalisch: { de: alkalisch, en: alkaline }
+            satz: { de: "pH {ph}: {bereich}.", en: "pH {ph}: {bereich}." }
+            ionenNeutral: { de: neutral, en: neutral }
+            ionenSauer: { de: sauer, en: acidic }
+            ionenAlkalisch: { de: alkalisch, en: alkaline }
+            stoffe: { de: "Die drei Flüssigkeiten auf der Skala", en: The three liquids on the scale }
+            punkt: { de: "pH etwa {von}", en: "pH about {von}" }
+            spanne: { de: "pH {von} bis {bis}", en: "pH {von} to {bis}" }
+            quelle: { de: Quelle, en: Source }
+            dezimal: { de: ",", en: "." }
+        nojs:
+          de: |
+            Die pH-Skala reicht von 0 bis 14: unter 7 sauer, 7 neutral, über 7 alkalisch. Universalindikator geht von Rot
+            über Orange und Gelb zu Grün (pH 7), Blau und Violett. Rotkohlsaft geht von Rot über Rosa und Violett (pH 5
+            bis 7) zu Blau, Grün und Gelb.
+          en: |
+            The pH scale runs from 0 to 14: below 7 acidic, 7 neutral, above 7 alkaline. Universal indicator goes from red
+            through orange and yellow to green (pH 7), blue and violet. Red cabbage juice goes from red through pink and
+            violet (pH 5 to 7) to blue, green and yellow.
+      - type: definition
+        term: { de: sauer, en: acidic }
+        explanation:
+          de: So heißt eine Lösung wie Zitronensaft. Universalindikator wird darin rot, orange oder gelb.
+          en: The word for a solution like lemon juice. Universal indicator turns red, orange or yellow in it.
+      - type: definition
+        term: { de: neutral, en: neutral }
+        explanation:
+          de: Weder sauer noch alkalisch, wie reines Wasser. Universalindikator wird darin grün.
+          en: Neither acidic nor alkaline, like pure water. Universal indicator turns green in it.
+      - type: definition
+        term: { de: alkalisch, en: alkaline }
+        explanation:
+          de: So heißt eine Lösung wie Seifenlauge. Universalindikator wird darin blau oder violett.
+          en: The word for a solution like soapy water. Universal indicator turns blue or violet in it.
+      - type: text
+        text:
+          de: |
+            Die Indikatorfarben hier sind **Näherungen**. In echt sehen sie je nach Hersteller, Zubereitung und Licht
+            etwas anders aus.
+          en: |
+            The indicator colours here are **approximations**. In reality they look a little different, depending on the
+            maker, the preparation and the light.
+      - type: table
+        caption:
+          {
+            de: Farben von Universalindikator und Rotkohlsaft,
+            en: Colours of universal indicator and red cabbage juice,
+          }
+        header:
+          - { de: Zustand, en: State }
+          - { de: Universal, en: Universal }
+          - { de: Rotkohl, en: Cabbage }
+        rowHeaders: true
+        rows:
+          - - { de: sauer, en: acidic }
+            - { de: "rot, orange, gelb", en: "red, orange, yellow" }
+            - { de: "rot, rosa, violett", en: "red, pink, violet" }
+          - - { de: neutral, en: neutral }
+            - { de: grün, en: green }
+            - { de: violett, en: violet }
+          - - { de: alkalisch, en: alkaline }
+            - { de: "blau, violett", en: "blue, violet" }
+            - { de: "blau, grün, gelb", en: "blue, green, yellow" }
+      - type: text
+        text:
+          de: |
+            Du musst wissen, **welcher** Indikator es ist. Violett kann beim Rotkohlsaft auch schwach sauer heißen.
+          en: |
+            You have to know **which** indicator it is. With red cabbage, violet can also mean slightly acidic.
+      - type: note
+        title: { de: Zu Hause nachmachen, en: Try it at home }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Bitte eine erwachsene Person um Hilfe. Übergießt klein geschnittenen Rotkohl mit heißem Wasser und lasst
+                den Saft abkühlen. Gib etwas Saft in drei Gläser:
+
+                - Zitronensaft: Der Saft wird rot oder rosa.
+                - Leitungswasser: Der Saft bleibt violett oder wird bläulich, denn Leitungswasser kann leicht alkalisch sein.
+                - Feste Seife (Kernseife), in Wasser gelöst: Der Saft wird blau oder blaugrün.
+
+                Nimm keine Flüssigseife: Sie ist oft hautneutral, dann siehst du kaum eine alkalische Farbe.
+              en: |
+                Ask an adult to help. Pour hot water over chopped red cabbage and let the juice cool. Put some juice into
+                three glasses:
+
+                - Lemon juice: the juice turns red or pink.
+                - Tap water: the juice stays violet or turns bluish, because tap water can be slightly alkaline.
+                - Solid soap (curd soap), dissolved in water: the juice turns blue or blue-green.
+
+                Do not use liquid soap: it is often skin-neutral, so you would hardly see an alkaline colour.
+          - type: text
+            text:
+              de: |
+                **Sicherheit:** Trink nichts davon. Lass Zitronensaft und Seifenlauge nicht in die Augen kommen. Mische
+                nie Reiniger miteinander, weil dabei giftige Gase entstehen können.
+              en: |
+                **Safety:** Do not drink any of it. Keep lemon juice and soapy water out of your eyes. Never mix cleaning
+                products, because toxic gases can form.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: beobachtung
+        text:
+          de: Was davon hast du im Versuch gesehen? Wähle nur Beobachtungen.
+          en: Which of these did you see in the experiment? Choose only observations.
+        options:
+          - text:
+              {
+                de: Der Zitronensaft wurde mit Universalindikator rot.,
+                en: "With universal indicator, the lemon juice turned red.",
+              }
+            correct: true
+            info: { de: Die Farbe kannst du mit den Augen sehen., en: You can see the colour with your eyes. }
+          - text: { de: Die Säure greift den Farbstoff an., en: The acid attacks the dye. }
+            correct: false
+            info:
+              de: Ein Angriff ist nicht zu sehen. Das wäre eine Erklärung, keine Beobachtung.
+              en: You cannot see an attack. That would be an explanation, not an observation.
+          - text:
+              {
+                de: Die Seifenlauge mit Universalindikator war blau.,
+                en: The soapy water with universal indicator was blue.,
+              }
+            correct: true
+            info: { de: "Auch das ist eine Farbe, die du sehen kannst.", en: "This too is a colour you can see." }
+          - text:
+              { de: "Leitungswasser ist neutral, weil es sauber ist.", en: "Tap water is neutral because it is clean." }
+            correct: false
+            info:
+              de: Ein „weil“ erklärt. Außerdem sagt Sauberkeit nichts darüber, ob etwas neutral ist.
+              en: A “because” explains. Also, being clean says nothing about being neutral.
+        explanation:
+          de: Beobachten heißt sagen, was du siehst. Erst danach deutest du, was die Farbe bedeutet.
+          en: Observing means saying what you see. Only then do you interpret what the colour means.
+      - type: matching
+        id: farbe-zuordnen
+        text:
+          de: Ordne jeder Beobachtung den Zustand der Lösung zu.
+          en: Match each observation with the state of the solution.
+        pairs:
+          - left: { de: Universalindikator wird rot, en: Universal indicator turns red }
+            right: { de: sauer, en: acidic }
+          - left: { de: Universalindikator wird grün, en: Universal indicator turns green }
+            right: { de: neutral, en: neutral }
+          - left: { de: Rotkohlsaft wird grün, en: Red cabbage juice turns green }
+            right: { de: alkalisch, en: alkaline }
+        explanation:
+          de: Grün heißt bei den beiden Indikatoren nicht dasselbe. Die Tabelle oben zeigt die Farben jedes Indikators.
+          en: Green does not mean the same for the two indicators. The table above shows the colours of each one.
+      - type: true-false
+        id: gruen-neutral
+        text:
+          de: "Rotkohlsaft wird in einer Lösung grün. Also ist die Lösung neutral."
+          en: "Red cabbage juice turns green in a solution. So the solution is neutral."
+        answer: false
+        hint:
+          de: Schau in der Tabelle in der Spalte Rotkohlsaft nach.
+          en: Look in the red cabbage juice column of the table.
+        explanation:
+          de: Jeder Indikator hat eigene Farben. Bei Rotkohlsaft zeigt Grün eine alkalische Lösung an.
+          en: Each indicator has its own colours. With red cabbage juice, green shows an alkaline solution.
+      - type: single-choice
+        id: unbekannte-flasche
+        text:
+          de: In einer Flasche ohne Etikett ist eine klare Flüssigkeit. Wie findest du heraus, ob sie sauer, neutral oder alkalisch ist?
+          en: A bottle without a label holds a clear liquid. How do you find out whether it is acidic, neutral or alkaline?
+        options:
+          - text: { de: Ich koste einen kleinen Tropfen., en: I taste a tiny drop. }
+            correct: false
+            info:
+              de: Unbekannte Stoffe kostest du nie, auch nicht wenig. Sie können ätzend oder giftig sein.
+              en: Never taste unknown substances, not even a little. They can be corrosive or toxic.
+          - text: { de: "Ich schaue, ob sie klar oder trüb ist.", en: I check whether it is clear or cloudy. }
+            correct: false
+            info:
+              de: Saure, neutrale und alkalische Lösungen können alle klar aussehen.
+              en: Acidic, neutral and alkaline solutions can all look clear.
+          - text: { de: Ich gebe einen Indikator in eine kleine Probe., en: I add an indicator to a small sample. }
+            correct: true
+            info:
+              de: Die Farbe zeigt den Zustand an, wenn du die Farben dieses Indikators kennst.
+              en: The colour shows the state if you know the colours of this indicator.
+          - text: { de: Ich rieche kräftig an der Flasche., en: I take a deep sniff at the bottle. }
+            correct: false
+            info:
+              de: Der Geruch verrät den Zustand nicht, und manche Dämpfe schaden der Lunge.
+              en: The smell does not tell you the state, and some vapours harm your lungs.
+        explanation:
+          de: Ein Indikator macht den Zustand sichtbar, ohne dass du die Lösung kosten oder einatmen musst.
+          en: An indicator makes the state visible without you having to taste or breathe in the solution.
+      - type: text
+        text:
+          de: Jetzt kannst du die drei Flaschen einordnen. Wie sauer oder alkalisch eine Lösung ist, sagt dir der pH-Wert.
+          en: Now you can sort the three bottles. The pH value tells you how acidic or alkaline a solution is.
