@@ -33,31 +33,31 @@ blocks:
             correct: false
             info:
               {
-                de: "Dann wäre die Zahl der Oxonium-Ionen je Menge Lösung gleich geblieben.",
-                en: "Then the number of oxonium ions per amount of solution would have stayed the same.",
+                de: "Bleibt die Flüssigkeit dann gleich sauer? Prüfe das im Versuch.",
+                en: "Does the liquid then stay just as acidic? Check in the experiment.",
               }
           - text: { de: "Er sinkt unter 2.", en: "It drops below 2." }
             correct: false
             info:
               {
-                de: "Kleinere Zahl heißt saurer. Wird die Lösung durch Wasser saurer?",
-                en: "A smaller number means more acidic. Does water make the solution more acidic?",
+                de: "Kann Wasser die Lösung noch saurer machen? Prüfe das im Versuch.",
+                en: "Can water make the solution even more acidic? Check in the experiment.",
               }
           - text: { de: "Er steigt auf nahe 7.", en: "It rises to close to 7." }
             correct: true
-            info: { de: "Die Lösung wird immer weniger sauer.", en: "The solution becomes less and less acidic." }
+            info:
+              {
+                de: "Wird die Lösung mit viel Wasser weniger sauer? Prüfe das im Versuch.",
+                en: "Does the solution become less acidic with a lot of water? Check in the experiment.",
+              }
           - text: { de: "Er steigt bis weit über 7.", en: "It rises far above 7." }
             correct: false
             info:
               {
-                de: "Über 7 wäre alkalisch. Woher kämen die Hydroxid-Ionen?",
-                en: "Above 7 would be alkaline. Where would the hydroxide ions come from?",
+                de: "Kann Wasser die Zahl über 7 heben? Prüfe das im Versuch.",
+                en: "Can water lift the number above 7? Check in the experiment.",
               }
-        explanation:
-          {
-            de: "Wasser macht eine Säure weniger sauer, aber nie alkalisch.",
-            en: "Water makes an acid less acidic, but never alkaline.",
-          }
+        explanation: { de: "Achte im Versuch auf die Farbe.", en: "Watch the colour in the experiment." }
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -117,8 +117,12 @@ blocks:
         text:
           de: |
             Salzsäure enthält Oxonium-Ionen (H₃O⁺). Das sind geladene Teilchen. Sie machen die Lösung sauer.
+
+            Hydroxid-Ionen (OH⁻) sind andere geladene Teilchen. Alkalisch ist das Gegenstück zu sauer.
           en: |
             Hydrochloric acid contains oxonium ions (H₃O⁺). These are charged particles. They make the solution acidic.
+
+            Hydroxide ions (OH⁻) are other charged particles. Alkaline is the counterpart of acidic.
       - type: note
         title: { de: Sicherheit, en: Safety }
         blocks:

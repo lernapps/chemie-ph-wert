@@ -112,6 +112,7 @@ blocks:
             Zuckerwasser fast keine. Im Teilchenbild sähe es fast wie reines Wasser aus, nur mit Zucker-Molekülen
             dazwischen. Schalte zwischen Salzsäure, reinem Wasser und Natronlauge um: Welche Ionen siehst du, und von welchem
             mehr? Das Bild ist kein Maßstab.
+            Die Namen im Bild werden darunter erklärt.
           en: |
             Hydrochloric acid is an acidic solution. Sodium hydroxide solution is an alkaline solution. Alkaline is the counterpart of acidic.
 
@@ -119,6 +120,7 @@ blocks:
             contain many **ions**, sugar water hardly any. In a particle picture it would look almost like pure water, just with sugar molecules
             in between. Switch between hydrochloric acid, pure water and sodium hydroxide solution: which ions do you see,
             and which are there more of? The picture is not to scale.
+            The names in the picture are explained below it.
       - type: vue-component
         component: TeilchenAnzeige
         props:
