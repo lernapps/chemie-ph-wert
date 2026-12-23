@@ -1,10 +1,12 @@
-# Quellen der pH-Skala (C-05)
+# Quellen
+
+## Die pH-Skala (C-05)
 
 Alle abgerufen am 2026-12-23. Die Farbwörter folgen den Quellen. Die Farbtöne (`0xrrggbb` in
 `src/data/indikatoren.yaml`) sind von uns für den Bildschirm angenähert und nicht gemessen. Je nach Hersteller und
 Zubereitung weichen Farben ab.
 
-## Universalindikator
+### Universalindikator
 
 - <https://en.wikipedia.org/wiki/Universal_indicator> (Wikitext abgerufen), Tabelle: „≤ 3 Red; 4–6 Orange or Yellow;
   7 Green; 8–10 Blue; ≥ 11 Indigo or Violet“.
@@ -22,7 +24,7 @@ Unsere Wahl, wo die Quellen Spannen nennen oder abweichen:
 | 11 | blauviolett | Übergang zwischen „Indigo or Violet“ und „Dunkelblau“ |
 | 12–14 | violett | en |
 
-## Rotkohlsaft
+### Rotkohlsaft
 
 - <https://www.compoundchem.com/2017/05/18/red-cabbage/>, Grafik „Making an Indicator from Red Cabbage“ (Andy
   Brunning, CC BY-NC-ND). Sie zeigt je pH-Wert von 0 bis 14 einen Farbkreis. Wir übernehmen weder Bild noch Datei, nur
@@ -37,7 +39,7 @@ Unsere Wahl, wo die Quellen Spannen nennen oder abweichen:
 Die Universität Bayreuth (Methodenbaustein 32) erhält mit Haushaltsstoffen nur Rot-, Violett- und Blautöne: Grün und
 Gelb brauchen stark alkalische Lösungen. Seiten sollten sie nicht für Haushaltsversuche versprechen.
 
-## Haushaltsstoffe
+### Haushaltsstoffe
 
 | Stoff | Wert | Quelle |
 |---|---|---|
@@ -47,9 +49,45 @@ Gelb brauchen stark alkalische Lösungen. Seiten sollten sie nicht für Haushalt
 
 Die Seiten zu pH-Wert und Trinkwasserverordnung wurden über ein Abrufwerkzeug gelesen, das Auszüge zurückgibt.
 
-## Abweichungen vom Mockup
+### Abweichungen vom Mockup
 
 - Universalindikator: pH 2 und 3 rot (Mockup orange), pH 6 gelb (gelbgrün), pH 8 und 9 blau (blaugrün), pH 11
   blauviolett (blau).
 - Rotkohlsaft: pH 2 hellrot (rot), pH 3 rosa (rot), pH 4 rosaviolett (rosa), pH 5 violett (rosaviolett), pH 7 violett
   (violett, Farbton bläulicher), pH 12 gelb (gelbgrün).
+
+## Recherche zum Kapitel
+
+Alle geöffnet am 2026-12-23. Wir übernehmen Fakten, keine Sätze. Wikipedia: CC BY-SA 4.0.
+
+| Aussage | Quelle |
+|---|---|
+| Bausteine, Wortlaut, Voraussetzungen | <https://lernapps.net/apps/map/chemie.json>, Seiten `c/ph-wert-deuten/` und `c/ionen-in-sauren-und-alkalischen-loesungen/` |
+| „pH-Wert von Lösungen“ gehört zu Stoffen und Teilchen | [KMK-Bildungsstandards Chemie MSA](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2024/2024_06_13-WeBiS_Chemie_MSA.pdf) |
+| unter 7 sauer, 7 neutral, über 7 alkalisch (25 °C); pH-Werte von Lösungen aus Alltag und Labor; Ionenprodukt 10⁻¹⁴ | <https://de.wikipedia.org/wiki/PH-Wert>, <https://en.wikipedia.org/wiki/PH> |
+| Neutral heißt gleich viele H⁺ (H₃O⁺) und OH⁻; reines Wasser enthält beide; 10⁻⁷ mol/L | <https://de.wikipedia.org/wiki/Oxonium>, <https://de.wikipedia.org/wiki/PH-Wert> |
+| Name Oxonium (nicht Hydronium) | <https://en.wikipedia.org/wiki/Hydronium>, <https://de.wikipedia.org/wiki/Oxonium> |
+| Säuren bilden in Wasser H₃O⁺; gelöste Säuren leiten Strom | <https://de.wikipedia.org/wiki/S%C3%A4uren> |
+| Alkalische Lösungen enthalten OH⁻; Natriumhydroxid zerfällt in Wasser in Ionen | <https://de.wikipedia.org/wiki/Basen_(Chemie)>, <https://de.wikipedia.org/wiki/Natronlauge> |
+| Gelöste Säuren, Basen und Salze leiten als Elektrolyte | <https://de.wikipedia.org/wiki/Elektrolyt> |
+| Verdünnungsreihe mit Salzsäure in Zehnerschritten; nahe 7 ändert sich nichts mehr, über 7 kommt man nicht | [Fortbildung Baden-Württemberg, K. Wiese (ZSL), CC BY-SA](https://lehrerfortbildung-bw.de/u_matnatech/chemie/gym/bp2016/fb8/5_lf/3_sb/4_auto/) |
+| Starke Säuren liegen verdünnt vollständig als Ionen vor | <https://de.wikipedia.org/wiki/PH-Wert>, Abschnitt „Sehr starke Säuren“ |
+
+## Fehlvorstellungen
+
+- Belegt, [Unterrichtsmaterial „Säure – Base“, Universität Duisburg-Essen (Walpuski, Sumfleth, Rumann)](https://www.uni-due.de/imperia/md/content/chemiedidaktik/ag-sumfleth/lehrerheft_2012_saeure_base.pdf): nur Säuren sind gefährlich; der pH-Wert misst die Gefährlichkeit von Säuren; Säuren haben einen hohen pH-Wert.
+- Aus regeln.md: Stoff „verschwindet“ beim Lösen; Ebenen werden vermischt.
+- Annahmen (guess), nicht an einer gelesenen Quelle belegt: grün heißt immer neutral; neutrales Wasser hat keine Ionen; wer Strom leitet, ist sauer; Verdünnen senkt den pH-Wert einer Säure oder führt über 7 hinaus; Säure schwimmt als ganzes Molekül in der Lösung; man darf kosten.
+
+## Gefahren
+
+[GESTIS](https://gestis.dguv.de/): Die offene Suche bestätigt die Nummern (ZVG): Natriumhydroxid 001270, Salzsäure 520030, Essigsäure 011400, Citronensäure 035230. Die Datenblätter waren nicht lesbar. Die folgenden Angaben stehen in den Stoffkästen der deutschen Wikipedia, die GESTIS nennt, und gelten für den dort beschriebenen, nicht für jeden verdünnten Stoff; **an GESTIS selbst ungeprüft**:
+
+| Stoff | Piktogramme | H-Sätze |
+|---|---|---|
+| Natriumhydroxid, Natronlauge | GHS05 | 290, 314 |
+| Salzsäure | GHS05, GHS07 | 290, 314, 335 |
+| Essigsäure (rein; Speiseessig ist stark verdünnt) | GHS02, GHS05 | 226, 314 |
+| Citronensäure (Feststoff) | GHS07 | 319, 335 |
+
+Nicht gelesen: RSC Education (HTTP 405), Uni Jena (Netz nicht freigegeben), EUR-Lex (leere Antwort), `.vibe/research-chemie.md` in lernapps/apps (kein Zugriff).

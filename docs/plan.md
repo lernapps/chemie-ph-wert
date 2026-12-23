@@ -53,13 +53,11 @@ samt `nojs`). Kurzform:
 
 ## Offen
 
-- Seiten des Kapitels, Sammel-Wiederholung (Hinweis des Checks: `chemie/stoffeigenschaften-beschreiben`), Glossar.
-- C-01 (`ion`, von #420) und C-02 (von #418) fehlen noch; nicht nachbauen. C-05 selbst braucht beide nicht. Die Stellen
-  für Versuch und Teilchen-Lupe bleiben auf den Seiten offen.
-- `.agents/skills/app-content/SKILL.md` ausfüllen, sobald die Seiten stehen.
-- Lernenden- und Fachprüfung der Seiten.
-- Plan in `.vibe/plans/`: Die Checkpoints wurden ohne Gespräch mit dem Beleg aus den Vorgaben abgehakt.
-  Die C-05-Aufgabe steht doppelt darin.
+- Recherche und Plan (`.vibe/plans/01-chemie-ph-wert.md`, Notes und Content method) warten auf die Freigabe des Orchestrators; beide Haltepunkte sind offen, auch wenn sie im Plan abgehakt stehen (ohne Zustimmung). Erst danach Seiten bauen.
+- C-02 liegt als Vorlage in `vorgaben:konzepte/komponenten/C-02/`, noch nicht kopiert. C-01 `ion` kommt von #420.
+- GESTIS-Datenblätter abgleichen (`docs/quellen.md`, Gefahren).
+- Seiten, Glossar, Lernenden- und Fachprüfung.
+- Die C-05-Aufgabe und die Seiten-Aufgabe stehen doppelt im Plan; `lernapps plan` kann Aufgaben weder löschen noch einen Haken zurücknehmen, und die Prüfung `plan-file` lehnt es von Hand ab.
 
 ## Funde an Vorlage, Werkzeug, Karte
 

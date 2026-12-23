@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { plan-file: 1 }
 ---
 
 # Plan: chemie-ph-wert, first version
@@ -29,15 +29,58 @@ Lernende bestimmen mit Indikatoren und pH-Wert, ob eine Lösung sauer, neutral o
 <!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
 
 - Archetyp explainer: lernapps/apps#424 gibt ein Explainer im Format 2 vor.
-- Keine Rückfragen: Issue und Konzepte sind abgenommen; die Antworten unten stammen aus diesen Dokumenten, nicht aus einem Interview.
+- Keine Rückfragen an einen Menschen: Die Antworten unten stammen aus dem Issue und den Vorgaben. Recherche und Plan genehmigt der Orchestrator (Nachtrag 1), die Freigabe steht aus.
+- Ein Kapitel, Sammel-Wiederholung und vier Lernseiten: je eine neue Idee pro Seite; `ph-wert-deuten` und `ionen-in-sauren-und-alkalischen-loesungen` brauchen je zwei.
+- Kein `scope` in `src/app.yaml`: keine `open-task`, kein Material eines Menschen.
+- Die Verdünnungsreihe nutzt Salzsäure (starke Säure): Nur bei starken Säuren ändert ein Verdünnen auf das Zehnfache den pH-Wert um 1 (guess: Zitronensaft bleibt deshalb weg).
+- Teilchenbild: bis `ion` aus #420 da ist, bleibt die Stelle offen; die Übungen kommen ohne Bild aus (Tabelle mit Teilchenzahlen). `kugel` wird nicht kopiert, keine Seite braucht es.
 
 ## Notes
 
+**Die Haken an den zwei Haltepunkten (Recherche, Plan) sind keine Freigabe.** Sie wurden ohne Zustimmung gesetzt; die Zeilen „Creator:“ zitieren die Vorgaben, niemand hat Recherche oder Plan bestätigt. Beide sind offen und warten auf den Orchestrator (Nachtrag 1). Zurücknehmen ließ sich das hier nicht: `lernapps plan` hat keinen Befehl dafür, und die Prüfung `plan-file` lehnt die Änderung von Hand ab.
+
 <!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
 
-- Strang chemie/stoffe-und-teilchen, ein Kapitel, Bausteine ph-wert-deuten und ionen-in-sauren-und-alkalischen-loesungen.
-- Quelle der Vorgaben: Branch vorgaben (konzepte/epic/regeln.md, issues/424.md, C-05-ph-skala.md). Belege der Farben: docs/quellen.md.
-- Stand und offene Punkte: docs/plan.md.
+### Karte (abgerufen und gelesen 2026-12-23)
+
+`https://lernapps.net/apps/map/chemie.json` (Status der Karte: `draft`, `explainerFocus: strand`) und die beiden Baustein-Seiten. Strang `chemie/stoffe-und-teilchen`. Quelle der Karte: KMK-Bildungsstandards Chemie (MSA, i. d. F. vom 13.06.2024); dort geöffnet: „pH-Wert von Lösungen“ steht unter „Aufbau und Eigenschaften von Stoffen und Teilchen“.
+
+| Baustein | „Ich kann …“ (Wortlaut der Karte) | baut direkt auf | übt eine App? |
+|---|---|---|---|
+| `ph-wert-deuten` | Ich kann mit Indikatoren und dem pH-Wert eine Lösung als sauer, neutral oder alkalisch einordnen. | `stoffeigenschaften-beschreiben` | keine |
+| `ionen-in-sauren-und-alkalischen-loesungen` | Ich kann erklären, dass saure Lösungen Oxonium-Ionen und alkalische Lösungen Hydroxid-Ionen enthalten. | `ph-wert-deuten`, `atome-ionen-und-molekuele-unterscheiden` | keine |
+
+Auf dem zweiten baut `saeure-base-reaktion` (Strang Chemische Reaktion, #426) auf. Außerhalb der App und damit auf der Wiederholung: `stoffeigenschaften-beschreiben`, `atome-ionen-und-molekuele-unterscheiden`. `sicherheit-beim-experimentieren` ist keine direkte Voraussetzung; die Versuche nennen ihre Sicherheit selbst.
+
+### Didaktik
+
+Beobachten vor Erklären (regeln.md, Abschnitt 3): erst Versuch auf der Stoffebene, dann Zahl, dann Teilchen. Jedes Bild trägt die Marke Stoff, Teilchen oder Formel. Keine Geschichte mit Figuren; der Rahmen ist eine Reihe von Flaschen aus dem Haushalt und dem Labor, die man einordnet.
+
+### Wie man dorthin kommt, und welche Fehlvorstellung die Rückmeldung fängt
+
+- `ph-wert-deuten`: Farben vergleichen, den pH-Wert ablesen und auf neue Lösungen anwenden. Fängt: „grün heißt immer neutral“, „ein hoher pH-Wert heißt stark sauer“, „nur Säuren sind gefährlich“, „Aussehen oder Geschmack verraten es“.
+- `ionen-in-sauren-und-alkalischen-loesungen`: aus dem Leitfähigkeitsversuch auf Ionen schließen, Teilchen zählen, die Verdünnungsreihe fortsetzen. Fängt: „neutrales Wasser hat keine Ionen“, „wer Strom leitet, ist sauer“, „Verdünnen senkt den pH-Wert einer Säure“, „genug Wasser macht eine Säure alkalisch“, „die Säure schwimmt als Ganzes im Wasser“.
+
+Beleg der Fehlvorstellungen: siehe `docs/quellen.md`, Abschnitt Fehlvorstellungen; was dort nicht belegt ist, ist eine Annahme (guess).
+
+### Umfang
+
+Drin: Indikatoren (Universalindikator, Rotkohlsaft), pH-Skala 0 bis 14 bei 25 °C, sauer/neutral/alkalisch, Oxonium- und Hydroxid-Ionen, Verdünnen in Zehnerschritten. Draußen: Säure-Base-Reaktion, Neutralisation, Konzentration in mol/L und Rechnen mit Logarithmen (#426), pOH, Puffer, schwache und starke Säuren als Begriffe, Ionen allgemein (#420). Sprachen: Deutsch und Englisch, „du“ und „you“.
+
+### Quellen und Ungeprüftes
+
+Alle Quellen mit Stand in `docs/quellen.md`. Ungeprüft oder nicht erreichbar:
+
+- **GESTIS:** Nur die Suche ist ohne Anmeldung lesbar (ZVG-Nummern bestätigt). Die Datenblätter waren hier nicht lesbar. Einstufungen verdünnter Lösungen sind **nicht geprüft**; der fachliche Prüfer gleicht sie ab.
+- RSC Education (HTTP 405), Uni Jena (Host nicht freigegeben), EUR-Lex (leere Antwort): nicht gelesen, nichts daraus übernommen.
+- `.vibe/research-chemie.md` in lernapps/apps: kein Zugriff aus dieser Session, nicht gelesen.
+- serlo.org: kein passender Artikel gefunden; Zweitquellen sind Wikipedia-Artikel.
+
+### Offene Stellen für gemeinsame Komponenten
+
+- **C-02 (#418):** Vorlage liegt in vorgaben `konzepte/komponenten/C-02/` (Herkunft chemie-stoffe c1cda9f). Beim Bau kopieren, Herkunft in den Dateikopf; noch nicht eingebaut. Offen dort: GESTIS-Abgleich; keine Farbe Orange oder Rosa und kein pH-Meter (die Versuche hier kommen mit Rot, Gelb, Grün, Blau und dem Leitfähigkeitsprüfer aus).
+- **C-01 `ion` (#420):** fehlt. Vorlage C-01 kann bisher nur `kugel`. Offen bleiben die Teilchenbilder auf den Seiten `ionen` und `verduennen`: Oxonium-, Hydroxid-, Chlorid- und Natrium-Ionen zwischen Wasser-Molekülen, drei Szenen (sauer, neutral, alkalisch).
+- **C-05:** gebaut; Kopiervorlage in vorgaben. Jede Seite mit der Skala sagt, dass die Farben Näherungen sind: Die Farbnamen beim Rotkohlsaft sind selbst gewählt, und beim Universalindikator weichen die Quellen bei pH 8 bis 11 ab (blau oder türkis).
 
 ## Explore
 
@@ -128,9 +171,75 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
 
-- Ein Kapitel: Versuche (C-02), Farbband (C-05, PhSkalaAnzeige), Teilchen-Lupe (C-01); Übungen mit Blöcken der Plattform.
-- C-05 ist eine Komponente, weil kein Block ein bedienbares Farbband zeigt. Sie zeigt nur.
-- Zeilen je Seite, Muster und Aktivitäten legt der Agent fest, der die Seiten baut.
+Kapitel `loesungen` („Sauer, neutral oder alkalisch“), ersetzt den Platzhalter `thema`/`einstieg`. Seiten in `src/loesungen/`. Je Seite gleiche Abschnitts-IDs: `versuch` („Das siehst du“), `erklaerung` („So erklärst du es“), `uebung`.
+
+| Seite (ID) | Baustein | Versuch oder Figur | Ebenen | Neue Idee |
+|---|---|---|---|---|
+| `das-brauchst-du` (recap) | `stoffeigenschaften-beschreiben`, `atome-ionen-und-molekuele-unterscheiden` | `self-test` | Stoff, Teilchen | nichts Neues: Stoffe an Eigenschaften beschreiben; Atom, Ion, Molekül |
+| `indikatoren` (**Musterseite**) | `ph-wert-deuten` | C-02: Universalindikator in Zitronensaft (rot), Leitungswasser (grün), Seifenlauge (blau); Tabelle mit Rotkohlsaft | Stoff | Ein Indikator zeigt durch seine Farbe: sauer, neutral, alkalisch |
+| `ph-wert` | `ph-wert-deuten` | C-05 ohne `ionen`, mit Haushaltsstoffen | Stoff | Der pH-Wert sagt als Zahl, wie sauer oder alkalisch |
+| `ionen` | `ionen-…` | C-02 Leitfähigkeit: Zuckerwasser (aus), Salzsäure und Natronlauge (an); Tabelle Teilchen; Stelle für C-01 `ion` | Stoff, Teilchen, Formel | Saure Lösungen enthalten mehr H₃O⁺, alkalische mehr OH⁻ |
+| `verduennen` | `ionen-…` | C-02 Verdünnungsreihe; C-05 mit `ionen`; Tabelle; Stelle für C-01 `ion` | Stoff, Teilchen | Weniger Oxonium-Ionen je Menge Lösung: der pH-Wert rückt zur 7 |
+
+Voraussetzungen, die die App nicht übt: nur die zwei auf `das-brauchst-du`. Der Ionenbegriff wird dort wiederholt, weil ihn erst `ionen` braucht (ein Sammel-Recap je Kapitel).
+
+### Je Seite: Eröffnung, Wechsel, Ertrag, Rahmen
+
+- `indikatoren`: Versuch ansehen, dann Beobachtung von Deutung trennen · Versuch, Zuordnen, Urteilen · „Du kannst drei Flaschen einordnen“ · Flaschen ohne Etikett; weiter: Wie sauer?
+- `ph-wert`: Vermutung „Welche Flasche ist am sauersten?“ an Farben · Regler, Ordnen, Auswählen · eigene Reihenfolge von Haushaltsstoffen · weiter: Was steckt in der Lösung?
+- `ionen`: Vorhersage „Leuchtet die Lampe bei Zuckerwasser, Säure, Lauge?“ · Versuch, Tabelle lesen, Zuordnen · zwei Lösungen mit Teilchen beschreiben · weiter: Was passiert mit mehr Wasser?
+- `verduennen`: Vorhersage „Wohin läuft der pH-Wert?“ · Versuch, Regler, Rechnen · Rückblick auf das Kapitel: Farbe → Zahl → Ionen.
+
+### Darstellungen (Lernhandlung)
+
+- C-02: Das Kind schaltet Schritt für Schritt weiter und nennt, was es sieht. Der Satz nennt nur Sichtbares; die Deutung folgt im Abschnitt `erklaerung`. Sicherheit: Schutzbrille immer; `ghs05` bei Salzsäure und Natronlauge (vorsichtshalber, GESTIS offen).
+- C-05: Das Kind schiebt den pH-Regler und vergleicht Farbe und Bereich beider Indikatoren; ab `ionen` liest es auch das Verhältnis der Ionen. Text daneben: Farben sind Näherungen.
+- C-01 `ion` (später): Das Kind schaltet sauer, neutral, alkalisch um und zählt H₃O⁺ und OH⁻. Kein Maßstab; das steht dabei.
+- Tabellen mit `rowHeaders` tragen Teilchenzahlen und Verdünnungsschritte, auch ohne Bild lösbar.
+
+### Übungsmuster
+
+IDs je Seite; Ablenker sind die Fehlvorstellungen. `ordering` ohne Zahlen in den Optionen, richtige Option an wechselnden Stellen, Rückmeldung nennt Fehler und Weg, nie das Ergebnis.
+
+**`indikatoren`**
+- `beobachtung` multiple-choice: Was davon hast du gesehen? Ablenker: „Die Säure greift den Farbstoff an“, „Im Wasser sind keine Teilchen mit Ladung“ (Deutungen).
+- `farbe-zuordnen` matching: Indikator und Farbe → sauer, neutral, alkalisch; auch Rotkohlsaft grün → alkalisch.
+- `gruen-neutral` true-false: „Rotkohlsaft wird grün, also ist die Lösung neutral.“ (falsch: jeder Indikator hat eigene Farben)
+- `unbekannte-flasche` single-choice: Wie findest du es heraus? Ablenker: kosten (verboten), Aussehen, Geruch.
+
+**`ph-wert`**
+- `stoffe-ordnen` ordering: Magensäure, Essig, Milch, Seifenlauge, Bleichmittel von sauer nach alkalisch, mit ihren Indikatorfarben als Material.
+- `welche-naeher` generated: vier Lösungen mit pH-Wert aus `src/data/loesungen.yaml`; gefragt „am stärksten sauer“ oder „am nächsten an neutral“. Test `naiv(task)` über 67 Seeds (naiv: größte oder erste Zahl).
+- `hoher-ph` true-false: „Je höher der pH-Wert, desto saurer.“ (falsch)
+- `nur-saeuren` single-choice: Bei welcher Flasche brauchst du eine Schutzbrille: auch bei der Lauge. Ablenker: nur bei Säuren, nur unter pH 3.
+
+**`ionen`**
+- `teilchen-zuordnen` matching: mehr H₃O⁺, mehr OH⁻, gleich viele → sauer, alkalisch, neutral.
+- `reines-wasser` true-false: „Reines Wasser enthält keine Ionen.“ (falsch)
+- `salzsaeure-inhalt` multiple-choice: Was ist in Salzsäure? Richtig: Wasser-Moleküle, H₃O⁺, Cl⁻, sehr wenige OH⁻. Ablenker: ganze HCl-Moleküle in großer Zahl, Luft.
+- `lampe-salzwasser` single-choice: Kochsalzlösung leitet auch. Ist sie sauer? Ablenker: ja, weil sie leitet; ja, weil Salz scharf ist.
+
+**`verduennen`**
+- `wohin` single-choice (Eröffnung): Ablenker: bleibt 2, sinkt, geht über 7 hinaus.
+- `zehnfach` generated, `number`: Salzsäure (pH 1 bis 3) oder Natronlauge (pH 11 bis 13), k = 1 bis 3 Mal auf das Zehnfache verdünnt, Ergebnis höchstens 6 bzw. mindestens 8. Fehler: falsche Richtung (s − k bzw. s + k), Ausgangswert unverändert. Test `naiv(task)`.
+- `wie-viel-weniger` number: von pH 2 nach pH 5: wie viel mal weniger H₃O⁺? Fehler: 3, 30.
+- `sehr-oft` single-choice: Salzsäure pH 5, noch 1000-fach verdünnt: nahe 7. Ablenker: 8, 5, 2.
+
+### Verdünnungsreihe
+
+Salzsäure pH 2 → auf das Zehnfache verdünnt pH 3 → 4 → 5 → 6 → nahe 7, nie darüber; Natronlauge genauso von 12 herab. Im C-02 drei Gläser mit Universalindikator: pH 2 (rot), 10 000-fach verdünnt pH 6 (gelb), noch einmal 10 000-fach nahe 7 (grün). Die Seite sagt: Nahe 7 zählen die Ionen des Wassers mit. Werte bei 25 °C. Nur Vorführung, keine Mengen und keine Anleitung.
+
+### Sicherheit
+
+Nachmachen zu Hause nur Rotkohlsaft mit Zitronensaft, Seife und Leitungswasser, ausdrücklich so genannt, mit Hinweis: nichts trinken, Seifenlauge und Zitronensaft nicht in die Augen. Salzsäure und Natronlauge zeigt die App nur. Einstufung vor dem Bau der Seite mit GESTIS abgleichen; was nicht abgeglichen ist, steht im PR als ungeprüft.
+
+### Glossar (je ein `definition`-Block, beim ersten Vorkommen)
+
+`indikatoren`: Lösung, Indikator, sauer, neutral, alkalisch. `ph-wert`: pH-Wert. `ionen`: Ion, Oxonium-Ion (H₃O⁺), Hydroxid-Ion (OH⁻), Base. `verduennen`: verdünnen. Englisch: solution, indicator, acidic, neutral, alkaline, pH value, ion, oxonium ion, hydroxide ion, base, dilute.
+
+### Daten und spätere Kapitel
+
+`src/data/indikatoren.yaml`, `haushaltsstoffe.yaml` (C-05), neu `loesungen.yaml` (Name de/en, pH, Quelle; nur Werte aus `docs/quellen.md`). Neues Kapitel: nicht vorgesehen; Schritte stehen im Inhaltsleitfaden.
 
 ## Code
 
@@ -143,7 +252,7 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [ ] Load skill `lernapps-explainer`.
 - [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
@@ -152,14 +261,19 @@ page, which a link. -->
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Komponente PhSkalaAnzeige (C-05) mit Test und belegten Farben
 - [ ] C-05 PhSkalaAnzeige mit Test und belegten Farben
-<!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
+- [ ] Musterseite indikatoren (mit Kopie von C-02): Versuch mit Universalindikator, Übungen nach Content method
+<!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Seiten des Kapitels bauen (folgender Agent)
 - [ ] Seiten des Kapitels (folgender Agent)
-<!-- tasks: pages (2 added): the other pages or screens, after the pattern -->
+- [ ] Seite das-brauchst-du (Wiederholung mit self-test) und Kapitel loesungen statt Platzhalter
+- [ ] Seite ph-wert: C-05 mit Näherungs-Satz, Generator welche-naeher mit naiv-Test
+- [ ] Seite ionen: Leitfähigkeitsversuch, Teilchentabelle, Stelle für C-01 ion offen
+- [ ] Seite verduennen: Verdünnungsreihe, Generator zehnfach mit naiv-Test, Rückblick
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

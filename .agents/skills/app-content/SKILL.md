@@ -5,61 +5,52 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Stand: geplant, Seiten noch nicht gebaut. Die Einzelheiten je Seite (Versuche, Übungs-IDs, Ablenker, Verdünnungsreihe, Glossar) stehen im Plan `.vibe/plans/01-chemie-ph-wert.md`, „Content method“.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Lernlandkarte Chemie, Strang `chemie/stoffe-und-teilchen` (lernapps/apps#424). Kein Land-Lehrplan. Keine Klassenstufe in Titeln, Texten, Katalog oder README. Vorgaben: Branch `vorgaben`, `konzepte/epic/regeln.md` gilt vor allem.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel `loesungen`, Seiten in `src/loesungen/`:
+
+- Ich kann mit Indikatoren und dem pH-Wert eine Lösung als sauer, neutral oder alkalisch einordnen. (`ph-wert-deuten`): Seiten `indikatoren`, `ph-wert`.
+- Ich kann erklären, dass saure Lösungen Oxonium-Ionen und alkalische Lösungen Hydroxid-Ionen enthalten. (`ionen-in-sauren-und-alkalischen-loesungen`): Seiten `ionen`, `verduennen`.
+- Wiederholung `das-brauchst-du`: `stoffeigenschaften-beschreiben`, `atome-ionen-und-molekuele-unterscheiden`, beide beim Namen genannt, `self-test`, keine Übung.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaerung` („So erklärst du es“), `uebung`. Erst Versuch, dann Deutung. Jedes Bild trägt die Marke Stoff, Teilchen oder Formel. Ziel der Seite am Anfang, nächster Schritt am Ende. Mindestens vier Übungen, höchstens 350 Wörter Lesetext. Musterseite: `indikatoren`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“/„you“, Deutsch und Englisch vollständig. „alkalisch“ (Lösung), „Base“ (Teilchen), nie „basische Lösung“. „Oxonium-Ion H₃O⁺“, „Hydroxid-Ion OH⁻“, nie Hydronium oder H⁺ als Teilchen in Wasser. „Wasser“ Stoff, „Wasser-Molekül“ Teilchen. „Kochsalz (Natriumchlorid)“ beim ersten Mal. Fachwörter je Seite kurz erklären, einmal als `definition` ins Glossar. pH ohne Einheit, Komma im Deutschen. Werte gelten bei 25 °C.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Beobachtung von Deutung trennen: `multiple-choice`.
+- Zustand einordnen: `matching`, `ordering` ohne Zahlen in den Optionen.
+- Fehlvorstellung prüfen: `true-false`, `single-choice`; die Ablenker sind echte Fehlvorstellungen (`docs/quellen.md`).
+- pH vergleichen: `generated` aus `src/data/loesungen.yaml`; Verdünnen: `generated` mit `number`. Jeder Generator hat einen Test `naiv(task)` über 67 Seeds (naiv falsch in mindestens 70 %, keine feste Antwort über 30 %).
+- Rückmeldungen nennen Fehler und Weg, nie das Ergebnis. Keine Aufgabe ohne die Seite lösbar.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- C-05 `PhSkalaAnzeige` (`docs/plan.md`): immer mit dem Satz, dass die Farben Näherungen sind; Rotkohl-Farbnamen selbst gewählt, Universalindikator bei pH 8 bis 11 je nach Quelle blau oder türkis. `ionen` erst ab Seite `ionen`.
+- C-02 `VersuchAnzeige`: Kopie aus `vorgaben:konzepte/komponenten/C-02/`, Herkunft im Dateikopf. Satz nennt nur Sichtbares. Sicherheit immer oben.
+- C-01 `ion`: von #420, nicht selbst bauen; Stelle bis dahin offen.
+- Bilder selbst gezeichnet (SVG) oder frei lizenziert mit Nachweis; `alt` je Sprache.
+- Versuche für zu Hause nur harmlos (Rotkohlsaft); Salzsäure und Natronlauge nur zeigen, ohne Mengen und Anleitung.
 
 ## Sources
 
-- Indikatorfarben und pH-Werte: `docs/quellen.md`; Stand und API der pH-Skala: `docs/plan.md`.
-
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+`docs/quellen.md`: je Aussage eine geöffnete Quelle, Annahmen mit (guess). Gefahren aus GESTIS; die Datenblätter waren noch nicht lesbar, die Einstufungen sind ungeprüft. Nichts aus dem Gedächtnis als belegt.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+Ein Kapitel ist vorgesehen. Für ein weiteres: Baustein aus der Karte, Quellen in `docs/quellen.md`, Ordner mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`, Muster oben, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Haltepunkte nur mit echter Freigabe abhaken: Zwei wurden mit Zitaten aus den Vorgaben abgehakt, und die Prüfung `plan-file` lässt den Haken nicht zurücknehmen.
