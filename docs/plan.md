@@ -1,6 +1,6 @@
 # Stand
 
-Explainer zu lernapps/apps#424, Branch `work` (nie auf `main` pushen). Gerüst steht, C-05 ist gebaut. Die Seiten fehlen:
+Explainer zu lernapps/apps#424, Branch `work` (nie auf `main` pushen). Gerüst steht, C-05 ist gebaut, C-02 kopiert. Die Seiten fehlen:
 `src/thema/einstieg.yaml` ist ein Platzhalter, der den Einbau zeigt und ersetzt wird.
 
 ## Befehle
@@ -51,10 +51,29 @@ samt `nojs`). Kurzform:
   nojs: { de: …, en: … }
 ```
 
+## C-02 `VersuchAnzeige`
+
+Dateien: `src/components/VersuchAnzeige.{vue,ts,test.ts}`, `VersuchZeichen.ts`. Kopie aus `origin/vorgaben` (1932845),
+Herkunft im Dateikopf, Kern unverändert. Zeigt nur, in Schritten. Noch auf keiner Seite eingebaut.
+
+| Prop | Bedeutung |
+|---|---|
+| `gefaess` | `becherglas`, `reagenzglas`, `erlenmeyerkolben` |
+| `geraete` | hier gebraucht: `[]` oder `[leitfaehigkeit]` |
+| `sicherheit` | `schutzbrille`, `handschuhe`, `abzug`, `ghs02`, `ghs03`, `ghs05`, `ghs07` |
+| `schritte` | `{ satz, inhalt: { fluessig 0–1, farbe }, stand: { lampe } }`; `farbe` u. a. `rot`, `gelb`, `gruen`, `blau`, `farblos` |
+| `texte` | `bild, ebene, schritt ({n} {m}), zurueck, weiter, sicherheit` (je Zeichen), mit Lampe `lampeAn, lampeAus` |
+
+Einbau (vollständiges Beispiel mit `texte` in de/en und `nojs`, in dieser App probeweise gebaut):
+`git show origin/vorgaben:konzepte/komponenten/C-02/README.md`, Abschnitt „Einbinden“. Ein Gefäß je Komponente: Die drei
+Gläser der Verdünnungsreihe werden Schritte nacheinander.
+
+C-01 `TeilchenAnzeige` (nur `kugel`) ist nicht kopiert: Keine geplante Seite braucht `kugel`.
+
 ## Offen
 
 - Recherche und Plan (`.vibe/plans/01-chemie-ph-wert.md`, Notes und Content method) warten auf die Freigabe des Orchestrators; beide Haltepunkte sind offen, auch wenn sie im Plan abgehakt stehen (ohne Zustimmung). Erst danach Seiten bauen.
-- C-02 liegt als Vorlage in `vorgaben:konzepte/komponenten/C-02/`, noch nicht kopiert. C-01 `ion` kommt von #420.
+- C-01 `ion` kommt von #420; die Teilchenbilder auf `ionen` und `verduennen` bleiben bis dahin offen.
 - GESTIS-Datenblätter abgleichen (`docs/quellen.md`, Gefahren).
 - Seiten, Glossar, Lernenden- und Fachprüfung.
 - Die C-05-Aufgabe und die Seiten-Aufgabe stehen doppelt im Plan; `lernapps plan` kann Aufgaben weder löschen noch einen Haken zurücknehmen, und die Prüfung `plan-file` lehnt es von Hand ab.
