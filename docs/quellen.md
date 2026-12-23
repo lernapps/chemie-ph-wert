@@ -84,7 +84,7 @@ Alle geöffnet am 2026-12-23. Wir übernehmen Fakten, keine Sätze. Wikipedia: C
 | Gelöste Säuren, Basen und Salze leiten als Elektrolyte | <https://de.wikipedia.org/wiki/Elektrolyt> |
 | Verdünnungsreihe mit Salzsäure in Zehnerschritten; nahe 7 ändert sich nichts mehr, über 7 kommt man nicht | [Fortbildung Baden-Württemberg, K. Wiese (ZSL), CC BY-SA](https://lehrerfortbildung-bw.de/u_matnatech/chemie/gym/bp2016/fb8/5_lf/3_sb/4_auto/) |
 | Starke Säuren liegen verdünnt vollständig als Ionen vor | <https://de.wikipedia.org/wiki/PH-Wert>, Abschnitt „Sehr starke Säuren“ |
-| Zuckerwasser leitet praktisch nicht, weil Zucker keine Ionen bildet (Lampe aus) | Annahme (guess), nicht an einer gelesenen Stelle belegt; für die Fachprüfung |
+| Zuckerwasser leitet praktisch nicht, weil Zucker keine Ionen bildet (Lampe aus) | [LibreTexts, Brown u. a., 4.1 „General Properties of Aqueous Solutions“](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/04%3A_Reactions_in_Aqueous_Solution/4.01%3A_General_Properties_of_Aqueous_Solutions): Saccharose ist ein Nichtelektrolyt und leitet praktisch nicht |
 
 ## Fehlvorstellungen
 
@@ -101,9 +101,9 @@ Belegt wird nur mit Sicherheitsdatenblättern, ECHA oder der RiSU (regeln.md, Na
 |---|---|
 | Unbekannte Stoffe nie kosten | I – 3 und II – 1.9: Geschmacksproben verboten |
 | Schutzbrille bei reizenden oder ätzenden Stoffen | I – 3 und Hinweise zum Augenschutz |
-| Auch Laugen mit Schutzbrille und Sorgfalt anwenden | II – 7.7 |
+| Auch Laugen mit Schutzbrille und Sorgfalt anwenden | I – 3.11.2 (Augenschutz bei reizenden oder ätzenden Gefahrstoffen) |
 | Konzentrierte Salzsäure ist eine starke Säure mit hoher Gefahr | I – 3.4.3 |
-| Hypochlorit (Chlorreiniger) setzt in saurem Milieu Chlor frei | II – 2 |
+| Konzentrierte Säuren oder Laugen beim Verdünnen ins Wasser gießen, nicht umgekehrt | II – 1.9 Nr. 4 und II – 2.1 |
 
 Nicht belegt und deshalb nicht in der App: Piktogramme und H-Sätze für die gezeigten Lösungen. ECHA (HTTP 403) und ein
 Hersteller-Sicherheitsdatenblatt (Carl Roth, HTTP 403) waren nicht offen. **Offen für den PR:** Einstufung verdünnter

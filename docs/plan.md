@@ -2,7 +2,7 @@
 
 Explainer zu lernapps/apps#424, Branch `work` (nie auf `main` pushen). Kapitel `loesungen` ist gebaut (de, en): `das-brauchst-du`, `indikatoren`, `ph-wert`, `ionen`, `verduennen`, Selbsteinschätzung, Glossar aus den `definition`-Blöcken. Funde der Lernendenprüfung: `.vibe/reviews/musterseite.md`, Abschnitt „Umsetzung“.
 
-Offen: zwei Schlussprüfungen (Kind der Zielstufe; Chemie, Sicherheit, Bildrechte), dann PR. Im Plan steht der Haltepunkt „pattern page“ offen; er sperrt `lernapps plan done` für die Aufgaben danach (laut Auflage e gibt es dort keinen Halt, aber auch keine Antwort zum Zitieren).
+Beide Schlussprüfungen sind umgesetzt (`.vibe/reviews/schluss-*.md`), PR `work` → `main`. Im Plan steht der Haltepunkt „pattern page“ offen; er sperrt `lernapps plan done` für die Aufgaben danach (laut Auflage e gibt es dort keinen Halt, aber auch keine Antwort zum Zitieren).
 
 ## Für weitere Änderungen
 
@@ -97,3 +97,6 @@ Kopie aus `origin/vorgaben` (7766c0c), Herkunft in den Dateiköpfen, Kern unver�
 - C-01: Die Wasserhülle von `geloest` verdeckt mehratomige Ionen (H₃O⁺, OH⁻).
 - `ordering` bricht lange Wörter bei 360 px mitten im Wort („Magensäur|e“, „Seifenlaug|e“).
 - Der Knopf „Lösung“ (Antwort zeigen) kollidiert mit dem Fachwort „Lösung“.
+- Zahlenfelder lesen „1.000“ (de) und „1,000“ (en) als 1: Tausendertrennzeichen gelten als falsch.
+- Die Wiederholung zeigt Karten-Kennungen statt Titeln als Linktext.
+- Generierte Aufgaben kennen kein `explanation`; der Rechenweg geht nur über `steps`.

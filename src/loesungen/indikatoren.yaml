@@ -14,12 +14,11 @@ blocks:
           de: |
             Drei Flaschen ohne Etikett: A, B und C. Darin sind Zitronensaft, Leitungswasser und Seifenlauge
             (Wasser mit Seife). Kosten darfst du im Labor nie. Deshalb hilft ein Farbstoff, der
-            **Universalindikator**. Beschreibe zuerst nur, was du siehst. Die Marke „Stoff“ heißt: Du siehst Stoffe,
-            keine Teilchen.
+            **Universalindikator**. Beschreibe zuerst nur, was du siehst.
           en: |
             Three bottles without a label: A, B and C. They contain lemon juice, tap water and soapy water (water
             with soap). In the lab you never taste anything. So a dye helps, the **universal indicator**. First
-            describe only what you see. The tag “Substance” means: you see substances, not particles.
+            describe only what you see.
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -70,12 +69,12 @@ blocks:
       - type: text
         text:
           de: |
-            Alle drei Flüssigkeiten sind **Lösungen**. Die Farbe des Indikators zeigt ihren Zustand. Die
-            Eigenfarbe vorher, wie das Gelb in B, zählt nicht. Auch Saft aus Rotkohl ist ein Indikator, mit
+            In allen drei Flüssigkeiten sind Stoffe in Wasser gelöst: Es sind **Lösungen**. Die Farbe des Indikators
+            zeigt ihren Zustand. Die Eigenfarbe vorher zählt nicht. Auch Saft aus Rotkohl ist ein Indikator, mit
             **eigenen Farben**.
           en: |
-            All three liquids are **solutions**. The colour of the indicator shows their state. The colour before,
-            like the yellow in B, does not count. Red cabbage juice is an indicator too, with **its own colours**.
+            All three liquids have substances dissolved in water: they are **solutions**. The colour of the indicator
+            shows their state. The colour before does not count. Red cabbage juice is an indicator too, with **its own colours**.
       - type: definition
         term: { de: Lösung, en: Solution }
         explanation:
@@ -127,11 +126,11 @@ blocks:
           de: |
             Die Zahl am Regler ist der **pH-Wert**. 7 ist neutral. Je weiter unter 7, desto saurer, je weiter über 7,
             desto stärker alkalisch. Der lange Balken beim Leitungswasser zeigt die erlaubten Grenzwerte, keine
-            Messung. Flasche C war grün, also nahe pH 7.
+            Messung.
           en: |
             The number on the slider is the **pH value**. 7 is neutral. The further below 7, the more acidic; the
             further above 7, the more alkaline. The long bar for tap water shows the permitted limits, not a
-            measurement. Bottle C was green, so close to pH 7.
+            measurement.
       - type: vue-component
         component: PhSkalaAnzeige
         props:
@@ -249,8 +248,8 @@ blocks:
         id: flaschen
         text:
           {
-            de: "Welche Flasche ist welche? Nutze die Farben aus dem Versuch.",
-            en: "Which bottle is which? Use the colours from the experiment.",
+            de: "Welche Flasche ist welche? Nutze die Farben aus dem Versuch im Abschnitt „Das siehst du“.",
+            en: "Which bottle is which? Use the colours from the experiment in the section “What you see”.",
           }
         pairs:
           - left: { de: "Flasche A", en: "Bottle A" }
@@ -261,8 +260,8 @@ blocks:
             right: { de: "Leitungswasser", en: "tap water" }
         hint:
           {
-            de: "Lies erst jede Farbe in der Tabelle als Zustand. Überlege dann: Welche Flüssigkeit ist sauer, welche alkalisch?",
-            en: "First read each colour in the table as a state. Then think: which liquid is acidic, which alkaline?",
+            de: "Lies erst jede Farbe in der Tabelle (Abschnitt „So erklärst du es“) als Zustand. Überlege dann: Welche Flüssigkeit ist sauer, welche alkalisch?",
+            en: "First read each colour in the table (section “How to explain it”) as a state. Then think: which liquid is acidic, which alkaline?",
           }
         explanation:
           {
@@ -287,8 +286,8 @@ blocks:
             right: { de: "neutral oder schwach sauer", en: "neutral or slightly acidic" }
         hint:
           {
-            de: "Grün heißt nur beim Universalindikator neutral. Schau bei Rotkohlsaft in die Spalte Rotkohl.",
-            en: "Green means neutral only with universal indicator. For red cabbage juice, look in the cabbage column.",
+            de: "Grün heißt nur beim Universalindikator neutral. Schau für Rotkohlsaft in der Tabelle im Abschnitt „So erklärst du es“ in die Spalte Rotkohl.",
+            en: "Green means neutral only with universal indicator. For red cabbage juice, look in the cabbage column of the table in the section “How to explain it”.",
           }
         explanation:
           {
@@ -344,8 +343,8 @@ blocks:
         id: unbekannte-flasche
         text:
           {
-            de: "Eine neue Probe färbt Universalindikator orange. Zitronensaft hat pH 2,4. Welche Aussage passt? Nutze den Regler.",
-            en: "A new sample turns universal indicator orange. Lemon juice has pH 2.4. Which statement fits? Use the slider.",
+            de: "Eine neue Probe färbt Universalindikator orange. Zitronensaft hat pH 2,4. Welche Aussage passt? Nutze den Regler im Abschnitt „So erklärst du es“.",
+            en: "A new sample turns universal indicator orange. Lemon juice has pH 2.4. Which statement fits? Use the slider in the section “How to explain it”.",
           }
         options:
           - text:

@@ -13,10 +13,10 @@ blocks:
         text:
           de: |
             Drei Gläser mit Universalindikator: Die erste Flüssigkeit ist gelb, die zweite rot, die dritte orange. Welche ist
-            am sauersten? Vermute, bevor du den Regler bewegst. Die Marke „Stoff“: Du vergleichst Flüssigkeiten.
+            am sauersten? Vermute, bevor du den Regler bewegst.
           en: |
             Three glasses with universal indicator: the first liquid is yellow, the second red, the third orange. Which is the
-            most acidic? Guess before you move the slider. Tag “Substance”: you compare liquids.
+            most acidic? Guess before you move the slider.
       - type: self-test
         question: { de: "Welche Flüssigkeit ist am sauersten?", en: "Which liquid is the most acidic?" }
         options:
@@ -24,8 +24,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Schiebe den Regler: Bei welchem pH-Wert wird es gelb?",
-                en: "Move the slider: at which pH does it turn yellow?",
+                de: "Schiebe im Abschnitt „So erklärst du es“ den Regler: Bei welchem pH-Wert wird es gelb?",
+                en: "In the section “How to explain it”, move the slider: at which pH does it turn yellow?",
               }
           - text: { de: "die rote", en: "the red one" }
             correct: true
@@ -117,20 +117,32 @@ blocks:
           # Blut (abstand 0.4) nie an erster Stelle: sonst ist es in über 30 % der Aufgaben die Lösung.
           - "a.abstand != 0.4"
           - "sortBy([a, b, c, d], abstand)[0].abstand != sortBy([a, b, c, d], abstand)[1].abstand"
+          # Die größte Zahl ist nie die Lösung, damit ihre Rückmeldung eindeutig bleibt.
+          - "sortBy([a, b, c, d], abstand)[0].name != sortBy([a, b, c, d], ph)[3].name"
         task:
           text:
-            de: "Welche Lösung liegt am nächsten an neutral? {{a.name}} (pH {{a.ph}}), {{b.name}} (pH {{b.ph}}), {{c.name}} (pH {{c.ph}}), {{d.name}} (pH {{d.ph}})."
-            en: "Which solution is closest to neutral? {{a.name}} (pH {{a.ph}}), {{b.name}} (pH {{b.ph}}), {{c.name}} (pH {{c.ph}}), {{d.name}} (pH {{d.ph}})."
+            de: "Welche Flüssigkeit liegt am nächsten an neutral? {{a.name}} (pH {{a.ph}}), {{b.name}} (pH {{b.ph}}), {{c.name}} (pH {{c.ph}}), {{d.name}} (pH {{d.ph}})."
+            en: "Which liquid is closest to neutral? {{a.name}} (pH {{a.ph}}), {{b.name}} (pH {{b.ph}}), {{c.name}} (pH {{c.ph}}), {{d.name}} (pH {{d.ph}})."
         answer: { value: "sortBy([a, b, c, d], abstand)[0].name", compare: { choice: "map([a, b, c, d], name)" } }
+        mistakes:
+          - value: "sortBy([a, b, c, d], ph)[3].name"
+            message:
+              {
+                de: "Die größte Zahl ist nicht am neutralsten. Es zählt der Abstand zu 7, nach oben oder unten.",
+                en: "The largest number is not the most neutral. What counts is the distance from 7, up or down.",
+              }
+        steps:
+          - de: "Abstand zu 7: {{a.name}} {{a.abstand}}, {{b.name}} {{b.abstand}}, {{c.name}} {{c.abstand}}, {{d.name}} {{d.abstand}}. Der kleinste Abstand gewinnt."
+            en: "Distance from 7: {{a.name}} {{a.abstand}}, {{b.name}} {{b.abstand}}, {{c.name}} {{c.abstand}}, {{d.name}} {{d.abstand}}. The smallest distance wins."
         hint:
-          de: Neutral ist pH 7. Rechne für jede Lösung aus, wie weit ihr Wert von 7 entfernt ist, nach oben oder unten.
-          en: Neutral is pH 7. For each solution work out how far its value is from 7, up or down.
+          de: Neutral ist pH 7. Rechne für jede Flüssigkeit aus, wie weit ihr Wert von 7 entfernt ist, nach oben oder unten.
+          en: Neutral is pH 7. For each liquid work out how far its value is from 7, up or down.
       - type: ordering
         id: stoffe-ordnen
         text:
           {
-            de: "Ordne vom sauersten zum am stärksten alkalischen. Nutze Regler und Farben.",
-            en: "Sort from most acidic to most alkaline. Use the slider and the colours.",
+            de: "Ordne vom sauersten zum am stärksten alkalischen. Nutze die Farben in der Tabelle und den Regler im Abschnitt „So erklärst du es“.",
+            en: "Sort from most acidic to most alkaline. Use the colours in the table and the slider in the section “How to explain it”.",
           }
         material:
           - type: table
@@ -146,6 +158,9 @@ blocks:
           - { de: Essig, en: Vinegar }
           - { de: Milch, en: Milk }
           - { de: Seifenlauge, en: Soapy water }
+        hint:
+          de: Stelle am Regler ein, bei welchem pH-Wert Rotkohlsaft jede Farbe zeigt. Kleiner Wert heißt saurer.
+          en: Find on the slider at which pH red cabbage juice shows each colour. A smaller value means more acidic.
         explanation:
           de: Die Farbe führt auf der Skala zu einem pH-Wert. Je kleiner er ist, desto saurer ist die Probe.
           en: The colour leads to a pH value on the scale. The smaller it is, the more acidic the sample.
@@ -153,58 +168,53 @@ blocks:
         id: hoher-ph
         text:
           {
-            de: "Je höher der pH-Wert einer Lösung ist, desto saurer ist sie.",
-            en: "The higher the pH value of a solution, the more acidic it is.",
+            de: "Eine Lösung mit pH 9 ist weiter von neutral entfernt als eine Lösung mit pH 4.",
+            en: "A solution with pH 9 is further from neutral than a solution with pH 4.",
           }
         answer: false
         hint:
           {
-            de: "Schau, auf welcher Seite der Skala die sauren Lösungen liegen.",
-            en: "See on which side of the scale the acidic solutions are.",
+            de: "Zähle für beide Werte die Schritte bis 7, egal in welche Richtung.",
+            en: "For both values count the steps to 7, in whichever direction.",
           }
         explanation:
           {
-            de: "Unter 7 sind Lösungen sauer, und je kleiner die Zahl, desto saurer.",
-            en: "Below 7 solutions are acidic, and the smaller the number, the more acidic.",
+            de: "Nicht die größere Zahl entscheidet, sondern wie weit sie von 7 entfernt ist.",
+            en: "It is not the larger number that decides but how far it is from 7.",
           }
       - type: single-choice
         id: nur-saeuren
         text:
           {
-            de: "Du sollst mit zwei Flüssigkeiten arbeiten: eine hat pH 1, die andere pH 13. Bei welcher brauchst du eine Schutzbrille?",
-            en: "You are to work with two liquids: one has pH 1, the other pH 13. For which do you need safety goggles?",
+            de: "Auf einem Glas steht nur „pH 13“. Die Flüssigkeit ist klar. Jemand sagt: „Das ist keine Säure, also brauche ich keine Schutzbrille.“ Was stimmt?",
+            en: "A jar is labelled only “pH 13”. The liquid is clear. Someone says: “It is not an acid, so I do not need goggles.” What is right?",
           }
         options:
+          - text: { de: "Das stimmt, nur Säuren sind gefährlich.", en: "That is right, only acids are dangerous." }
+            correct: false
+            info: { de: "Auch alkalische Lösungen können schaden.", en: "Alkaline solutions can harm too." }
           - text:
               {
-                de: "nur bei pH 1, denn nur Säuren sind gefährlich",
-                en: "only for pH 1, because only acids are dangerous",
+                de: "Falsch, die Lösung ist stark alkalisch und kann die Augen schädigen.",
+                en: "Wrong, the solution is strongly alkaline and can damage the eyes.",
               }
-            correct: false
-            info:
-              { de: "Auch alkalische Lösungen können gefährlich sein.", en: "Alkaline solutions can be dangerous too." }
-          - text: { de: "bei beiden", en: "for both" }
             correct: true
             info:
               {
-                de: "Säuren und Laugen verlangen Schutz für die Augen.",
-                en: "Acids and alkalis both call for eye protection.",
+                de: "Der Wert liegt weit über 7, auch Laugen verlangen Augenschutz.",
+                en: "The value is far above 7, and alkaline solutions call for eye protection too.",
               }
-          - text: { de: "bei keiner, solange sie klar sind", en: "for neither, as long as they are clear" }
+          - text: { de: "Das stimmt, weil die Flüssigkeit klar ist.", en: "That is right because the liquid is clear." }
             correct: false
             info:
               { de: "Klar sagt nichts darüber, ob etwas schadet.", en: "Clear says nothing about whether it harms." }
-          - text: { de: "nur bei pH 13, weil die Zahl größer ist", en: "only for pH 13, because the number is larger" }
+          - text: { de: "Falsch, denn pH 13 ist stark sauer.", en: "Wrong, because pH 13 is strongly acidic." }
             correct: false
-            info:
-              {
-                de: "Die Größe der Zahl ist kein Maß für Gefahr. Schau, wie weit beide von 7 entfernt sind.",
-                en: "The size of the number does not measure danger. See how far both are from 7.",
-              }
+            info: { de: "Schau, auf welcher Seite der Skala 13 liegt.", en: "See on which side of the scale 13 lies." }
         explanation:
           {
-            de: "Beide liegen weit von 7 entfernt, die eine sauer, die andere alkalisch.",
-            en: "Both are far from 7, one acidic, one alkaline.",
+            de: "Weit von 7 entfernt heißt vorsichtig sein, auf beiden Seiten der Skala.",
+            en: "Far from 7 means be careful, on both sides of the scale.",
           }
       - type: text
         text:
