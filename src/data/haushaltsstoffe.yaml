@@ -2,9 +2,9 @@
 - name: { de: Zitronensaft, en: Lemon juice }
   von: 2.4
   bis: 2.4
-  quelle: { de: "Wikipedia, pH-Wert", en: "German Wikipedia, pH-Wert" }
+  quelle: { de: "Wikipedia, pH-Wert", en: "German Wikipedia: pH value" }
   url: { de: "https://de.wikipedia.org/wiki/PH-Wert", en: "https://de.wikipedia.org/wiki/PH-Wert" }
-- name: { de: Leitungswasser, en: Tap water }
+- name: { de: "Leitungswasser (Grenzwerte)", en: "Tap water (limits)" }
   von: 6.5
   bis: 9.5
   quelle:
@@ -17,5 +17,5 @@
 - name: { de: Seifenlauge, en: Soapy water }
   von: 9
   bis: 10
-  quelle: { de: "Wikipedia, pH-Wert (Eintrag Seife)", en: "German Wikipedia, pH-Wert (entry Seife)" }
+  quelle: { de: "Wikipedia, pH-Wert (Eintrag Seife)", en: "German Wikipedia: pH value (soap entry)" }
   url: { de: "https://de.wikipedia.org/wiki/PH-Wert", en: "https://de.wikipedia.org/wiki/PH-Wert" }

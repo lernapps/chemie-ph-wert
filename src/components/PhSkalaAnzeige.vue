@@ -183,7 +183,10 @@ const marken = computed(() =>
   max-width: 34rem;
 }
 .regler input {
-  flex: 1 1 12rem;
+  /* Griffmitte bei 0 und 14 unter den Feldern 0 und 14 (26 und 334 von 360) */
+  order: 1;
+  width: calc(85.6% + 16px);
+  margin: 0 0 0 calc(7.2% - 8px);
   min-height: 44px;
   accent-color: var(--page-accent);
 }
