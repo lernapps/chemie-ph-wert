@@ -86,7 +86,7 @@ three glasses.
 
 - Add lemon juice to glass 1. The cabbage juice turns red or pink.
 - Add tap water to glass 2. It stays violet or turns bluish, because tap water can be slightly alkaline.
-- Add some solid soap (curd soap), dissolved in water, to glass 3. It turns blue or blue-green.
+- Add some solid soap (curd soap), dissolved in water, to glass 3. It turns blue, blue-green or green.
 
 No liquid soap: it is often nearly neutral or slightly acidic.
 

@@ -87,7 +87,7 @@ Saft abkühlen. Fülle etwas Saft in drei Gläser.
 
 - Gib in Glas 1 Zitronensaft. Der Rotkohlsaft wird rot oder rosa.
 - Gib in Glas 2 Leitungswasser. Er bleibt violett oder wird bläulich, denn Leitungswasser kann leicht alkalisch sein.
-- Gib in Glas 3 etwas feste Seife (Kernseife), in Wasser gelöst. Er wird blau oder blaugrün.
+- Gib in Glas 3 etwas feste Seife (Kernseife), in Wasser gelöst. Er wird blau, blaugrün oder grün.
 
 Keine Flüssigseife: Sie ist oft fast neutral oder leicht sauer.
 

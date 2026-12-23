@@ -86,78 +86,81 @@ You can now sort solutions by their pH value. But what is in them? The next page
   - Distance from 7: {a.name} {a.abstand}, {b.name} {b.abstand}, {c.name} {c.abstand}, {d.name} {d.abstand}. The smallest distance wins.
 - Typical mistakes and what the app says:
   - F1: „The largest number is not the most neutral. What counts is the distance from 7, up or down.“
+  - F2: „Another liquid is closer to neutral. For all four, work out the distance from 7 (below 7: 7 minus pH, above 7: pH minus 7) and compare the distances, not the pH numbers.“
+  - F3: „Another liquid is closer to neutral. For all four, work out the distance from 7 (below 7: 7 minus pH, above 7: pH minus 7) and compare the distances, not the pH numbers.“
+  - F4: „Another liquid is closer to neutral. For all four, work out the distance from 7 (below 7: 7 minus pH, above 7: pH minus 7) and compare the distances, not the pH numbers.“
 - Link to number n: `../?welche-naeher=n&via=tutor#welche-naeher`
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there.
 
 ```
-No. | a.name | a.ph | b.name | b.ph | c.name | c.ph | d.name | d.ph | a.abstand | b.abstand | c.abstand | d.abstand | Choices | Solution | F1
-1 | Coffee | 5 | Tea | 5.5 | Sour milk | 4.5 | Household ammonia | 11.5 | 2 | 1.5 | 2.5 | 4.5 | Coffee; Tea; Sour milk; Household ammonia | Tea | Household ammonia
-2 | Coffee | 5 | Mineral water | 6 | Pancreatic juice | 8.3 | Sour milk | 4.5 | 2 | 1 | 1.3 | 2.5 | Coffee; Mineral water; Pancreatic juice; Sour milk | Mineral water | Pancreatic juice
-3 | Lemon juice | 2.4 | Apple juice | 3.5 | Pancreatic juice | 8.3 | Bleach | 12.5 | 4.6 | 3.5 | 1.3 | 5.5 | Lemon juice; Apple juice; Pancreatic juice; Bleach | Pancreatic juice | Bleach
-4 | Household ammonia | 11.5 | Bleach | 12.5 | Apple juice | 3.5 | Milk | 6.5 | 4.5 | 5.5 | 3.5 | 0.5 | Household ammonia; Bleach; Apple juice; Milk | Milk | Bleach
-5 | Sour milk | 4.5 | Pancreatic juice | 8.3 | Coffee | 5 | Bleach | 12.5 | 2.5 | 1.3 | 2 | 5.5 | Sour milk; Pancreatic juice; Coffee; Bleach | Pancreatic juice | Bleach
-6 | Milk | 6.5 | Blood | 7.4 | Household ammonia | 11.5 | Vinegar | 2.5 | 0.5 | 0.4 | 4.5 | 4.5 | Milk; Blood; Household ammonia; Vinegar | Blood | Household ammonia
-7 | Milk | 6.5 | Sour milk | 4.5 | Apple juice | 3.5 | Bleach | 12.5 | 0.5 | 2.5 | 3.5 | 5.5 | Milk; Sour milk; Apple juice; Bleach | Milk | Bleach
-8 | Tea | 5.5 | Milk | 6.5 | Mineral water | 6 | Bleach | 12.5 | 1.5 | 0.5 | 1 | 5.5 | Tea; Milk; Mineral water; Bleach | Milk | Bleach
-9 | Mineral water | 6 | Pancreatic juice | 8.3 | Milk | 6.5 | Lemon juice | 2.4 | 1 | 1.3 | 0.5 | 4.6 | Mineral water; Pancreatic juice; Milk; Lemon juice | Milk | Pancreatic juice
-10 | Lemon juice | 2.4 | Household ammonia | 11.5 | Mineral water | 6 | Vinegar | 2.5 | 4.6 | 4.5 | 1 | 4.5 | Lemon juice; Household ammonia; Mineral water; Vinegar | Mineral water | Household ammonia
-11 | Tea | 5.5 | Sour milk | 4.5 | Apple juice | 3.5 | Bleach | 12.5 | 1.5 | 2.5 | 3.5 | 5.5 | Tea; Sour milk; Apple juice; Bleach | Tea | Bleach
-12 | Lemon juice | 2.4 | Bleach | 12.5 | Mineral water | 6 | Rainwater | 5.6 | 4.6 | 5.5 | 1 | 1.4 | Lemon juice; Bleach; Mineral water; Rainwater | Mineral water | Bleach
-13 | Lemon juice | 2.4 | Bleach | 12.5 | Vinegar | 2.5 | Apple juice | 3.5 | 4.6 | 5.5 | 4.5 | 3.5 | Lemon juice; Bleach; Vinegar; Apple juice | Apple juice | Bleach
-14 | Bleach | 12.5 | Tea | 5.5 | Vinegar | 2.5 | Pancreatic juice | 8.3 | 5.5 | 1.5 | 4.5 | 1.3 | Bleach; Tea; Vinegar; Pancreatic juice | Pancreatic juice | Bleach
-15 | Milk | 6.5 | Apple juice | 3.5 | Tea | 5.5 | Household ammonia | 11.5 | 0.5 | 3.5 | 1.5 | 4.5 | Milk; Apple juice; Tea; Household ammonia | Milk | Household ammonia
-16 | Pancreatic juice | 8.3 | Rainwater | 5.6 | Mineral water | 6 | Bleach | 12.5 | 1.3 | 1.4 | 1 | 5.5 | Pancreatic juice; Rainwater; Mineral water; Bleach | Mineral water | Bleach
-17 | Rainwater | 5.6 | Mineral water | 6 | Lemon juice | 2.4 | Household ammonia | 11.5 | 1.4 | 1 | 4.6 | 4.5 | Rainwater; Mineral water; Lemon juice; Household ammonia | Mineral water | Household ammonia
-18 | Lemon juice | 2.4 | Vinegar | 2.5 | Blood | 7.4 | Bleach | 12.5 | 4.6 | 4.5 | 0.4 | 5.5 | Lemon juice; Vinegar; Blood; Bleach | Blood | Bleach
-19 | Sour milk | 4.5 | Milk | 6.5 | Vinegar | 2.5 | Bleach | 12.5 | 2.5 | 0.5 | 4.5 | 5.5 | Sour milk; Milk; Vinegar; Bleach | Milk | Bleach
-20 | Mineral water | 6 | Household ammonia | 11.5 | Milk | 6.5 | Bleach | 12.5 | 1 | 4.5 | 0.5 | 5.5 | Mineral water; Household ammonia; Milk; Bleach | Milk | Bleach
-21 | Pancreatic juice | 8.3 | Household ammonia | 11.5 | Bleach | 12.5 | Coffee | 5 | 1.3 | 4.5 | 5.5 | 2 | Pancreatic juice; Household ammonia; Bleach; Coffee | Pancreatic juice | Bleach
-22 | Bleach | 12.5 | Coffee | 5 | Lemon juice | 2.4 | Vinegar | 2.5 | 5.5 | 2 | 4.6 | 4.5 | Bleach; Coffee; Lemon juice; Vinegar | Coffee | Bleach
-23 | Coffee | 5 | Vinegar | 2.5 | Bleach | 12.5 | Blood | 7.4 | 2 | 4.5 | 5.5 | 0.4 | Coffee; Vinegar; Bleach; Blood | Blood | Bleach
-24 | Mineral water | 6 | Sour milk | 4.5 | Pancreatic juice | 8.3 | Apple juice | 3.5 | 1 | 2.5 | 1.3 | 3.5 | Mineral water; Sour milk; Pancreatic juice; Apple juice | Mineral water | Pancreatic juice
-25 | Pancreatic juice | 8.3 | Mineral water | 6 | Household ammonia | 11.5 | Rainwater | 5.6 | 1.3 | 1 | 4.5 | 1.4 | Pancreatic juice; Mineral water; Household ammonia; Rainwater | Mineral water | Household ammonia
-26 | Bleach | 12.5 | Tea | 5.5 | Lemon juice | 2.4 | Coffee | 5 | 5.5 | 1.5 | 4.6 | 2 | Bleach; Tea; Lemon juice; Coffee | Tea | Bleach
-27 | Rainwater | 5.6 | Mineral water | 6 | Household ammonia | 11.5 | Coffee | 5 | 1.4 | 1 | 4.5 | 2 | Rainwater; Mineral water; Household ammonia; Coffee | Mineral water | Household ammonia
-28 | Lemon juice | 2.4 | Coffee | 5 | Pancreatic juice | 8.3 | Mineral water | 6 | 4.6 | 2 | 1.3 | 1 | Lemon juice; Coffee; Pancreatic juice; Mineral water | Mineral water | Pancreatic juice
-29 | Pancreatic juice | 8.3 | Blood | 7.4 | Lemon juice | 2.4 | Milk | 6.5 | 1.3 | 0.4 | 4.6 | 0.5 | Pancreatic juice; Blood; Lemon juice; Milk | Blood | Pancreatic juice
-30 | Mineral water | 6 | Rainwater | 5.6 | Bleach | 12.5 | Coffee | 5 | 1 | 1.4 | 5.5 | 2 | Mineral water; Rainwater; Bleach; Coffee | Mineral water | Bleach
-31 | Coffee | 5 | Pancreatic juice | 8.3 | Household ammonia | 11.5 | Mineral water | 6 | 2 | 1.3 | 4.5 | 1 | Coffee; Pancreatic juice; Household ammonia; Mineral water | Mineral water | Household ammonia
-32 | Rainwater | 5.6 | Bleach | 12.5 | Mineral water | 6 | Sour milk | 4.5 | 1.4 | 5.5 | 1 | 2.5 | Rainwater; Bleach; Mineral water; Sour milk | Mineral water | Bleach
-33 | Sour milk | 4.5 | Mineral water | 6 | Rainwater | 5.6 | Household ammonia | 11.5 | 2.5 | 1 | 1.4 | 4.5 | Sour milk; Mineral water; Rainwater; Household ammonia | Mineral water | Household ammonia
-34 | Household ammonia | 11.5 | Pancreatic juice | 8.3 | Mineral water | 6 | Tea | 5.5 | 4.5 | 1.3 | 1 | 1.5 | Household ammonia; Pancreatic juice; Mineral water; Tea | Mineral water | Household ammonia
-35 | Bleach | 12.5 | Sour milk | 4.5 | Apple juice | 3.5 | Vinegar | 2.5 | 5.5 | 2.5 | 3.5 | 4.5 | Bleach; Sour milk; Apple juice; Vinegar | Sour milk | Bleach
-36 | Household ammonia | 11.5 | Tea | 5.5 | Vinegar | 2.5 | Coffee | 5 | 4.5 | 1.5 | 4.5 | 2 | Household ammonia; Tea; Vinegar; Coffee | Tea | Household ammonia
-37 | Milk | 6.5 | Pancreatic juice | 8.3 | Tea | 5.5 | Household ammonia | 11.5 | 0.5 | 1.3 | 1.5 | 4.5 | Milk; Pancreatic juice; Tea; Household ammonia | Milk | Household ammonia
-38 | Vinegar | 2.5 | Blood | 7.4 | Milk | 6.5 | Pancreatic juice | 8.3 | 4.5 | 0.4 | 0.5 | 1.3 | Vinegar; Blood; Milk; Pancreatic juice | Blood | Pancreatic juice
-39 | Apple juice | 3.5 | Tea | 5.5 | Blood | 7.4 | Pancreatic juice | 8.3 | 3.5 | 1.5 | 0.4 | 1.3 | Apple juice; Tea; Blood; Pancreatic juice | Blood | Pancreatic juice
-40 | Apple juice | 3.5 | Sour milk | 4.5 | Milk | 6.5 | Household ammonia | 11.5 | 3.5 | 2.5 | 0.5 | 4.5 | Apple juice; Sour milk; Milk; Household ammonia | Milk | Household ammonia
-41 | Household ammonia | 11.5 | Vinegar | 2.5 | Pancreatic juice | 8.3 | Blood | 7.4 | 4.5 | 4.5 | 1.3 | 0.4 | Household ammonia; Vinegar; Pancreatic juice; Blood | Blood | Household ammonia
-42 | Tea | 5.5 | Apple juice | 3.5 | Coffee | 5 | Bleach | 12.5 | 1.5 | 3.5 | 2 | 5.5 | Tea; Apple juice; Coffee; Bleach | Tea | Bleach
-43 | Pancreatic juice | 8.3 | Tea | 5.5 | Mineral water | 6 | Coffee | 5 | 1.3 | 1.5 | 1 | 2 | Pancreatic juice; Tea; Mineral water; Coffee | Mineral water | Pancreatic juice
-44 | Sour milk | 4.5 | Lemon juice | 2.4 | Bleach | 12.5 | Vinegar | 2.5 | 2.5 | 4.6 | 5.5 | 4.5 | Sour milk; Lemon juice; Bleach; Vinegar | Sour milk | Bleach
-45 | Bleach | 12.5 | Blood | 7.4 | Coffee | 5 | Vinegar | 2.5 | 5.5 | 0.4 | 2 | 4.5 | Bleach; Blood; Coffee; Vinegar | Blood | Bleach
-46 | Bleach | 12.5 | Blood | 7.4 | Apple juice | 3.5 | Household ammonia | 11.5 | 5.5 | 0.4 | 3.5 | 4.5 | Bleach; Blood; Apple juice; Household ammonia | Blood | Bleach
-47 | Coffee | 5 | Tea | 5.5 | Milk | 6.5 | Pancreatic juice | 8.3 | 2 | 1.5 | 0.5 | 1.3 | Coffee; Tea; Milk; Pancreatic juice | Milk | Pancreatic juice
-48 | Lemon juice | 2.4 | Tea | 5.5 | Household ammonia | 11.5 | Apple juice | 3.5 | 4.6 | 1.5 | 4.5 | 3.5 | Lemon juice; Tea; Household ammonia; Apple juice | Tea | Household ammonia
-49 | Rainwater | 5.6 | Bleach | 12.5 | Household ammonia | 11.5 | Tea | 5.5 | 1.4 | 5.5 | 4.5 | 1.5 | Rainwater; Bleach; Household ammonia; Tea | Rainwater | Bleach
-50 | Household ammonia | 11.5 | Tea | 5.5 | Milk | 6.5 | Coffee | 5 | 4.5 | 1.5 | 0.5 | 2 | Household ammonia; Tea; Milk; Coffee | Milk | Household ammonia
-51 | Pancreatic juice | 8.3 | Bleach | 12.5 | Blood | 7.4 | Vinegar | 2.5 | 1.3 | 5.5 | 0.4 | 4.5 | Pancreatic juice; Bleach; Blood; Vinegar | Blood | Bleach
-52 | Mineral water | 6 | Pancreatic juice | 8.3 | Vinegar | 2.5 | Bleach | 12.5 | 1 | 1.3 | 4.5 | 5.5 | Mineral water; Pancreatic juice; Vinegar; Bleach | Mineral water | Bleach
-53 | Household ammonia | 11.5 | Apple juice | 3.5 | Bleach | 12.5 | Lemon juice | 2.4 | 4.5 | 3.5 | 5.5 | 4.6 | Household ammonia; Apple juice; Bleach; Lemon juice | Apple juice | Bleach
-54 | Pancreatic juice | 8.3 | Milk | 6.5 | Household ammonia | 11.5 | Sour milk | 4.5 | 1.3 | 0.5 | 4.5 | 2.5 | Pancreatic juice; Milk; Household ammonia; Sour milk | Milk | Household ammonia
-55 | Household ammonia | 11.5 | Coffee | 5 | Vinegar | 2.5 | Sour milk | 4.5 | 4.5 | 2 | 4.5 | 2.5 | Household ammonia; Coffee; Vinegar; Sour milk | Coffee | Household ammonia
-56 | Lemon juice | 2.4 | Bleach | 12.5 | Mineral water | 6 | Vinegar | 2.5 | 4.6 | 5.5 | 1 | 4.5 | Lemon juice; Bleach; Mineral water; Vinegar | Mineral water | Bleach
-57 | Mineral water | 6 | Pancreatic juice | 8.3 | Milk | 6.5 | Rainwater | 5.6 | 1 | 1.3 | 0.5 | 1.4 | Mineral water; Pancreatic juice; Milk; Rainwater | Milk | Pancreatic juice
-58 | Tea | 5.5 | Bleach | 12.5 | Pancreatic juice | 8.3 | Sour milk | 4.5 | 1.5 | 5.5 | 1.3 | 2.5 | Tea; Bleach; Pancreatic juice; Sour milk | Pancreatic juice | Bleach
-59 | Coffee | 5 | Apple juice | 3.5 | Bleach | 12.5 | Tea | 5.5 | 2 | 3.5 | 5.5 | 1.5 | Coffee; Apple juice; Bleach; Tea | Tea | Bleach
-60 | Household ammonia | 11.5 | Sour milk | 4.5 | Rainwater | 5.6 | Milk | 6.5 | 4.5 | 2.5 | 1.4 | 0.5 | Household ammonia; Sour milk; Rainwater; Milk | Milk | Household ammonia
-61 | Vinegar | 2.5 | Lemon juice | 2.4 | Household ammonia | 11.5 | Blood | 7.4 | 4.5 | 4.6 | 4.5 | 0.4 | Vinegar; Lemon juice; Household ammonia; Blood | Blood | Household ammonia
-62 | Household ammonia | 11.5 | Milk | 6.5 | Sour milk | 4.5 | Coffee | 5 | 4.5 | 0.5 | 2.5 | 2 | Household ammonia; Milk; Sour milk; Coffee | Milk | Household ammonia
-63 | Pancreatic juice | 8.3 | Sour milk | 4.5 | Mineral water | 6 | Household ammonia | 11.5 | 1.3 | 2.5 | 1 | 4.5 | Pancreatic juice; Sour milk; Mineral water; Household ammonia | Mineral water | Household ammonia
-64 | Mineral water | 6 | Lemon juice | 2.4 | Milk | 6.5 | Bleach | 12.5 | 1 | 4.6 | 0.5 | 5.5 | Mineral water; Lemon juice; Milk; Bleach | Milk | Bleach
-65 | Pancreatic juice | 8.3 | Household ammonia | 11.5 | Blood | 7.4 | Milk | 6.5 | 1.3 | 4.5 | 0.4 | 0.5 | Pancreatic juice; Household ammonia; Blood; Milk | Blood | Household ammonia
-66 | Household ammonia | 11.5 | Sour milk | 4.5 | Milk | 6.5 | Lemon juice | 2.4 | 4.5 | 2.5 | 0.5 | 4.6 | Household ammonia; Sour milk; Milk; Lemon juice | Milk | Household ammonia
-67 | Lemon juice | 2.4 | Blood | 7.4 | Household ammonia | 11.5 | Sour milk | 4.5 | 4.6 | 0.4 | 4.5 | 2.5 | Lemon juice; Blood; Household ammonia; Sour milk | Blood | Household ammonia
+No. | a.name | a.ph | b.name | b.ph | c.name | c.ph | d.name | d.ph | a.abstand | b.abstand | c.abstand | d.abstand | Choices | Solution | F1 | F2 | F3 | F4
+1 | Coffee | 5 | Tea | 5.5 | Sour milk | 4.5 | Household ammonia | 11.5 | 2 | 1.5 | 2.5 | 4.5 | Coffee; Tea; Sour milk; Household ammonia | Tea | Household ammonia | Coffee | Sour milk | Household ammonia
+2 | Coffee | 5 | Mineral water | 6 | Pancreatic juice | 8.3 | Sour milk | 4.5 | 2 | 1 | 1.3 | 2.5 | Coffee; Mineral water; Pancreatic juice; Sour milk | Mineral water | Pancreatic juice | Pancreatic juice | Coffee | Sour milk
+3 | Lemon juice | 2.4 | Apple juice | 3.5 | Pancreatic juice | 8.3 | Bleach | 12.5 | 4.6 | 3.5 | 1.3 | 5.5 | Lemon juice; Apple juice; Pancreatic juice; Bleach | Pancreatic juice | Bleach | Apple juice | Lemon juice | Bleach
+4 | Household ammonia | 11.5 | Bleach | 12.5 | Apple juice | 3.5 | Milk | 6.5 | 4.5 | 5.5 | 3.5 | 0.5 | Household ammonia; Bleach; Apple juice; Milk | Milk | Bleach | Apple juice | Household ammonia | Bleach
+5 | Sour milk | 4.5 | Pancreatic juice | 8.3 | Coffee | 5 | Bleach | 12.5 | 2.5 | 1.3 | 2 | 5.5 | Sour milk; Pancreatic juice; Coffee; Bleach | Pancreatic juice | Bleach | Coffee | Sour milk | Bleach
+6 | Milk | 6.5 | Blood | 7.4 | Household ammonia | 11.5 | Vinegar | 2.5 | 0.5 | 0.4 | 4.5 | 4.5 | Milk; Blood; Household ammonia; Vinegar | Blood | Household ammonia | Milk | Household ammonia | Vinegar
+7 | Milk | 6.5 | Sour milk | 4.5 | Apple juice | 3.5 | Bleach | 12.5 | 0.5 | 2.5 | 3.5 | 5.5 | Milk; Sour milk; Apple juice; Bleach | Milk | Bleach | Sour milk | Apple juice | Bleach
+8 | Tea | 5.5 | Milk | 6.5 | Mineral water | 6 | Bleach | 12.5 | 1.5 | 0.5 | 1 | 5.5 | Tea; Milk; Mineral water; Bleach | Milk | Bleach | Mineral water | Tea | Bleach
+9 | Mineral water | 6 | Pancreatic juice | 8.3 | Milk | 6.5 | Lemon juice | 2.4 | 1 | 1.3 | 0.5 | 4.6 | Mineral water; Pancreatic juice; Milk; Lemon juice | Milk | Pancreatic juice | Mineral water | Pancreatic juice | Lemon juice
+10 | Lemon juice | 2.4 | Household ammonia | 11.5 | Mineral water | 6 | Vinegar | 2.5 | 4.6 | 4.5 | 1 | 4.5 | Lemon juice; Household ammonia; Mineral water; Vinegar | Mineral water | Household ammonia | Household ammonia | Vinegar | Lemon juice
+11 | Tea | 5.5 | Sour milk | 4.5 | Apple juice | 3.5 | Bleach | 12.5 | 1.5 | 2.5 | 3.5 | 5.5 | Tea; Sour milk; Apple juice; Bleach | Tea | Bleach | Sour milk | Apple juice | Bleach
+12 | Lemon juice | 2.4 | Bleach | 12.5 | Mineral water | 6 | Rainwater | 5.6 | 4.6 | 5.5 | 1 | 1.4 | Lemon juice; Bleach; Mineral water; Rainwater | Mineral water | Bleach | Rainwater | Lemon juice | Bleach
+13 | Lemon juice | 2.4 | Bleach | 12.5 | Vinegar | 2.5 | Apple juice | 3.5 | 4.6 | 5.5 | 4.5 | 3.5 | Lemon juice; Bleach; Vinegar; Apple juice | Apple juice | Bleach | Vinegar | Lemon juice | Bleach
+14 | Bleach | 12.5 | Tea | 5.5 | Vinegar | 2.5 | Pancreatic juice | 8.3 | 5.5 | 1.5 | 4.5 | 1.3 | Bleach; Tea; Vinegar; Pancreatic juice | Pancreatic juice | Bleach | Tea | Vinegar | Bleach
+15 | Milk | 6.5 | Apple juice | 3.5 | Tea | 5.5 | Household ammonia | 11.5 | 0.5 | 3.5 | 1.5 | 4.5 | Milk; Apple juice; Tea; Household ammonia | Milk | Household ammonia | Tea | Apple juice | Household ammonia
+16 | Pancreatic juice | 8.3 | Rainwater | 5.6 | Mineral water | 6 | Bleach | 12.5 | 1.3 | 1.4 | 1 | 5.5 | Pancreatic juice; Rainwater; Mineral water; Bleach | Mineral water | Bleach | Pancreatic juice | Rainwater | Bleach
+17 | Rainwater | 5.6 | Mineral water | 6 | Lemon juice | 2.4 | Household ammonia | 11.5 | 1.4 | 1 | 4.6 | 4.5 | Rainwater; Mineral water; Lemon juice; Household ammonia | Mineral water | Household ammonia | Rainwater | Household ammonia | Lemon juice
+18 | Lemon juice | 2.4 | Vinegar | 2.5 | Blood | 7.4 | Bleach | 12.5 | 4.6 | 4.5 | 0.4 | 5.5 | Lemon juice; Vinegar; Blood; Bleach | Blood | Bleach | Vinegar | Lemon juice | Bleach
+19 | Sour milk | 4.5 | Milk | 6.5 | Vinegar | 2.5 | Bleach | 12.5 | 2.5 | 0.5 | 4.5 | 5.5 | Sour milk; Milk; Vinegar; Bleach | Milk | Bleach | Sour milk | Vinegar | Bleach
+20 | Mineral water | 6 | Household ammonia | 11.5 | Milk | 6.5 | Bleach | 12.5 | 1 | 4.5 | 0.5 | 5.5 | Mineral water; Household ammonia; Milk; Bleach | Milk | Bleach | Mineral water | Household ammonia | Bleach
+21 | Pancreatic juice | 8.3 | Household ammonia | 11.5 | Bleach | 12.5 | Coffee | 5 | 1.3 | 4.5 | 5.5 | 2 | Pancreatic juice; Household ammonia; Bleach; Coffee | Pancreatic juice | Bleach | Coffee | Household ammonia | Bleach
+22 | Bleach | 12.5 | Coffee | 5 | Lemon juice | 2.4 | Vinegar | 2.5 | 5.5 | 2 | 4.6 | 4.5 | Bleach; Coffee; Lemon juice; Vinegar | Coffee | Bleach | Vinegar | Lemon juice | Bleach
+23 | Coffee | 5 | Vinegar | 2.5 | Bleach | 12.5 | Blood | 7.4 | 2 | 4.5 | 5.5 | 0.4 | Coffee; Vinegar; Bleach; Blood | Blood | Bleach | Coffee | Vinegar | Bleach
+24 | Mineral water | 6 | Sour milk | 4.5 | Pancreatic juice | 8.3 | Apple juice | 3.5 | 1 | 2.5 | 1.3 | 3.5 | Mineral water; Sour milk; Pancreatic juice; Apple juice | Mineral water | Pancreatic juice | Pancreatic juice | Sour milk | Apple juice
+25 | Pancreatic juice | 8.3 | Mineral water | 6 | Household ammonia | 11.5 | Rainwater | 5.6 | 1.3 | 1 | 4.5 | 1.4 | Pancreatic juice; Mineral water; Household ammonia; Rainwater | Mineral water | Household ammonia | Pancreatic juice | Rainwater | Household ammonia
+26 | Bleach | 12.5 | Tea | 5.5 | Lemon juice | 2.4 | Coffee | 5 | 5.5 | 1.5 | 4.6 | 2 | Bleach; Tea; Lemon juice; Coffee | Tea | Bleach | Coffee | Lemon juice | Bleach
+27 | Rainwater | 5.6 | Mineral water | 6 | Household ammonia | 11.5 | Coffee | 5 | 1.4 | 1 | 4.5 | 2 | Rainwater; Mineral water; Household ammonia; Coffee | Mineral water | Household ammonia | Rainwater | Coffee | Household ammonia
+28 | Lemon juice | 2.4 | Coffee | 5 | Pancreatic juice | 8.3 | Mineral water | 6 | 4.6 | 2 | 1.3 | 1 | Lemon juice; Coffee; Pancreatic juice; Mineral water | Mineral water | Pancreatic juice | Pancreatic juice | Coffee | Lemon juice
+29 | Pancreatic juice | 8.3 | Blood | 7.4 | Lemon juice | 2.4 | Milk | 6.5 | 1.3 | 0.4 | 4.6 | 0.5 | Pancreatic juice; Blood; Lemon juice; Milk | Blood | Pancreatic juice | Milk | Pancreatic juice | Lemon juice
+30 | Mineral water | 6 | Rainwater | 5.6 | Bleach | 12.5 | Coffee | 5 | 1 | 1.4 | 5.5 | 2 | Mineral water; Rainwater; Bleach; Coffee | Mineral water | Bleach | Rainwater | Coffee | Bleach
+31 | Coffee | 5 | Pancreatic juice | 8.3 | Household ammonia | 11.5 | Mineral water | 6 | 2 | 1.3 | 4.5 | 1 | Coffee; Pancreatic juice; Household ammonia; Mineral water | Mineral water | Household ammonia | Pancreatic juice | Coffee | Household ammonia
+32 | Rainwater | 5.6 | Bleach | 12.5 | Mineral water | 6 | Sour milk | 4.5 | 1.4 | 5.5 | 1 | 2.5 | Rainwater; Bleach; Mineral water; Sour milk | Mineral water | Bleach | Rainwater | Sour milk | Bleach
+33 | Sour milk | 4.5 | Mineral water | 6 | Rainwater | 5.6 | Household ammonia | 11.5 | 2.5 | 1 | 1.4 | 4.5 | Sour milk; Mineral water; Rainwater; Household ammonia | Mineral water | Household ammonia | Rainwater | Sour milk | Household ammonia
+34 | Household ammonia | 11.5 | Pancreatic juice | 8.3 | Mineral water | 6 | Tea | 5.5 | 4.5 | 1.3 | 1 | 1.5 | Household ammonia; Pancreatic juice; Mineral water; Tea | Mineral water | Household ammonia | Pancreatic juice | Tea | Household ammonia
+35 | Bleach | 12.5 | Sour milk | 4.5 | Apple juice | 3.5 | Vinegar | 2.5 | 5.5 | 2.5 | 3.5 | 4.5 | Bleach; Sour milk; Apple juice; Vinegar | Sour milk | Bleach | Apple juice | Vinegar | Bleach
+36 | Household ammonia | 11.5 | Tea | 5.5 | Vinegar | 2.5 | Coffee | 5 | 4.5 | 1.5 | 4.5 | 2 | Household ammonia; Tea; Vinegar; Coffee | Tea | Household ammonia | Coffee | Household ammonia | Vinegar
+37 | Milk | 6.5 | Pancreatic juice | 8.3 | Tea | 5.5 | Household ammonia | 11.5 | 0.5 | 1.3 | 1.5 | 4.5 | Milk; Pancreatic juice; Tea; Household ammonia | Milk | Household ammonia | Pancreatic juice | Tea | Household ammonia
+38 | Vinegar | 2.5 | Blood | 7.4 | Milk | 6.5 | Pancreatic juice | 8.3 | 4.5 | 0.4 | 0.5 | 1.3 | Vinegar; Blood; Milk; Pancreatic juice | Blood | Pancreatic juice | Milk | Pancreatic juice | Vinegar
+39 | Apple juice | 3.5 | Tea | 5.5 | Blood | 7.4 | Pancreatic juice | 8.3 | 3.5 | 1.5 | 0.4 | 1.3 | Apple juice; Tea; Blood; Pancreatic juice | Blood | Pancreatic juice | Pancreatic juice | Tea | Apple juice
+40 | Apple juice | 3.5 | Sour milk | 4.5 | Milk | 6.5 | Household ammonia | 11.5 | 3.5 | 2.5 | 0.5 | 4.5 | Apple juice; Sour milk; Milk; Household ammonia | Milk | Household ammonia | Sour milk | Apple juice | Household ammonia
+41 | Household ammonia | 11.5 | Vinegar | 2.5 | Pancreatic juice | 8.3 | Blood | 7.4 | 4.5 | 4.5 | 1.3 | 0.4 | Household ammonia; Vinegar; Pancreatic juice; Blood | Blood | Household ammonia | Pancreatic juice | Household ammonia | Vinegar
+42 | Tea | 5.5 | Apple juice | 3.5 | Coffee | 5 | Bleach | 12.5 | 1.5 | 3.5 | 2 | 5.5 | Tea; Apple juice; Coffee; Bleach | Tea | Bleach | Coffee | Apple juice | Bleach
+43 | Pancreatic juice | 8.3 | Tea | 5.5 | Mineral water | 6 | Coffee | 5 | 1.3 | 1.5 | 1 | 2 | Pancreatic juice; Tea; Mineral water; Coffee | Mineral water | Pancreatic juice | Pancreatic juice | Tea | Coffee
+44 | Sour milk | 4.5 | Lemon juice | 2.4 | Bleach | 12.5 | Vinegar | 2.5 | 2.5 | 4.6 | 5.5 | 4.5 | Sour milk; Lemon juice; Bleach; Vinegar | Sour milk | Bleach | Vinegar | Lemon juice | Bleach
+45 | Bleach | 12.5 | Blood | 7.4 | Coffee | 5 | Vinegar | 2.5 | 5.5 | 0.4 | 2 | 4.5 | Bleach; Blood; Coffee; Vinegar | Blood | Bleach | Coffee | Vinegar | Bleach
+46 | Bleach | 12.5 | Blood | 7.4 | Apple juice | 3.5 | Household ammonia | 11.5 | 5.5 | 0.4 | 3.5 | 4.5 | Bleach; Blood; Apple juice; Household ammonia | Blood | Bleach | Apple juice | Household ammonia | Bleach
+47 | Coffee | 5 | Tea | 5.5 | Milk | 6.5 | Pancreatic juice | 8.3 | 2 | 1.5 | 0.5 | 1.3 | Coffee; Tea; Milk; Pancreatic juice | Milk | Pancreatic juice | Pancreatic juice | Tea | Coffee
+48 | Lemon juice | 2.4 | Tea | 5.5 | Household ammonia | 11.5 | Apple juice | 3.5 | 4.6 | 1.5 | 4.5 | 3.5 | Lemon juice; Tea; Household ammonia; Apple juice | Tea | Household ammonia | Apple juice | Household ammonia | Lemon juice
+49 | Rainwater | 5.6 | Bleach | 12.5 | Household ammonia | 11.5 | Tea | 5.5 | 1.4 | 5.5 | 4.5 | 1.5 | Rainwater; Bleach; Household ammonia; Tea | Rainwater | Bleach | Tea | Household ammonia | Bleach
+50 | Household ammonia | 11.5 | Tea | 5.5 | Milk | 6.5 | Coffee | 5 | 4.5 | 1.5 | 0.5 | 2 | Household ammonia; Tea; Milk; Coffee | Milk | Household ammonia | Tea | Coffee | Household ammonia
+51 | Pancreatic juice | 8.3 | Bleach | 12.5 | Blood | 7.4 | Vinegar | 2.5 | 1.3 | 5.5 | 0.4 | 4.5 | Pancreatic juice; Bleach; Blood; Vinegar | Blood | Bleach | Pancreatic juice | Vinegar | Bleach
+52 | Mineral water | 6 | Pancreatic juice | 8.3 | Vinegar | 2.5 | Bleach | 12.5 | 1 | 1.3 | 4.5 | 5.5 | Mineral water; Pancreatic juice; Vinegar; Bleach | Mineral water | Bleach | Pancreatic juice | Vinegar | Bleach
+53 | Household ammonia | 11.5 | Apple juice | 3.5 | Bleach | 12.5 | Lemon juice | 2.4 | 4.5 | 3.5 | 5.5 | 4.6 | Household ammonia; Apple juice; Bleach; Lemon juice | Apple juice | Bleach | Household ammonia | Lemon juice | Bleach
+54 | Pancreatic juice | 8.3 | Milk | 6.5 | Household ammonia | 11.5 | Sour milk | 4.5 | 1.3 | 0.5 | 4.5 | 2.5 | Pancreatic juice; Milk; Household ammonia; Sour milk | Milk | Household ammonia | Pancreatic juice | Sour milk | Household ammonia
+55 | Household ammonia | 11.5 | Coffee | 5 | Vinegar | 2.5 | Sour milk | 4.5 | 4.5 | 2 | 4.5 | 2.5 | Household ammonia; Coffee; Vinegar; Sour milk | Coffee | Household ammonia | Sour milk | Household ammonia | Vinegar
+56 | Lemon juice | 2.4 | Bleach | 12.5 | Mineral water | 6 | Vinegar | 2.5 | 4.6 | 5.5 | 1 | 4.5 | Lemon juice; Bleach; Mineral water; Vinegar | Mineral water | Bleach | Vinegar | Lemon juice | Bleach
+57 | Mineral water | 6 | Pancreatic juice | 8.3 | Milk | 6.5 | Rainwater | 5.6 | 1 | 1.3 | 0.5 | 1.4 | Mineral water; Pancreatic juice; Milk; Rainwater | Milk | Pancreatic juice | Mineral water | Pancreatic juice | Rainwater
+58 | Tea | 5.5 | Bleach | 12.5 | Pancreatic juice | 8.3 | Sour milk | 4.5 | 1.5 | 5.5 | 1.3 | 2.5 | Tea; Bleach; Pancreatic juice; Sour milk | Pancreatic juice | Bleach | Tea | Sour milk | Bleach
+59 | Coffee | 5 | Apple juice | 3.5 | Bleach | 12.5 | Tea | 5.5 | 2 | 3.5 | 5.5 | 1.5 | Coffee; Apple juice; Bleach; Tea | Tea | Bleach | Coffee | Apple juice | Bleach
+60 | Household ammonia | 11.5 | Sour milk | 4.5 | Rainwater | 5.6 | Milk | 6.5 | 4.5 | 2.5 | 1.4 | 0.5 | Household ammonia; Sour milk; Rainwater; Milk | Milk | Household ammonia | Rainwater | Sour milk | Household ammonia
+61 | Vinegar | 2.5 | Lemon juice | 2.4 | Household ammonia | 11.5 | Blood | 7.4 | 4.5 | 4.6 | 4.5 | 0.4 | Vinegar; Lemon juice; Household ammonia; Blood | Blood | Household ammonia | Vinegar | Household ammonia | Lemon juice
+62 | Household ammonia | 11.5 | Milk | 6.5 | Sour milk | 4.5 | Coffee | 5 | 4.5 | 0.5 | 2.5 | 2 | Household ammonia; Milk; Sour milk; Coffee | Milk | Household ammonia | Coffee | Sour milk | Household ammonia
+63 | Pancreatic juice | 8.3 | Sour milk | 4.5 | Mineral water | 6 | Household ammonia | 11.5 | 1.3 | 2.5 | 1 | 4.5 | Pancreatic juice; Sour milk; Mineral water; Household ammonia | Mineral water | Household ammonia | Pancreatic juice | Sour milk | Household ammonia
+64 | Mineral water | 6 | Lemon juice | 2.4 | Milk | 6.5 | Bleach | 12.5 | 1 | 4.6 | 0.5 | 5.5 | Mineral water; Lemon juice; Milk; Bleach | Milk | Bleach | Mineral water | Lemon juice | Bleach
+65 | Pancreatic juice | 8.3 | Household ammonia | 11.5 | Blood | 7.4 | Milk | 6.5 | 1.3 | 4.5 | 0.4 | 0.5 | Pancreatic juice; Household ammonia; Blood; Milk | Blood | Household ammonia | Milk | Pancreatic juice | Household ammonia
+66 | Household ammonia | 11.5 | Sour milk | 4.5 | Milk | 6.5 | Lemon juice | 2.4 | 4.5 | 2.5 | 0.5 | 4.6 | Household ammonia; Sour milk; Milk; Lemon juice | Milk | Household ammonia | Sour milk | Household ammonia | Lemon juice
+67 | Lemon juice | 2.4 | Blood | 7.4 | Household ammonia | 11.5 | Sour milk | 4.5 | 4.6 | 0.4 | 4.5 | 2.5 | Lemon juice; Blood; Household ammonia; Sour milk | Blood | Household ammonia | Sour milk | Household ammonia | Lemon juice
 ```
 
 ### Exercise stoffe-ordnen
