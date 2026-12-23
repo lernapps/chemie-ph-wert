@@ -15,14 +15,14 @@ blocks:
             Im Labor stehen heute drei Gläser mit Flüssigkeiten. Du prüfst sie mit Universalindikator.
             Das ist ein Farbstoff. Seine Farbe zeigt, ob etwas sauer ist.
             Die erste Flüssigkeit wird gelb, die zweite rot, die dritte orange.
+            Welche Flüssigkeit ist am sauersten?
             Wie sauer etwas ist, sagt eine Zahl: der pH-Wert.
-            Welche ist am sauersten?
           en: |
             Today there are three glasses of liquid in the lab. You test them with universal indicator.
             This is a dye. Its colour shows whether something is acidic.
             The first liquid turns yellow, the second red, the third orange.
+            Which liquid is the most acidic?
             A number says how acidic something is: the pH value.
-            Which is the most acidic?
       - type: single-choice
         id: vermutung-sauer
         text: { de: "Welche Flüssigkeit ist am sauersten?", en: "Which liquid is the most acidic?" }

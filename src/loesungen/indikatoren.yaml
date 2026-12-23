@@ -14,12 +14,12 @@ blocks:
           de: |
             Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest in einem und findest drei Flaschen ohne
             Etikett: A, B und C. Darin sind Zitronensaft, Leitungswasser und Seifenlauge (Wasser mit Seife), doch was
-            ist wo? Kosten darfst du im Labor nie, deshalb hilft dir der **Universalindikator**, ein Farbstoff, der je
-            nach Flüssigkeit seine Farbe ändert. Beschreibe zuerst nur, was du siehst.
+            ist wo? Kosten darfst du im Labor nie. Deshalb hilft dir ein Farbstoff: der **Universalindikator**. Er ändert
+            je nach Flüssigkeit seine Farbe. Beschreibe zuerst nur, was du siehst.
           en: |
             Chemistry often happens in a laboratory. Imagine you work in one and find three bottles without a label: A,
             B and C. They contain lemon juice, tap water and soapy water (water with soap), but which is which? In the
-            lab you never taste anything, so the **universal indicator** helps you, a dye that changes colour depending
+            lab you never taste anything. So a dye helps you: the **universal indicator**. It changes colour depending
             on the liquid. First describe only what you see.
       - type: vue-component
         component: VersuchAnzeige
