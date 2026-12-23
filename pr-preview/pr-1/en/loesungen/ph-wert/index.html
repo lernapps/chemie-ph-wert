@@ -44,7 +44,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧loesungen/ph-wert/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"chemie-ph-wert","page":{"id":"ph-wert","title":"The pH value","exercises":[{"id":"hoher-ph","section":"uebung","numbered":false},{"id":"welche-naeher","section":"uebung","numbered":true},{"id":"stoffe-ordnen","section":"uebung","numbered":false},{"id":"nur-saeuren","section":"uebung","numbered":false}],"sections":["versuch","erklaerung","uebung"]},"tutor":"loesungen/ph-wert/tutor/","markdown":"loesungen/ph-wert/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧loesungen/ph-wert/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"chemie-ph-wert","page":{"id":"ph-wert","title":"The pH value","exercises":[{"id":"vermutung-sauer","section":"versuch","numbered":false},{"id":"hoher-ph","section":"uebung","numbered":false},{"id":"welche-naeher","section":"uebung","numbered":true},{"id":"stoffe-ordnen","section":"uebung","numbered":false},{"id":"nur-saeuren","section":"uebung","numbered":false}],"sections":["versuch","erklaerung","uebung"]},"tutor":"loesungen/ph-wert/tutor/","markdown":"loesungen/ph-wert/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
 </div>
 </div>
 
@@ -52,17 +52,42 @@
 <nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#versuch">Predict first</a></li><li><a href="#erklaerung">How to explain it</a></li><li><a href="#uebung">Practice</a></li></ol></nav>
 <section class="explainer-section">
 <h2 id="versuch">Predict first</h2>
-<div class="explainer-block" data-block="versuch/1" data-block-id="8949a72b" data-block-type="text" data-block-order="1">
+<div class="explainer-block" data-block="versuch/1" data-block-id="104e2064" data-block-type="text" data-block-order="1">
 <div class="block-text"><p>Three glasses with universal indicator: the first liquid is yellow, the second red, the third orange. Which is the
-most acidic? Predict before you move the slider.</p></div>
+most acidic?</p></div>
 </div>
-<div class="explainer-block" data-block="versuch/2" data-block-id="f29f66c7" data-block-type="self-test" data-block-order="2">
-<div class="explainer-selftest" role="group" aria-labelledby="selftest-q284o8">
-<p class="explainer-selftest-label">Can you do this?</p>
-<p class="explainer-selftest-question" id="selftest-q284o8">Which liquid is the most acidic?</p>
-<ul class="explainer-selftest-options"><li class="explainer-selftest-option" data-index="0"><button type="button" class="explainer-selftest-pick" hidden>the yellow one</button><span class="explainer-selftest-text">the yellow one</span></li><li class="explainer-selftest-option" data-index="1"><button type="button" class="explainer-selftest-pick" hidden>the red one</button><span class="explainer-selftest-text">the red one</span></li><li class="explainer-selftest-option" data-index="2"><button type="button" class="explainer-selftest-pick" hidden>the orange one</button><span class="explainer-selftest-text">the orange one</span></li></ul>
-<p class="explainer-selftest-feedback" role="status" data-right="Right." data-wrong="Not right."></p>
-<details class="explainer-selftest-answer"><summary>Show the answer</summary><ul><li data-index="0" data-correct="false"><strong>the yellow one</strong> (not right): <span class="explainer-selftest-reason">In the section “How to explain it”, move the slider: at which pH does it turn yellow?</span></li><li data-index="1" data-correct="true"><strong>the red one</strong> (right): <span class="explainer-selftest-reason">On the slider red sits at the small pH values.</span></li><li data-index="2" data-correct="false"><strong>the orange one</strong> (not right): <span class="explainer-selftest-reason">Compare where orange and red are on the slider.</span></li></ul></details>
+<div class="explainer-block" data-block="versuch/2" data-block-id="2c6d21b0" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="vermutung-sauer">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-vermutung-sauer" data-id="vermutung-sauer" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Which liquid is the most acidic?</legend>
+<label class="question-option"><input type="radio" name="frage-vermutung-sauer" value="0"> <span>the yellow one</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-sauer" value="1"> <span>the red one</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-sauer" value="2"> <span>the orange one</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>the yellow one</strong></p><p>At which pH does it turn yellow?</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>the red one</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Where is red on the slider?</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>the orange one</strong></p><p>Which colour is further from 7?</p></li>
+</ul>
+<p class="question-explanation">Compare on the slider.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>the yellow one</strong></p><p>At which pH does it turn yellow?</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>the red one</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Where is red on the slider?</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>the orange one</strong></p><p>Which colour is further from 7?</p></li>
+</ul>
+<p class="question-explanation">Compare on the slider.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"vermutung-sauer","text":"Which liquid is the most acidic?","explanation":"Compare on the slider.","links":[],"type":"single-choice","options":[{"text":"the yellow one","correct":false,"info":"At which pH does it turn yellow?"},{"text":"the red one","correct":true,"info":"Where is red on the slider?"},{"text":"the orange one","correct":false,"info":"Which colour is further from 7?"}]},"rendered":{}}</script>
 </div>
 </div>
 </section>
@@ -251,7 +276,7 @@ does not tell you how dangerous a solution is.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"chemie-ph-wert","app":"Acidic, neutral, alkaline","root":"../../../en/","repository":"lernapps/chemie-ph-wert","revision":"3938266","page":{"title":"The pH value","order":2}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"chemie-ph-wert","app":"Acidic, neutral, alkaline","root":"../../../en/","repository":"lernapps/chemie-ph-wert","revision":"d41d503","page":{"title":"The pH value","order":2}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

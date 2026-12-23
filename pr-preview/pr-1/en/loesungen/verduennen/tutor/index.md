@@ -153,7 +153,7 @@ No. | s.name | s.ph | k | Solution | F1 | F2 | F3
 
 ### Exercise beide-verduennen
 
-- Task: Hydrochloric acid with pH 2 and sodium hydroxide solution with pH 13 are both diluted 1000 times. Which is closer to neutral afterwards, and why?
+- Task: Hydrochloric acid with pH 2 and sodium hydroxide solution with pH 13 are both diluted to 1000 times the volume. Which is closer to neutral afterwards, and why?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The sodium hydroxide solution, because it ends up at pH 10, the hydrochloric acid only at pH 5. – The larger number is not what counts. How far is each from 7?

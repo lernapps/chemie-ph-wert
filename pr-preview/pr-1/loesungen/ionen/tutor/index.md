@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=teilchen-zuordnen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=vermutung-lampe`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/loesungen/ionen/?via=tutor#teilchen-zuordnen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/loesungen/ionen/?via=tutor#vermutung-lampe`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -47,10 +47,7 @@ Du weißt jetzt, **wie** sauer eine Lösung ist, aber nicht, was in ihr steckt. 
 durch die Flüssigkeit Strom fließt. Geprüft werden Zuckerwasser, Salzsäure (Chlorwasserstoff in Wasser) und
 Natronlauge (Natriumhydroxid in Wasser). Alkalische Lösungen wie Natronlauge heißen auch Laugen. Vermute zuerst.
 
-Kurztest: Bei welcher Flüssigkeit leuchtet die Lampe nicht?
-- Zuckerwasser ✓: Prüfe deine Vermutung im Versuch.
-- Salzsäure: Sieh dir im Versuch die Lampe an.
-- Natronlauge: Sieh dir im Versuch die Lampe an.
+- Aufgabe `vermutung-lampe` (unten)
 
 Interaktiv: Versuch mit Schutzbrille. Die Lampe bleibt bei Zuckerwasser aus und leuchtet bei Salzsäure und bei Natronlauge.
 
@@ -91,6 +88,18 @@ $\ce{NaOH -> Na+ + OH-}$
 - Aufgabe `lampe-salzwasser` (unten)
 
 Du kennst jetzt die Ionen hinter sauer und alkalisch. Was passiert mit ihnen, wenn Wasser dazukommt?
+
+### Aufgabe vermutung-lampe
+
+- Aufgabe: Bei welcher Flüssigkeit leuchtet die Lampe nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Zuckerwasser – Was macht die Lampe bei Zuckerwasser? Prüfe das im Versuch.
+  - ✗ Salzsäure – Was macht die Lampe bei Salzsäure? Prüfe das im Versuch.
+  - ✗ Natronlauge – Was macht die Lampe bei Natronlauge? Prüfe das im Versuch.
+- Lösung: Zuckerwasser
+- Erklärung: Sieh im Versuch nach, wann die Lampe leuchtet.
+- Link: [../?via=tutor#vermutung-lampe](../?via=tutor#vermutung-lampe)
 
 ### Aufgabe teilchen-zuordnen
 

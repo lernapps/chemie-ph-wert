@@ -44,12 +44,9 @@ Mit dem pH-Wert vergleichen, wie sauer oder alkalisch Lösungen sind.
 ### Vermute zuerst
 
 Drei Gläser mit Universalindikator: Die erste Flüssigkeit ist gelb, die zweite rot, die dritte orange. Welche ist
-am sauersten? Vermute, bevor du den Regler bewegst.
+am sauersten?
 
-Kurztest: Welche Flüssigkeit ist am sauersten?
-- die gelbe: Schiebe im Abschnitt „So erklärst du es“ den Regler: Bei welchem pH-Wert wird es gelb?
-- die rote ✓: Rot steht am Regler ganz bei den kleinen pH-Werten.
-- die orange: Vergleiche, wo Orange und wo Rot am Regler liegen.
+- Aufgabe `vermutung-sauer` (unten)
 
 ### So erklärst du es
 
@@ -80,6 +77,18 @@ anwenden. Der pH-Wert allein sagt nicht, wie gefährlich eine Lösung ist.
 - Aufgabe `nur-saeuren` (unten)
 
 Du kannst Lösungen jetzt nach dem pH-Wert ordnen. Was steckt aber in ihnen? Das zeigt die nächste Seite.
+
+### Aufgabe vermutung-sauer
+
+- Aufgabe: Welche Flüssigkeit ist am sauersten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ die gelbe – Bei welchem pH-Wert wird es gelb?
+  - ✓ die rote – Wo liegt Rot am Regler?
+  - ✗ die orange – Welche Farbe ist weiter von 7 entfernt?
+- Lösung: die rote
+- Erklärung: Vergleiche am Regler.
+- Link: [../?via=tutor#vermutung-sauer](../?via=tutor#vermutung-sauer)
 
 ### Aufgabe hoher-ph
 

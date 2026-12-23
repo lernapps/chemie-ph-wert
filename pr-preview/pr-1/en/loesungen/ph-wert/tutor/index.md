@@ -44,12 +44,9 @@ Use the pH value to compare how acidic or alkaline solutions are.
 ### Predict first
 
 Three glasses with universal indicator: the first liquid is yellow, the second red, the third orange. Which is the
-most acidic? Predict before you move the slider.
+most acidic?
 
-Short test: Which liquid is the most acidic?
-- the yellow one: In the section “How to explain it”, move the slider: at which pH does it turn yellow?
-- the red one ✓: On the slider red sits at the small pH values.
-- the orange one: Compare where orange and red are on the slider.
+- Exercise `vermutung-sauer` (below)
 
 ### How to explain it
 
@@ -80,6 +77,18 @@ does not tell you how dangerous a solution is.
 - Exercise `nur-saeuren` (below)
 
 You can now sort solutions by their pH value. But what is in them? The next page shows it.
+
+### Exercise vermutung-sauer
+
+- Task: Which liquid is the most acidic?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ the yellow one – At which pH does it turn yellow?
+  - ✓ the red one – Where is red on the slider?
+  - ✗ the orange one – Which colour is further from 7?
+- Solution: the red one
+- Explanation: Compare on the slider.
+- Link: [../?via=tutor#vermutung-sauer](../?via=tutor#vermutung-sauer)
 
 ### Exercise hoher-ph
 

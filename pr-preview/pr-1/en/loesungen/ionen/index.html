@@ -44,7 +44,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧loesungen/ionen/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"chemie-ph-wert","page":{"id":"ionen","title":"Ions in solutions","exercises":[{"id":"teilchen-zuordnen","section":"uebung","numbered":false},{"id":"reines-wasser","section":"uebung","numbered":false},{"id":"salzsaeure-inhalt","section":"uebung","numbered":false},{"id":"lampe-salzwasser","section":"uebung","numbered":false}],"sections":["versuch","erklaerung","uebung"]},"tutor":"loesungen/ionen/tutor/","markdown":"loesungen/ionen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧loesungen/ionen/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"chemie-ph-wert","page":{"id":"ionen","title":"Ions in solutions","exercises":[{"id":"vermutung-lampe","section":"versuch","numbered":false},{"id":"teilchen-zuordnen","section":"uebung","numbered":false},{"id":"reines-wasser","section":"uebung","numbered":false},{"id":"salzsaeure-inhalt","section":"uebung","numbered":false},{"id":"lampe-salzwasser","section":"uebung","numbered":false}],"sections":["versuch","erklaerung","uebung"]},"tutor":"loesungen/ionen/tutor/","markdown":"loesungen/ionen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
 </div>
 </div>
 
@@ -58,13 +58,38 @@ current flows through the liquid. You test sugar water, hydrochloric acid (hydro
 sodium hydroxide solution (sodium hydroxide in water). Alkaline solutions like sodium hydroxide solution are
 also called alkalis. Predict first.</p></div>
 </div>
-<div class="explainer-block" data-block="versuch/2" data-block-id="0bbe73b3" data-block-type="self-test" data-block-order="2">
-<div class="explainer-selftest" role="group" aria-labelledby="selftest-oqe7fk">
-<p class="explainer-selftest-label">Can you do this?</p>
-<p class="explainer-selftest-question" id="selftest-oqe7fk">For which liquid does the lamp stay dark?</p>
-<ul class="explainer-selftest-options"><li class="explainer-selftest-option" data-index="0"><button type="button" class="explainer-selftest-pick" hidden>sugar water</button><span class="explainer-selftest-text">sugar water</span></li><li class="explainer-selftest-option" data-index="1"><button type="button" class="explainer-selftest-pick" hidden>hydrochloric acid</button><span class="explainer-selftest-text">hydrochloric acid</span></li><li class="explainer-selftest-option" data-index="2"><button type="button" class="explainer-selftest-pick" hidden>sodium hydroxide solution</button><span class="explainer-selftest-text">sodium hydroxide solution</span></li></ul>
-<p class="explainer-selftest-feedback" role="status" data-right="Right." data-wrong="Not right."></p>
-<details class="explainer-selftest-answer"><summary>Show the answer</summary><ul><li data-index="0" data-correct="true"><strong>sugar water</strong> (right): <span class="explainer-selftest-reason">Check your guess in the experiment.</span></li><li data-index="1" data-correct="false"><strong>hydrochloric acid</strong> (not right): <span class="explainer-selftest-reason">Watch the lamp in the experiment.</span></li><li data-index="2" data-correct="false"><strong>sodium hydroxide solution</strong> (not right): <span class="explainer-selftest-reason">Watch the lamp in the experiment.</span></li></ul></details>
+<div class="explainer-block" data-block="versuch/2" data-block-id="6e06c21a" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="vermutung-lampe">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-vermutung-lampe" data-id="vermutung-lampe" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">For which liquid does the lamp stay dark?</legend>
+<label class="question-option"><input type="radio" name="frage-vermutung-lampe" value="0"> <span>sugar water</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-lampe" value="1"> <span>hydrochloric acid</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-lampe" value="2"> <span>sodium hydroxide solution</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>sugar water</strong> <span class="question-badge question-badge-right">right answer</span></p><p>What does the lamp do in sugar water? Check in the experiment.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>hydrochloric acid</strong></p><p>What does the lamp do in hydrochloric acid? Check in the experiment.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>sodium hydroxide solution</strong></p><p>What does the lamp do in sodium hydroxide solution? Check in the experiment.</p></li>
+</ul>
+<p class="question-explanation">Watch in the experiment when the lamp lights up.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>sugar water</strong> <span class="question-badge question-badge-right">right answer</span></p><p>What does the lamp do in sugar water? Check in the experiment.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>hydrochloric acid</strong></p><p>What does the lamp do in hydrochloric acid? Check in the experiment.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>sodium hydroxide solution</strong></p><p>What does the lamp do in sodium hydroxide solution? Check in the experiment.</p></li>
+</ul>
+<p class="question-explanation">Watch in the experiment when the lamp lights up.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"vermutung-lampe","text":"For which liquid does the lamp stay dark?","explanation":"Watch in the experiment when the lamp lights up.","links":[],"type":"single-choice","options":[{"text":"sugar water","correct":true,"info":"What does the lamp do in sugar water? Check in the experiment."},{"text":"hydrochloric acid","correct":false,"info":"What does the lamp do in hydrochloric acid? Check in the experiment."},{"text":"sodium hydroxide solution","correct":false,"info":"What does the lamp do in sodium hydroxide solution? Check in the experiment."}]},"rendered":{}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="versuch/3" data-block-id="59812049" data-block-type="vue-component" data-block-order="3">
@@ -297,7 +322,7 @@ and which are there more of? The picture is not to scale.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"chemie-ph-wert","app":"Acidic, neutral, alkaline","root":"../../../en/","repository":"lernapps/chemie-ph-wert","revision":"3938266","page":{"title":"Ions in solutions","order":3}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"chemie-ph-wert","app":"Acidic, neutral, alkaline","root":"../../../en/","repository":"lernapps/chemie-ph-wert","revision":"d41d503","page":{"title":"Ions in solutions","order":3}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

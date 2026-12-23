@@ -44,7 +44,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧loesungen/ionen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"chemie-ph-wert","page":{"id":"ionen","title":"Ionen in Lösungen","exercises":[{"id":"teilchen-zuordnen","section":"uebung","numbered":false},{"id":"reines-wasser","section":"uebung","numbered":false},{"id":"salzsaeure-inhalt","section":"uebung","numbered":false},{"id":"lampe-salzwasser","section":"uebung","numbered":false}],"sections":["versuch","erklaerung","uebung"]},"tutor":"loesungen/ionen/tutor/","markdown":"loesungen/ionen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧loesungen/ionen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"chemie-ph-wert","page":{"id":"ionen","title":"Ionen in Lösungen","exercises":[{"id":"vermutung-lampe","section":"versuch","numbered":false},{"id":"teilchen-zuordnen","section":"uebung","numbered":false},{"id":"reines-wasser","section":"uebung","numbered":false},{"id":"salzsaeure-inhalt","section":"uebung","numbered":false},{"id":"lampe-salzwasser","section":"uebung","numbered":false}],"sections":["versuch","erklaerung","uebung"]},"tutor":"loesungen/ionen/tutor/","markdown":"loesungen/ionen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -57,13 +57,38 @@
 durch die Flüssigkeit Strom fließt. Geprüft werden Zuckerwasser, Salzsäure (Chlorwasserstoff in Wasser) und
 Natronlauge (Natriumhydroxid in Wasser). Alkalische Lösungen wie Natronlauge heißen auch Laugen. Vermute zuerst.</p></div>
 </div>
-<div class="explainer-block" data-block="versuch/2" data-block-id="0bbe73b3" data-block-type="self-test" data-block-order="2">
-<div class="explainer-selftest" role="group" aria-labelledby="selftest-oqe7fk">
-<p class="explainer-selftest-label">Kannst du das?</p>
-<p class="explainer-selftest-question" id="selftest-oqe7fk">Bei welcher Flüssigkeit leuchtet die Lampe nicht?</p>
-<ul class="explainer-selftest-options"><li class="explainer-selftest-option" data-index="0"><button type="button" class="explainer-selftest-pick" hidden>Zuckerwasser</button><span class="explainer-selftest-text">Zuckerwasser</span></li><li class="explainer-selftest-option" data-index="1"><button type="button" class="explainer-selftest-pick" hidden>Salzsäure</button><span class="explainer-selftest-text">Salzsäure</span></li><li class="explainer-selftest-option" data-index="2"><button type="button" class="explainer-selftest-pick" hidden>Natronlauge</button><span class="explainer-selftest-text">Natronlauge</span></li></ul>
-<p class="explainer-selftest-feedback" role="status" data-right="Richtig." data-wrong="Nicht richtig."></p>
-<details class="explainer-selftest-answer"><summary>Antwort anzeigen</summary><ul><li data-index="0" data-correct="true"><strong>Zuckerwasser</strong> (richtig): <span class="explainer-selftest-reason">Prüfe deine Vermutung im Versuch.</span></li><li data-index="1" data-correct="false"><strong>Salzsäure</strong> (nicht richtig): <span class="explainer-selftest-reason">Sieh dir im Versuch die Lampe an.</span></li><li data-index="2" data-correct="false"><strong>Natronlauge</strong> (nicht richtig): <span class="explainer-selftest-reason">Sieh dir im Versuch die Lampe an.</span></li></ul></details>
+<div class="explainer-block" data-block="versuch/2" data-block-id="6e06c21a" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="vermutung-lampe">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-vermutung-lampe" data-id="vermutung-lampe" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Bei welcher Flüssigkeit leuchtet die Lampe nicht?</legend>
+<label class="question-option"><input type="radio" name="frage-vermutung-lampe" value="0"> <span>Zuckerwasser</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-lampe" value="1"> <span>Salzsäure</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-lampe" value="2"> <span>Natronlauge</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Zuckerwasser</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Was macht die Lampe bei Zuckerwasser? Prüfe das im Versuch.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Salzsäure</strong></p><p>Was macht die Lampe bei Salzsäure? Prüfe das im Versuch.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Natronlauge</strong></p><p>Was macht die Lampe bei Natronlauge? Prüfe das im Versuch.</p></li>
+</ul>
+<p class="question-explanation">Sieh im Versuch nach, wann die Lampe leuchtet.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Zuckerwasser</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Was macht die Lampe bei Zuckerwasser? Prüfe das im Versuch.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Salzsäure</strong></p><p>Was macht die Lampe bei Salzsäure? Prüfe das im Versuch.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Natronlauge</strong></p><p>Was macht die Lampe bei Natronlauge? Prüfe das im Versuch.</p></li>
+</ul>
+<p class="question-explanation">Sieh im Versuch nach, wann die Lampe leuchtet.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"vermutung-lampe","text":"Bei welcher Flüssigkeit leuchtet die Lampe nicht?","explanation":"Sieh im Versuch nach, wann die Lampe leuchtet.","links":[],"type":"single-choice","options":[{"text":"Zuckerwasser","correct":true,"info":"Was macht die Lampe bei Zuckerwasser? Prüfe das im Versuch."},{"text":"Salzsäure","correct":false,"info":"Was macht die Lampe bei Salzsäure? Prüfe das im Versuch."},{"text":"Natronlauge","correct":false,"info":"Was macht die Lampe bei Natronlauge? Prüfe das im Versuch."}]},"rendered":{}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="versuch/3" data-block-id="59812049" data-block-type="vue-component" data-block-order="3">
@@ -296,7 +321,7 @@ mehr? Das Bild ist kein Maßstab.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"chemie-ph-wert","app":"Sauer, neutral, alkalisch","root":"../../","repository":"lernapps/chemie-ph-wert","revision":"3938266","page":{"title":"Ionen in Lösungen","order":3}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"chemie-ph-wert","app":"Sauer, neutral, alkalisch","root":"../../","repository":"lernapps/chemie-ph-wert","revision":"d41d503","page":{"title":"Ionen in Lösungen","order":3}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

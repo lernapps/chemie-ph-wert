@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=teilchen-zuordnen`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=vermutung-lampe`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/loesungen/ionen/?via=tutor#teilchen-zuordnen`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/loesungen/ionen/?via=tutor#vermutung-lampe`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -48,10 +48,7 @@ current flows through the liquid. You test sugar water, hydrochloric acid (hydro
 sodium hydroxide solution (sodium hydroxide in water). Alkaline solutions like sodium hydroxide solution are
 also called alkalis. Predict first.
 
-Short test: For which liquid does the lamp stay dark?
-- sugar water ✓: Check your guess in the experiment.
-- hydrochloric acid: Watch the lamp in the experiment.
-- sodium hydroxide solution: Watch the lamp in the experiment.
+- Exercise `vermutung-lampe` (below)
 
 Interactive: Experiment with safety goggles. The lamp stays off in sugar water and lights up in hydrochloric acid and in sodium hydroxide solution.
 
@@ -92,6 +89,18 @@ $\ce{NaOH -> Na+ + OH-}$
 - Exercise `lampe-salzwasser` (below)
 
 You now know the ions behind acidic and alkaline. What happens to them when water is added?
+
+### Exercise vermutung-lampe
+
+- Task: For which liquid does the lamp stay dark?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ sugar water – What does the lamp do in sugar water? Check in the experiment.
+  - ✗ hydrochloric acid – What does the lamp do in hydrochloric acid? Check in the experiment.
+  - ✗ sodium hydroxide solution – What does the lamp do in sodium hydroxide solution? Check in the experiment.
+- Solution: sugar water
+- Explanation: Watch in the experiment when the lamp lights up.
+- Link: [../?via=tutor#vermutung-lampe](../?via=tutor#vermutung-lampe)
 
 ### Exercise teilchen-zuordnen
 
