@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Stand: Kapitel `loesungen` vollständig gebaut. Die Einzelheiten je Seite (Versuche, Übungs-IDs, Ablenker, Verdünnungsreihe, Glossar) stehen im Plan `.vibe/plans/01-chemie-ph-wert.md`, „Content method“.
+Stand: Kapitel `loesungen` vollständig gebaut. Die Einzelheiten je Seite (Versuche, Übungs-IDs, Ablenker, Verdünnungsreihe, Glossar) stehen im Plan `.vibe/plans/01-chemie-ph-wert.md`, „Content method“. Nach der Lernprüfung (`.vibe/lernpruefung.md`) geändert: `stoffe-ordnen` ordnet unbekannte Proben K bis N nach Rotkohlfarben (nie Stoffe, die auf der Skala der Seite stehen); `sehr-oft` und `wie-viel-weniger` sind ersetzt durch `blau-bleibt` und `beide-verduennen` am Kapitelende.
 
 ## Curriculum
 
@@ -33,6 +33,7 @@ Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaeru
 - Zustand einordnen: `matching`, `ordering` ohne Zahlen in den Optionen.
 - Fehlvorstellung prüfen: `true-false`, `single-choice`; die Ablenker sind echte Fehlvorstellungen (`docs/quellen.md`).
 - pH vergleichen: `generated` aus `src/data/loesungen.yaml`; Verdünnen: `generated` mit `number`. Jeder Generator hat einen Test `naiv(task)` über 67 Seeds (naiv falsch in mindestens 70 %, keine feste Antwort über 30 %), in `src/components/Aufgaben.test.ts`.
+- Jedes Kapitel endet mit 1 bis 2 schwierigen Aufgaben: neue Lage oder neuer Stoff, mehrere Schritte, Begründung wählen.
 - Rückmeldungen nennen Fehler und Weg, nie das Ergebnis. Keine Aufgabe ohne die Seite lösbar.
 
 ## Figures

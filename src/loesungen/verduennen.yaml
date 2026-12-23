@@ -17,7 +17,7 @@ blocks:
             Du kennst die Ionen in Salzsäure. Jetzt kommt Wasser dazu. Vermute zuerst, sieh dann zu. Verdünnt wird mit
             frisch abgekochtem destilliertem Wasser.
           en: |
-            You know the ions in hydrochloric acid. Now water is added. Guess first, then watch. The acid is diluted with
+            You know the ions in hydrochloric acid. Now water is added. Predict first, then watch. The acid is diluted with
             freshly boiled distilled water.
       - type: single-choice
         id: wohin
@@ -109,7 +109,7 @@ blocks:
         explanation:
           {
             de: "Eine Lösung mit mehr Wasser mischen. Auf das Zehnfache verdünnen heißt: Am Ende ist es zehnmal so viel Lösung.",
-            en: "To mix a solution with more water. Diluting ten times means: at the end there is ten times as much solution.",
+            en: "To mix a solution with more water. Diluting tenfold means: at the end there is ten times as much solution.",
           }
       - type: note
         title: { de: Sicherheit, en: Safety }
@@ -117,10 +117,10 @@ blocks:
           - type: text
             text:
               de: |
-                Beim Verdünnen konzentrierter Säuren oder Laugen gilt: Erst kommt das Wasser ins Gefäß, dann gießt du die
+                Beim Verdünnen unverdünnter Säuren oder Laugen gilt: Erst kommt das Wasser ins Gefäß, dann gießt du die
                 Säure oder Lauge hinein, nie umgekehrt.
               en: |
-                When diluting concentrated acids or alkaline solutions: the water goes into the container first, then you
+                When diluting acids or alkalis that are not yet diluted: the water goes into the container first, then you
                 pour the acid or alkaline solution into it, never the other way round.
       - type: vue-component
         component: TeilchenAnzeige
@@ -207,19 +207,35 @@ blocks:
       - type: text
         text:
           de: |
-            Die Ionen verschwinden nicht, sie verteilen sich auf mehr Lösung. Ein **pH-Schritt** nach oben heißt: zehnmal so wenige
-            Oxonium-Ionen in gleich viel Lösung. Ein Schritt nach unten heißt zehnmal so viele. Die Hydroxid-Ionen ändern sich
-            dabei umgekehrt. Deshalb ändert sich das Verhältnis der beiden pro Schritt um das Hundertfache.
+            Die Ionen verschwinden nicht, sie verteilen sich auf mehr Lösung. Ein **pH-Schritt** nach oben heißt: In gleich
+            viel Lösung ist nur noch ein Zehntel der Oxonium-Ionen. Ein Schritt nach unten heißt zehnmal so viele. Die
+            Hydroxid-Ionen ändern sich dabei umgekehrt. Deshalb ändert sich das Verhältnis der beiden pro Schritt um das
+            Hundertfache.
 
-            Bei starken Säuren wie Salzsäure steigt der pH-Wert deshalb um 1, wenn du auf das Zehnfache verdünnst. Nahe 7 zählen aber die
-            Ionen des Wassers mit: Über 7 kommst du nie. Laugen wie Natronlauge laufen genauso von oben auf 7 zu.
+            Bei Salzsäure steigt der pH-Wert deshalb um 1, wenn du sie auf das Zehnfache verdünnst. Nahe 7 zählen aber die
+            Ionen des Wassers mit: Über 7 kommst du nie. Natronlauge läuft genauso von oben auf 7 zu.
           en: |
-            The ions do not disappear, they spread over more solution. One **pH step** up means: ten times fewer oxonium ions in the same
-            amount of solution. One step down means ten times as many. The hydroxide ions change the opposite way. So the
-            ratio of the two changes a hundredfold per step.
+            The ions do not disappear, they spread over more solution. One **pH step** up means: the same amount of solution
+            holds only a tenth of the oxonium ions. One step down means ten times as many. The hydroxide ions change the
+            opposite way. So the ratio of the two changes a hundredfold per step.
 
-            With strong acids like hydrochloric acid the pH therefore rises by 1 when you dilute ten times. Close to 7, however, the ions
-            of water count too: you never get above 7. Alkaline solutions like sodium hydroxide solution approach 7 from above in the same way.
+            With hydrochloric acid the pH value therefore rises by 1 when you dilute it tenfold. Close to 7, however, the
+            ions of water count too: you never get above 7. Sodium hydroxide solution approaches 7 from above in the same way.
+      - type: note
+        title: { de: "Beispiel: der Versuch nachgerechnet", en: "Example: working through the experiment" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                **Glas 2:** 10 000 = 10 · 10 · 10 · 10, also vier Schritte: pH 2 → 3 → 4 → 5 → 6.
+
+                **Glas 3:** Vier weitere Schritte ergäben pH 10. Das geht nicht, weil nahe 7 die Ionen des Wassers
+                mitzählen: Die Lösung bleibt knapp unter 7.
+              en: |
+                **Glass 2:** 10,000 = 10 · 10 · 10 · 10, so four steps: pH 2 → 3 → 4 → 5 → 6.
+
+                **Glass 3:** Four more steps would give pH 10. That is impossible, because close to 7 the ions of water
+                count too: the solution stays just below 7.
       - type: vue-component
         component: PhSkalaAnzeige
         props:
@@ -270,8 +286,8 @@ blocks:
           - "(s.richtung == 1 and s.ph + k <= 6) or (s.richtung == 0 - 1 and s.ph - k >= 8)"
         task:
           text:
-            de: "{{s.name}} hat pH {{s.ph}}. Du verdünnst sie auf das Zehnfache, dann wieder, und so weiter. Anzahl der Durchgänge: {{k}}. Welchen pH-Wert hat die Lösung dann?"
-            en: "{{s.name}} has pH {{s.ph}}. You dilute it tenfold, then again, and so on. Number of rounds: {{k}}. What is the pH value of the solution then?"
+            de: "{{s.name}} hat pH {{s.ph}}. Du verdünnst sie {{k}}-mal nacheinander auf das Zehnfache. Welchen pH-Wert hat die Lösung dann?"
+            en: "{{s.name}} has pH {{s.ph}}. You dilute it tenfold, {{k}} time(s) in a row. What is the pH value of the solution then?"
         answer: { value: "s.ph + s.richtung * k", compare: { number: { format: integer } } }
         mistakes:
           - value: "s.ph - s.richtung * k"
@@ -286,82 +302,111 @@ blocks:
                 de: "Mit mehr Wasser sind weniger Ionen in gleich viel Lösung, also ändert sich der pH-Wert.",
                 en: "With more water there are fewer ions in the same amount of solution, so the pH value changes.",
               }
+          - value: "k"
+            message:
+              {
+                de: "Das ist die Zahl der Durchgänge, nicht der pH-Wert. Wo startet die Lösung?",
+                en: "That is the number of rounds, not the pH value. Where does the solution start?",
+              }
         steps:
           - de: "Jeder Durchgang ist ein pH-Schritt zur 7 hin. Start bei pH {{s.ph}}, Anzahl der Schritte: {{k}}."
             en: "Each round is one pH step towards 7. Start at pH {{s.ph}}, number of steps: {{k}}."
         hint:
           {
             de: "Ein Verdünnen auf das Zehnfache ist ein pH-Schritt. Überlege, in welche Richtung 7 liegt.",
-            en: "Diluting ten times is one pH step. Think about which direction 7 is in.",
-          }
-      - type: number
-        id: wie-viel-weniger
-        text:
-          {
-            de: "Salzsäure wird von pH 2 auf pH 4 verdünnt. Wie viel Mal weniger Oxonium-Ionen sind dann in gleich viel Lösung?",
-            en: "Hydrochloric acid is diluted from pH 2 to pH 4. How many times fewer oxonium ions are then in the same amount of solution?",
-          }
-        answer: 100
-        tolerance: 0
-        mistakes:
-          - answer: 2
-            message:
-              {
-                de: "Das ist die Zahl der Schritte. Jeder Schritt steht für den Faktor 10, und die Faktoren werden malgenommen.",
-                en: "That is the number of steps. Each step stands for a factor of 10, and the factors are multiplied.",
-              }
-          - answer: 20
-            message:
-              {
-                de: "Du hast die Zehner addiert. Die Faktoren der Schritte werden malgenommen.",
-                en: "You added the tens. The factors of the steps are multiplied.",
-              }
-        hint:
-          {
-            de: "Überlege, was ein einzelner Schritt bedeutet, und wende ihn für jeden Schritt an.",
-            en: "Think about what a single step means and apply it for each step.",
-          }
-        explanation:
-          {
-            de: "Jeder pH-Schritt steht für den Faktor 10, und mehrere Schritte multiplizieren sich.",
-            en: "Each pH step stands for a factor of 10, and several steps multiply.",
+            en: "Diluting tenfold is one pH step. Think about which direction 7 is in.",
           }
       - type: single-choice
-        id: sehr-oft
+        id: blau-bleibt
         text:
           {
-            de: "Salzsäure mit pH 5 wird noch auf das 1000-Fache verdünnt. Welchen pH-Wert hat sie etwa?",
-            en: "Hydrochloric acid with pH 5 is diluted another 1000 times. What is its pH value roughly?",
+            de: "Ein unbekannter Reiniger hat pH 10. Du verdünnst eine Probe zweimal auf das Zehnfache (rechne wie bei Natronlauge). Universalindikator bleibt blau. Was stimmt?",
+            en: "An unknown cleaner has pH 10. You dilute a sample tenfold twice (work it out as for sodium hydroxide solution). Universal indicator stays blue. What is right?",
           }
         options:
-          - text: { de: "8", en: "8" }
+          - text:
+              {
+                de: "Der pH-Wert ist noch 10, denn die Farbe hat sich nicht geändert.",
+                en: "The pH value is still 10, because the colour has not changed.",
+              }
             correct: false
             info:
               {
-                de: "Über 7 wäre die Lösung alkalisch. Wasser bringt keine zusätzlichen Hydroxid-Ionen als Überschuss mit.",
-                en: "Above 7 the solution would be alkaline. Water brings no surplus of hydroxide ions.",
+                de: "Blau steht für mehrere pH-Werte. Rechne die Schritte.",
+                en: "Blue stands for several pH values. Count the steps.",
               }
-          - text: { de: "5", en: "5" }
+          - text:
+              {
+                de: "Jetzt überwiegen die Oxonium-Ionen, denn die Hydroxid-Ionen sind viel weniger geworden.",
+                en: "Now oxonium ions predominate, because there are far fewer hydroxide ions.",
+              }
             correct: false
             info:
+              { de: "Auf welcher Seite der 7 liegt der neue pH-Wert?", en: "On which side of 7 is the new pH value?" }
+          - text:
               {
-                de: "Mit mehr Wasser bleibt der Wert nicht gleich.",
-                en: "With more water the value does not stay the same.",
+                de: "In gleich viel Lösung ist noch ein Hundertstel der Hydroxid-Ionen, und sie überwiegen weiterhin.",
+                en: "The same amount of solution holds a hundredth of the hydroxide ions, and they still predominate.",
               }
-          - text: { de: "nahe 7", en: "close to 7" }
             correct: true
-            info: { de: "Nahe 7 zählen die Ionen des Wassers mit.", en: "Close to 7 the ions of water count too." }
-          - text: { de: "2", en: "2" }
+            info: { de: "Zweimal ein Zehntel, und noch alkalisch.", en: "A tenth twice over, and still alkaline." }
+          - text:
+              {
+                de: "In gleich viel Lösung ist noch die Hälfte der Hydroxid-Ionen, denn du hast zweimal verdünnt.",
+                en: "The same amount of solution holds half of the hydroxide ions, because you diluted twice.",
+              }
+            correct: false
+            info:
+              { de: "Was macht ein einziger Schritt mit den Ionen?", en: "What does one single step do to the ions?" }
+        explanation: { de: "Rechne mit pH-Schritten, nicht mit der Farbe.", en: "Count pH steps, not colours." }
+      - type: single-choice
+        id: beide-verduennen
+        text:
+          {
+            de: "Salzsäure mit pH 2 und Natronlauge mit pH 13 werden beide auf das 1000-Fache verdünnt. Welche ist danach näher an neutral, und warum?",
+            en: "Hydrochloric acid with pH 2 and sodium hydroxide solution with pH 13 are both diluted 1000 times. Which is closer to neutral afterwards, and why?",
+          }
+        options:
+          - text:
+              {
+                de: "Die Natronlauge, denn ihr pH-Wert war größer und kann deshalb weiter sinken.",
+                en: "The sodium hydroxide solution, because its pH value was larger and so can fall further.",
+              }
             correct: false
             info:
               {
-                de: "Kleinere Zahl heißt saurer. Wasser macht nicht saurer.",
-                en: "A smaller number means more acidic. Water does not make it more acidic.",
+                de: "Beide machen gleich viele Schritte. Wo startet jede, und wo landet sie?",
+                en: "Both take the same number of steps. Where does each start, and where does it end up?",
               }
+          - text:
+              {
+                de: "Beide gleich nah, denn beide wurden gleich stark verdünnt.",
+                en: "Both equally close, because both were diluted by the same amount.",
+              }
+            correct: false
+            info:
+              {
+                de: "Gleich viele Schritte, aber sie starten nicht gleich weit von 7 entfernt.",
+                en: "The same number of steps, but they do not start equally far from 7.",
+              }
+          - text:
+              {
+                de: "Die Salzsäure, denn sie startet näher an 7 und macht gleich viele Schritte.",
+                en: "The hydrochloric acid, because it starts closer to 7 and takes the same number of steps.",
+              }
+            correct: true
+            info: { de: "Start, Schritte und Richtung passen.", en: "Start, steps and direction fit." }
+          - text:
+              {
+                de: "Die Salzsäure, denn ihr neuer pH-Wert ist die kleinere Zahl.",
+                en: "The hydrochloric acid, because its new pH value is the smaller number.",
+              }
+            correct: false
+            info: { de: "Zähle für beide den Abstand zu 7.", en: "Count the distance from 7 for both." }
         explanation:
           {
-            de: "Verdünnen führt immer näher an 7, aber nicht darüber hinaus.",
-            en: "Diluting leads ever closer to 7, but not beyond.",
+            de: "Erst die Schritte zur 7, dann die Abstände vergleichen.",
+            en: "First the steps towards 7, then compare distances.",
           }
       - type: text
         text:

@@ -70,11 +70,13 @@ blocks:
         text:
           de: |
             In allen drei Flüssigkeiten sind Stoffe in Wasser gelöst: Es sind **Lösungen**. Die Farbe des Indikators
-            zeigt ihren Zustand. Die Eigenfarbe vorher zählt nicht. Auch Saft aus Rotkohl ist ein Indikator, mit
+            zeigt, ob sie sauer, neutral oder alkalisch sind: Das nennen wir
+            ihren **Zustand**. Die Eigenfarbe vorher zählt nicht. Auch Saft aus Rotkohl ist ein Indikator, mit
             **eigenen Farben**.
           en: |
             All three liquids have substances dissolved in water: they are **solutions**. The colour of the indicator
-            shows their state. The colour before does not count. Red cabbage juice is an indicator too, with **its own colours**.
+            shows whether they are acidic, neutral or alkaline: we call this
+            their **state**. The colour before does not count. Red cabbage juice is an indicator too, with **its own colours**.
       - type: definition
         term: { de: Lösung, en: Solution }
         explanation:
@@ -85,6 +87,11 @@ blocks:
         explanation:
           de: Ein Farbstoff, der durch seine Farbe anzeigt, ob eine Lösung sauer, neutral oder alkalisch ist.
           en: A dye whose colour shows whether a solution is acidic, neutral or alkaline.
+      - type: definition
+        term: { de: Universalindikator, en: Universal indicator }
+        explanation:
+          de: Ein Gemisch aus Indikatoren, das je nach pH-Wert eine andere Farbe zeigt.
+          en: A mixture of indicators that shows a different colour depending on the pH value.
       - type: table
         caption:
           {
@@ -232,6 +239,17 @@ blocks:
               }
             correct: true
             info: { de: "Auch das ist eine Farbe, die du sehen kannst.", en: "This too is a colour you can see." }
+          - text:
+              {
+                de: "Die Flüssigkeit aus A war mit Universalindikator rot.",
+                en: "With universal indicator, the liquid from A was red.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das wäre eine Beobachtung. Aber sieh im ersten Schritt des Versuchs nach, welche Farbe es war.",
+                en: "That would be an observation. But check the first step of the experiment for the colour.",
+              }
           - text: { de: "Die Flüssigkeit aus A ist alkalisch.", en: "The liquid from A is alkaline." }
             correct: false
             info:
@@ -286,8 +304,8 @@ blocks:
             right: { de: "neutral oder schwach sauer", en: "neutral or slightly acidic" }
         hint:
           {
-            de: "Grün heißt nur beim Universalindikator neutral. Schau für Rotkohlsaft in der Tabelle im Abschnitt „So erklärst du es“ in die Spalte Rotkohl.",
-            en: "Green means neutral only with universal indicator. For red cabbage juice, look in the cabbage column of the table in the section “How to explain it”.",
+            de: "Lies jede Farbe in der Tabelle im Abschnitt „So erklärst du es“ in der Spalte ihres Indikators. Steht eine Farbe in zwei Zeilen?",
+            en: "In the table in the section “How to explain it”, read each colour in the column of its indicator. Is a colour listed in two rows?",
           }
         explanation:
           {

@@ -20,7 +20,8 @@ blocks:
           en: |
             You now know **how** acidic a solution is, but not what is in it. A tester helps: its lamp lights up when a
             current flows through the liquid. You test sugar water, hydrochloric acid (hydrogen chloride in water) and
-            sodium hydroxide solution (sodium hydroxide in water). Guess first.
+            sodium hydroxide solution (sodium hydroxide in water). Alkaline solutions like sodium hydroxide solution are
+            also called alkalis. Predict first.
       - type: self-test
         question:
           { de: "Bei welcher Flüssigkeit leuchtet die Lampe nicht?", en: "For which liquid does the lamp stay dark?" }
@@ -88,10 +89,14 @@ blocks:
         text:
           de: |
             Strom fließt durch eine Lösung, wenn geladene Teilchen darin wandern. Salzsäure und Natronlauge enthalten also viele **Ionen**,
-            Zuckerwasser fast keine. Schalte zwischen den drei Lösungen um und zähle. Das Bild ist kein Maßstab.
+            Zuckerwasser fast keine. Im Teilchenbild sähe es fast wie reines Wasser aus, nur mit Zucker-Molekülen
+            dazwischen. Schalte zwischen Salzsäure, reinem Wasser und Natronlauge um: Welche Ionen siehst du, und von welchem
+            mehr? Das Bild ist kein Maßstab.
           en: |
             A current flows through a solution when charged particles move in it. So hydrochloric acid and sodium hydroxide solution
-            contain many **ions**, sugar water hardly any. Switch between the three solutions and count. The picture is not to scale.
+            contain many **ions**, sugar water hardly any. In a particle picture it would look almost like pure water, just with sugar molecules
+            in between. Switch between hydrochloric acid, pure water and sodium hydroxide solution: which ions do you see,
+            and which are there more of? The picture is not to scale.
       - type: vue-component
         component: TeilchenAnzeige
         props:
@@ -229,6 +234,14 @@ blocks:
         formula: '\ce{HCl + H2O -> H3O+ + Cl-}'
       - type: formula
         formula: '\ce{NaOH -> Na+ + OH-}'
+      - type: text
+        text:
+          de: |
+            **Sauer:** mehr Oxonium-Ionen als Hydroxid-Ionen. **Alkalisch:** mehr Hydroxid-Ionen als Oxonium-Ionen.
+            **Neutral:** gleich viele. Die Lampe zeigt jede Art von Ionen, auch Chlorid- und Natrium-Ionen.
+          en: |
+            **Acidic:** more oxonium ions than hydroxide ions. **Alkaline:** more hydroxide ions than oxonium ions.
+            **Neutral:** equally many. The lamp shows any kind of ion, chloride and sodium ions too.
       - type: definition
         term: { de: "Base", en: "Base" }
         explanation:

@@ -61,7 +61,7 @@ Einbau mit allen Texten: `src/loesungen/indikatoren.yaml` (ohne `ionen`); mit `i
 
 ## C-02 `VersuchAnzeige`
 
-Dateien: `src/components/VersuchAnzeige.{vue,ts,test.ts}`, `VersuchZeichen.ts`. Kopie aus `origin/vorgaben` (1932845),
+Dateien: `src/components/VersuchAnzeige.{vue,ts,test.ts}`, `VersuchZeichen.ts`. Kopie aus `origin/vorgaben` (d63e769),
 Herkunft im Dateikopf, Kern unverändert. Zeigt nur, in Schritten. Eingebaut auf `indikatoren`.
 
 | Prop | Bedeutung |

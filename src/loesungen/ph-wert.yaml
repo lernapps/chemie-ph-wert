@@ -7,7 +7,7 @@ competencies: [ph-wert-deuten]
 blocks:
   - type: section
     id: versuch
-    title: { de: Vermute zuerst, en: Guess first }
+    title: { de: Vermute zuerst, en: Predict first }
     blocks:
       - type: text
         text:
@@ -16,7 +16,7 @@ blocks:
             am sauersten? Vermute, bevor du den Regler bewegst.
           en: |
             Three glasses with universal indicator: the first liquid is yellow, the second red, the third orange. Which is the
-            most acidic? Guess before you move the slider.
+            most acidic? Predict before you move the slider.
       - type: self-test
         question: { de: "Welche Flüssigkeit ist am sauersten?", en: "Which liquid is the most acidic?" }
         options:
@@ -89,21 +89,49 @@ blocks:
         explanation:
           de: "Eine Zahl, meist von 0 bis 14: Unter 7 ist eine Lösung sauer, 7 ist neutral, über 7 alkalisch (bei 25 °C)."
           en: "A number, usually from 0 to 14: below 7 a solution is acidic, 7 is neutral, above 7 alkaline (at 25 °C)."
+      - type: definition
+        term: { de: Säure, en: Acid }
+        explanation:
+          de: "Hier: ein Stoff, dessen Lösung in Wasser sauer ist."
+          en: "Here: a substance whose solution in water is acidic."
+      - type: definition
+        term: { de: Lauge, en: Alkali }
+        explanation:
+          de: Eine alkalische Lösung.
+          en: An alkaline solution.
       - type: note
         title: { de: Sicherheit, en: Safety }
         blocks:
           - type: text
             text:
               de: |
-                Nicht nur Säuren sind gefährlich: Auch Laugen (alkalische Lösungen) musst du mit Schutzbrille und Sorgfalt
+                Nicht nur Säuren sind gefährlich: Auch Laugen musst du mit Schutzbrille und Sorgfalt
                 anwenden. Der pH-Wert allein sagt nicht, wie gefährlich eine Lösung ist.
               en: |
-                Not only acids are dangerous: alkaline solutions also call for safety goggles and care. The pH value alone
+                Not only acids are dangerous: alkalis (alkaline solutions) also call for safety goggles and care. The pH value alone
                 does not tell you how dangerous a solution is.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
     blocks:
+      - type: true-false
+        id: hoher-ph
+        text:
+          {
+            de: "Eine Lösung mit pH 9 ist weiter von neutral entfernt als eine Lösung mit pH 4.",
+            en: "A solution with pH 9 is further from neutral than a solution with pH 4.",
+          }
+        answer: false
+        hint:
+          {
+            de: "Zähle für beide Werte die Schritte bis 7, egal in welche Richtung.",
+            en: "For both values count the steps to 7, in whichever direction.",
+          }
+        explanation:
+          {
+            de: "Nicht die größere Zahl entscheidet, sondern wie weit sie von 7 entfernt ist.",
+            en: "It is not the larger number that decides but how far it is from 7.",
+          }
       - type: generated
         id: welche-naeher
         given:
@@ -151,47 +179,29 @@ blocks:
         id: stoffe-ordnen
         text:
           {
-            de: "Ordne vom sauersten zum am stärksten alkalischen. Nutze die Farben in der Tabelle und den Regler im Abschnitt „So erklärst du es“.",
-            en: "Sort from most acidic to most alkaline. Use the colours in the table and the slider in the section “How to explain it”.",
+            de: "Vier unbekannte Proben wurden mit Rotkohlsaft geprüft. Ordne vom sauersten zum am stärksten alkalischen.",
+            en: "Four unknown samples were tested with red cabbage juice. Sort from most acidic to most alkaline.",
           }
         material:
           - type: table
-            caption: { de: "Stoff: Farbe mit Rotkohlsaft", en: "Substance: colour with red cabbage juice" }
+            caption: { de: "Probe: Farbe mit Rotkohlsaft", en: "Sample: colour with red cabbage juice" }
             header: [{ de: Probe, en: Sample }, { de: Farbe, en: Colour }]
             rows:
-              - [{ de: Milch, en: Milk }, { de: violett, en: violet }]
-              - [{ de: Seifenlauge, en: Soapy water }, { de: "blaugrün", en: "blue-green" }]
-              - [{ de: Magensäure, en: Gastric acid }, { de: rot, en: red }]
-              - [{ de: Essig, en: Vinegar }, { de: "hellrot", en: "light red" }]
+              - [{ de: K, en: K }, { de: gelb, en: yellow }]
+              - [{ de: L, en: L }, { de: violett, en: violet }]
+              - [{ de: M, en: M }, { de: rosa, en: pink }]
+              - [{ de: "N", en: "N" }, { de: "blaugrün", en: "blue-green" }]
         items:
-          - { de: Magensäure, en: Gastric acid }
-          - { de: Essig, en: Vinegar }
-          - { de: Milch, en: Milk }
-          - { de: Seifenlauge, en: Soapy water }
+          - { de: Probe M, en: Sample M }
+          - { de: Probe L, en: Sample L }
+          - { de: "Probe N", en: "Sample N" }
+          - { de: Probe K, en: Sample K }
         hint:
-          de: Stelle am Regler ein, bei welchem pH-Wert Rotkohlsaft jede Farbe zeigt. Kleiner Wert heißt saurer.
-          en: Find on the slider at which pH red cabbage juice shows each colour. A smaller value means more acidic.
+          de: Suche jede Farbe am Regler im Abschnitt „So erklärst du es“, in der Zeile für Rotkohlsaft. Gelb heißt bei Rotkohlsaft etwas anderes als beim Universalindikator.
+          en: Find each colour on the slider in the section “How to explain it”, in the line for red cabbage juice. With red cabbage juice, yellow means something different than with universal indicator.
         explanation:
-          de: Die Farbe führt auf der Skala zu einem pH-Wert. Je kleiner er ist, desto saurer ist die Probe.
-          en: The colour leads to a pH value on the scale. The smaller it is, the more acidic the sample.
-      - type: true-false
-        id: hoher-ph
-        text:
-          {
-            de: "Eine Lösung mit pH 9 ist weiter von neutral entfernt als eine Lösung mit pH 4.",
-            en: "A solution with pH 9 is further from neutral than a solution with pH 4.",
-          }
-        answer: false
-        hint:
-          {
-            de: "Zähle für beide Werte die Schritte bis 7, egal in welche Richtung.",
-            en: "For both values count the steps to 7, in whichever direction.",
-          }
-        explanation:
-          {
-            de: "Nicht die größere Zahl entscheidet, sondern wie weit sie von 7 entfernt ist.",
-            en: "It is not the larger number that decides but how far it is from 7.",
-          }
+          de: Die Farbe führt am Regler zu einem pH-Wert. Je kleiner er ist, desto saurer ist die Probe.
+          en: The colour leads to a pH value on the slider. The smaller it is, the more acidic the sample.
       - type: single-choice
         id: nur-saeuren
         text:
