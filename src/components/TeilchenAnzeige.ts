@@ -1,3 +1,4 @@
+// Kopie aus origin/vorgaben (Commit 7766c0c), konzepte/komponenten/C-01/; Herkunft: lernapps/anorganische-chemie d16f97a (kugel: lernapps/chemie-stoffe 1d89e8b). Kern unverändert.
 // Where the particles of the particle magnifier (C-01) are: a pure function of the arrangement, the kinds and the time.
 // Nothing is drawn at random, so server and browser show the same first picture. lage() places the plain balls of the
 // model "kugel", bild() the particles made of atom balls of the models "atom" and "ion".

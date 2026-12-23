@@ -1,3 +1,4 @@
+// Kopie aus origin/vorgaben (Commit 7766c0c), konzepte/komponenten/C-01/; Herkunft: lernapps/anorganische-chemie d16f97a (kugel: lernapps/chemie-stoffe 1d89e8b). Kern unverändert.
 import { describe, expect, it } from "vite-plus/test";
 import {
   BREITE,

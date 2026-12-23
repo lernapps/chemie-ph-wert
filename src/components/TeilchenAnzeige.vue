@@ -1,4 +1,5 @@
 <script setup lang="ts">
+// Kopie aus origin/vorgaben (Commit 7766c0c), konzepte/komponenten/C-01/; Herkunft: lernapps/anorganische-chemie d16f97a (kugel: lernapps/chemie-stoffe 1d89e8b). Kern unverändert.
 // C-01 Teilchen-Lupe: a box shows the particles of a substance. Model "kugel": one ball per substance; "atom": one ball
 // per element with its symbol, molecules as touching balls; "ion": as atom, with charges, lattice and water around ions.
 // The learner switches between scenes and can stop the motion. The sentence below says the same in words. All texts come from the props.
