@@ -84,6 +84,7 @@ Alle geöffnet am 2026-12-23. Wir übernehmen Fakten, keine Sätze. Wikipedia: C
 | Gelöste Säuren, Basen und Salze leiten als Elektrolyte | <https://de.wikipedia.org/wiki/Elektrolyt> |
 | Verdünnungsreihe mit Salzsäure in Zehnerschritten; nahe 7 ändert sich nichts mehr, über 7 kommt man nicht | [Fortbildung Baden-Württemberg, K. Wiese (ZSL), CC BY-SA](https://lehrerfortbildung-bw.de/u_matnatech/chemie/gym/bp2016/fb8/5_lf/3_sb/4_auto/) |
 | Starke Säuren liegen verdünnt vollständig als Ionen vor | <https://de.wikipedia.org/wiki/PH-Wert>, Abschnitt „Sehr starke Säuren“ |
+| Zuckerwasser leitet praktisch nicht, weil Zucker keine Ionen bildet (Lampe aus) | Annahme (guess), nicht an einer gelesenen Stelle belegt; für die Fachprüfung |
 
 ## Fehlvorstellungen
 

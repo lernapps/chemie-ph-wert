@@ -34,6 +34,8 @@ Lernende bestimmen mit Indikatoren und pH-Wert, ob eine Lösung sauer, neutral o
 - Kein `scope` in `src/app.yaml`: keine `open-task`, kein Material eines Menschen.
 - Die Verdünnungsreihe nutzt Salzsäure (starke Säure): Nur bei starken Säuren ändert ein Verdünnen auf das Zehnfache den pH-Wert um 1 (guess: Zitronensaft bleibt deshalb weg).
 - Teilchenbild: bis `ion` aus #420 da ist, bleibt die Stelle offen; die Übungen kommen ohne Bild aus (Tabelle mit Teilchenzahlen). `kugel` wird nicht kopiert, keine Seite braucht es.
+- Kein `scope` (Entscheidung beim Bau bestätigt).
+- Beim Bau geändert gegenüber „Content method“: `gruen-neutral` ersetzt durch `zwei-indikatoren`, neu `flaschen` (Funde der Lernendenprüfung); Teilchen-Lupe (C-01 `ion`) eingebaut, Anordnung `fluessig`, weil die Wasserhülle von `geloest` H₃O⁺ und OH⁻ verdeckt; keine Gefahrzeichen (Nachtrag 2).
 
 ## Notes
 
@@ -266,17 +268,17 @@ Nachmachen zu Hause nur Rotkohlsaft mit Zitronensaft, fester Seife (Kernseife; F
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Komponente PhSkalaAnzeige (C-05) mit Test und belegten Farben
-- [ ] C-05 PhSkalaAnzeige mit Test und belegten Farben
-- [ ] Musterseite indikatoren (mit Kopie von C-02): Versuch mit Universalindikator, Übungen nach Content method
+- [x] Komponente PhSkalaAnzeige (C-05) mit Test und belegten Farben
+- [x] C-05 PhSkalaAnzeige mit Test und belegten Farben
+- [x] Musterseite indikatoren (mit Kopie von C-02): Versuch mit Universalindikator, Übungen nach Content method
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] (skipped: Fachprüfung aller Seiten folgt als Schlussprüfung durch einen neuen Agenten) Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Seiten des Kapitels bauen (folgender Agent)

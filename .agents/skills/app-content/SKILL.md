@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Stand: Kapitel `loesungen` mit Musterseite `indikatoren` gebaut, drei Lernseiten und die Wiederholung fehlen. Die Einzelheiten je Seite (Versuche, Übungs-IDs, Ablenker, Verdünnungsreihe, Glossar) stehen im Plan `.vibe/plans/01-chemie-ph-wert.md`, „Content method“.
+Stand: Kapitel `loesungen` vollständig gebaut. Die Einzelheiten je Seite (Versuche, Übungs-IDs, Ablenker, Verdünnungsreihe, Glossar) stehen im Plan `.vibe/plans/01-chemie-ph-wert.md`, „Content method“.
 
 ## Curriculum
 
@@ -32,14 +32,14 @@ Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaeru
 - Beobachtung von Deutung trennen: `multiple-choice`.
 - Zustand einordnen: `matching`, `ordering` ohne Zahlen in den Optionen.
 - Fehlvorstellung prüfen: `true-false`, `single-choice`; die Ablenker sind echte Fehlvorstellungen (`docs/quellen.md`).
-- pH vergleichen: `generated` aus `src/data/loesungen.yaml`; Verdünnen: `generated` mit `number`. Jeder Generator hat einen Test `naiv(task)` über 67 Seeds (naiv falsch in mindestens 70 %, keine feste Antwort über 30 %).
+- pH vergleichen: `generated` aus `src/data/loesungen.yaml`; Verdünnen: `generated` mit `number`. Jeder Generator hat einen Test `naiv(task)` über 67 Seeds (naiv falsch in mindestens 70 %, keine feste Antwort über 30 %), in `src/components/Aufgaben.test.ts`.
 - Rückmeldungen nennen Fehler und Weg, nie das Ergebnis. Keine Aufgabe ohne die Seite lösbar.
 
 ## Figures
 
 - C-05 `PhSkalaAnzeige` (`docs/plan.md`): immer mit dem Satz, dass die Farben Näherungen sind; Rotkohl-Farbnamen selbst gewählt, Universalindikator bei pH 8 bis 11 je nach Quelle blau oder türkis. `ionen` erst ab Seite `ionen`.
 - C-02 `VersuchAnzeige`: Kopie aus `vorgaben:konzepte/komponenten/C-02/`, Herkunft im Dateikopf. Satz nennt nur Sichtbares. Sicherheit immer oben.
-- C-01 `ion`: von #420, nicht selbst bauen; Stelle bis dahin offen.
+- C-01 `TeilchenAnzeige` Modell `ion`: Kopie aus `vorgaben`, Kern nicht umbauen; `anordnung: fluessig` mit abwechselnd Wasser und Ionen.
 - Bilder selbst gezeichnet (SVG) oder frei lizenziert mit Nachweis; `alt` je Sprache.
 - Tabellen höchstens drei Spalten mit kurzen Wörtern (360 px).
 - Versuche für zu Hause nur harmlos (Rotkohlsaft mit Zitronensaft, Kernseife, Leitungswasser; nie Reiniger mischen); Salzsäure und Natronlauge nur zeigen, ohne Mengen und Anleitung.
@@ -50,7 +50,7 @@ Lernseite: Abschnitte `versuch` („Das siehst du“, nur Sichtbares), `erklaeru
 
 ## Adding a chapter or round
 
-Ein Kapitel ist vorgesehen. Für ein weiteres: Baustein aus der Karte, Quellen in `docs/quellen.md`, Ordner mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`, Muster oben, `npx --no -- lernapps check`, Commit.
+Ein Kapitel ist vorgesehen. Für ein weiteres: Baustein aus der Karte, Quellen in `docs/quellen.md`, Ordner mit `chapter.yaml` und Seiten, Eintrag in `src/app.yaml`, Muster oben, 1 bis 3 Übungen je Seite in `selfAssessment` (Skill `lernapps-explainer-self-assessment`), `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 

@@ -1,17 +1,16 @@
 # Stand
 
-Explainer zu lernapps/apps#424, Branch `work` (nie auf `main` pushen). Recherche und Plan sind genehmigt (Orchestrator, Commit 7d2be33, Auflagen im Plan unter „Notes“). Kapitel `loesungen` mit der Musterseite `indikatoren` (de, en) ist gebaut; der Platzhalter ist weg.
+Explainer zu lernapps/apps#424, Branch `work` (nie auf `main` pushen). Kapitel `loesungen` ist gebaut (de, en): `das-brauchst-du`, `indikatoren`, `ph-wert`, `ionen`, `verduennen`, Selbsteinschätzung, Glossar aus den `definition`-Blöcken. Funde der Lernendenprüfung: `.vibe/reviews/musterseite.md`, Abschnitt „Umsetzung“.
 
-## Für die nächsten Seiten
+Offen: zwei Schlussprüfungen (Kind der Zielstufe; Chemie, Sicherheit, Bildrechte), dann PR. Im Plan steht der Haltepunkt „pattern page“ offen; er sperrt `lernapps plan done` für die Aufgaben danach (laut Auflage e gibt es dort keinen Halt, aber auch keine Antwort zum Zitieren).
 
-- Reihenfolge in `src/loesungen/chapter.yaml`: `das-brauchst-du`, `indikatoren`, `ph-wert`, `ionen`, `verduennen`.
-- Muster: `src/loesungen/indikatoren.yaml`. Die Seite führt Lösung, Indikator, sauer, neutral, alkalisch ein und nennt den pH-Wert nur kurz („mehr“ gehört auf `ph-wert`, dort als `definition`).
-- Offener Hinweis in `lernapps check`: `prerequisites-in-order` verschwindet mit `das-brauchst-du`.
-- Lesetext höchstens 350 Wörter; Figur oder Aufgabe zwischen längere Textreihen. Tabellen höchstens drei Spalten mit kurzen Kopfwörtern.
+## Für weitere Änderungen
+
+- Lesetext höchstens 350 Wörter je Seite; Figur oder Aufgabe zwischen längere Textreihen.
 - Texte mit Komma oder `: ` in `{ … }` in Anführungszeichen.
-- Rotkohlsaft: Violett heißt neutral oder schwach sauer; Aufgaben nicht so bauen, dass man das verwechseln muss.
-- Für `ph-wert`: Werte für Magensäure, Essig, Milch stehen in `docs/quellen.md`, noch nicht in `src/data/haushaltsstoffe.yaml` (die Datei nutzt auch `indikatoren`).
-- Offen: Lernendenprüfung der Musterseite (frischer Agent), zwei Schlussprüfungen vor dem PR und Gefahrzeichen-Beleg.
+- `matching`: rechte Einträge müssen verschieden sein.
+- Generatoren: naive Löser in `src/components/Aufgaben.ts`, Test `Aufgaben.test.ts` (67 Seeds). Neue Werte in `src/data/loesungen.yaml` ändern die Verteilung, der Test zeigt es.
+- Teilchen-Lupe: `anordnung: fluessig` mit abwechselnd Wasser und Ionen. `geloest` legt Wasser über H₃O⁺ und OH⁻.
 
 ## Befehle
 
@@ -77,14 +76,14 @@ Einbau (vollständiges Beispiel mit `texte` in de/en und `nojs`, in dieser App p
 `git show origin/vorgaben:konzepte/komponenten/C-02/README.md`, Abschnitt „Einbinden“. Ein Gefäß je Komponente: Die drei
 Gläser der Verdünnungsreihe werden Schritte nacheinander.
 
-C-01 `TeilchenAnzeige` (nur `kugel`) ist nicht kopiert: Keine geplante Seite braucht `kugel`.
+## C-01 `TeilchenAnzeige`
+
+Kopie aus `origin/vorgaben` (7766c0c), Herkunft in den Dateiköpfen, Kern unverändert. Eingebaut mit Modell `ion` auf `ionen` und `verduennen`.
 
 ## Offen
 
-- C-01 `ion` kommt von #420; die Teilchenbilder auf `ionen` und `verduennen` bleiben bis dahin offen.
 - Gefahrzeichen der gezeigten Lösungen ungeprüft (`docs/quellen.md`, Gefahren).
-- Vier Seiten, Glossar-Rest, Lernenden- und Fachprüfung.
-- Die C-05-Aufgabe und die Seiten-Aufgabe stehen doppelt im Plan; `lernapps plan` kann Aufgaben weder löschen noch einen Haken zurücknehmen, und die Prüfung `plan-file` lehnt es von Hand ab.
+- Die C-05-Aufgabe und die Seiten-Aufgabe stehen doppelt im Plan; `lernapps plan` kann Aufgaben nicht löschen.
 
 ## Funde an Vorlage, Werkzeug, Karte
 
@@ -95,3 +94,6 @@ C-01 `TeilchenAnzeige` (nur `kugel`) ist nicht kopiert: Keine geplante Seite bra
 - `lernapps update` vor `lernapps create` legt `.agents/skills/app-content` an; `create` verweigert dann („not empty“).
 - `lernapps create` schreibt „Copyright (c) 2026 Claude“ in `LICENSE` (hier korrigiert).
 - `lernapps init` braucht einen Kurznamen, `lernapps plan` kennt keinen Weg für „Auftrag ist schon abgenommen“.
+- C-01: Die Wasserhülle von `geloest` verdeckt mehratomige Ionen (H₃O⁺, OH⁻).
+- `ordering` bricht lange Wörter bei 360 px mitten im Wort („Magensäur|e“, „Seifenlaug|e“).
+- Der Knopf „Lösung“ (Antwort zeigen) kollidiert mit dem Fachwort „Lösung“.
