@@ -144,27 +144,53 @@ blocks:
           szenen:
             - id: vorher
               name: { de: "Vor dem Verdünnen", en: "Before diluting" }
-              anordnung: geloest
+              anordnung: fluessig
               satz:
                 {
-                  de: "Im Ausschnitt sind 8 Oxonium-Ionen und 8 Chlorid-Ionen zwischen Wasser-Molekülen.",
-                  en: "The section holds 8 oxonium ions and 8 chloride ions between water molecules.",
+                  de: "Im Ausschnitt sind 4 Oxonium-Ionen und 4 Chlorid-Ionen zwischen Wasser-Molekülen.",
+                  en: "The section holds 4 oxonium ions and 4 chloride ions between water molecules.",
                 }
-              teilchen: [{ art: w, anzahl: 8 }, { art: h3o, anzahl: 8 }, { art: cl, anzahl: 8 }]
+              teilchen:
+                [
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                ]
             - id: nachher
               name: { de: "Nach dem Verdünnen", en: "After diluting" }
-              anordnung: geloest
+              anordnung: fluessig
               satz:
                 {
                   de: "Im gleich großen Ausschnitt ist nur noch je 1 Ion davon, der Rest ist Wasser. Das Bild ist kein Maßstab.",
                   en: "A section of the same size now holds only 1 ion of each kind, the rest is water. The picture is not to scale.",
                 }
-              teilchen: [{ art: w, anzahl: 18 }, { art: h3o, anzahl: 1 }, { art: cl, anzahl: 1 }]
+              teilchen:
+                [
+                  { art: w, anzahl: 8 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 8 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 8 },
+                ]
         nojs:
           de: |
-            Vor dem Verdünnen: Im Ausschnitt sind 8 Oxonium-Ionen und 8 Chlorid-Ionen zwischen Wasser-Molekülen. Nach dem Verdünnen: Im gleich großen Ausschnitt ist nur noch je 1 Ion davon, der Rest ist Wasser. Das Bild ist kein Maßstab.
+            Vor dem Verdünnen: Im Ausschnitt sind 4 Oxonium-Ionen und 4 Chlorid-Ionen zwischen Wasser-Molekülen. Nach dem Verdünnen: Im gleich großen Ausschnitt ist nur noch je 1 Ion davon, der Rest ist Wasser. Das Bild ist kein Maßstab.
           en: |
-            Before diluting: The section holds 8 oxonium ions and 8 chloride ions between water molecules. After diluting: A section of the same size now holds only 1 ion of each kind, the rest is water. The picture is not to scale.
+            Before diluting: The section holds 4 oxonium ions and 4 chloride ions between water molecules. After diluting: A section of the same size now holds only 1 ion of each kind, the rest is water. The picture is not to scale.
       - type: text
         text:
           de: |

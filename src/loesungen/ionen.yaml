@@ -49,8 +49,8 @@ blocks:
             zurueck: { de: Zurück, en: Back }
             weiter: { de: Nächster Schritt, en: Next step }
             sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
-            lampeAn: { de: Die Lampe leuchtet, en: The lamp is on }
-            lampeAus: { de: Die Lampe ist aus, en: The lamp is off }
+            lampeAn: { de: Lampe an, en: Lamp on }
+            lampeAus: { de: Lampe aus, en: Lamp off }
           schritte:
             - satz:
                 {
@@ -133,31 +133,68 @@ blocks:
           szenen:
             - id: sauer
               name: { de: "Salzsäure", en: "Hydrochloric acid" }
-              anordnung: geloest
+              anordnung: fluessig
               satz:
                 {
                   de: "Viele Oxonium-Ionen und Chlorid-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Hydroxid-Ionen fehlen im Bild.",
                   en: "Many oxonium ions and chloride ions between water molecules. The very few hydroxide ions are not drawn.",
                 }
-              teilchen: [{ art: w, anzahl: 10 }, { art: h3o, anzahl: 4 }, { art: cl, anzahl: 4 }]
+              teilchen:
+                [
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                ]
             - id: neutral
               name: { de: "Reines Wasser", en: "Pure water" }
-              anordnung: geloest
+              anordnung: fluessig
               satz:
                 {
                   de: "Fast nur Wasser-Moleküle, dazu gleich viele Oxonium-Ionen und Hydroxid-Ionen. In echt sind sie viel seltener.",
                   en: "Almost only water molecules, plus equal numbers of oxonium and hydroxide ions. In reality they are much rarer.",
                 }
-              teilchen: [{ art: w, anzahl: 14 }, { art: h3o, anzahl: 1 }, { art: oh, anzahl: 1 }]
+              teilchen:
+                [
+                  { art: w, anzahl: 6 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 6 },
+                  { art: oh, anzahl: 1 },
+                  { art: w, anzahl: 6 },
+                ]
             - id: alkalisch
               name: { de: "Natronlauge", en: "Sodium hydroxide solution" }
-              anordnung: geloest
+              anordnung: fluessig
               satz:
                 {
                   de: "Viele Hydroxid-Ionen und Natrium-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Oxonium-Ionen fehlen im Bild.",
                   en: "Many hydroxide ions and sodium ions between water molecules. The very few oxonium ions are not drawn.",
                 }
-              teilchen: [{ art: w, anzahl: 10 }, { art: na, anzahl: 4 }, { art: oh, anzahl: 4 }]
+              teilchen:
+                [
+                  { art: w, anzahl: 2 },
+                  { art: na, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: oh, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: na, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: oh, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: na, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: oh, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                ]
         nojs:
           de: |
             Salzsäure: Viele Oxonium-Ionen und Chlorid-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Hydroxid-Ionen fehlen im Bild. Reines Wasser: Fast nur Wasser-Moleküle, dazu gleich viele Oxonium-Ionen und Hydroxid-Ionen. In echt sind sie viel seltener. Natronlauge: Viele Hydroxid-Ionen und Natrium-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Oxonium-Ionen fehlen im Bild.
