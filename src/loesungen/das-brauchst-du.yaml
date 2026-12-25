@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Das brauchst du hier", en: "What you need here" }
+description:
+  de: Stoffe an Eigenschaften beschreiben und Atome, Ionen und Moleküle unterscheiden.
+  en: Describe substances by their properties and tell atoms, ions and molecules apart.
+recap: [chemie/stoffeigenschaften-beschreiben, chemie/atome-ionen-und-molekuele-unterscheiden]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        - Ich kann Stoffe an ihren Eigenschaften wie Farbe, Geruch, Härte und Dichte beschreiben.
+        - Ich kann Atome, Ionen und Moleküle unterscheiden und an Beispielen zeigen, aus welchen Teilchen ein Stoff besteht.
+
+        Ein **Atom** ist ein einzelnes, ungeladenes Teilchen. Ein **Molekül** besteht aus mehreren verbundenen Atomen, zum
+        Beispiel das Wasser-Molekül H₂O. Ein **Ion** ist ein geladenes Teilchen, zum Beispiel das Natrium-Ion Na⁺ oder das
+        Chlorid-Ion Cl⁻.
+      en: |
+        Can you do this already?
+
+        - I can describe substances by properties such as colour, smell, hardness and density.
+        - I can tell atoms, ions and molecules apart and show with examples which particles a substance consists of.
+
+        An **atom** is a single, uncharged particle. A **molecule** consists of several connected atoms, for example the
+        water molecule H₂O. An **ion** is a charged particle, for example the sodium ion Na⁺ or the chloride ion Cl⁻.
+  - type: self-test
+    question:
+      de: Welche Aussage beschreibt eine Eigenschaft, die du an einem Stoff beobachten kannst?
+      en: Which statement describes a property you can observe in a substance?
+    options:
+      - text: { de: Die Flüssigkeit ist gelb., en: The liquid is yellow. }
+        correct: true
+        info: { de: Die Farbe siehst du., en: You can see the colour. }
+      - text:
+          { de: Die Flüssigkeit steht seit gestern im Regal., en: The liquid has been on the shelf since yesterday. }
+        correct: false
+        info: { de: "Das sagt nichts über den Stoff.", en: "That says nothing about the substance." }
+  - type: self-test
+    question:
+      de: Welches Teilchen ist ein Ion?
+      en: Which particle is an ion?
+    options:
+      - text: { de: "H₂O", en: "H₂O" }
+        correct: false
+        info: { de: Das ist ein ungeladenes Molekül., en: This is an uncharged molecule. }
+      - text: { de: "Cl⁻", en: "Cl⁻" }
+        correct: true
+        info: { de: Die Ladung macht es zum Ion., en: The charge makes it an ion. }

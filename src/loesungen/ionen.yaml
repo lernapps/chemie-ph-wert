@@ -1,0 +1,412 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Ionen in Lösungen", en: "Ions in solutions" }
+description:
+  {
+    de: "Saure Lösungen enthalten Oxonium-Ionen, alkalische Hydroxid-Ionen.",
+    en: "Acidic solutions contain oxonium ions, alkaline ones hydroxide ions.",
+  }
+competencies: [ionen-in-sauren-und-alkalischen-loesungen]
+blocks:
+  - type: section
+    id: versuch
+    title: { de: "Das siehst du", en: "What you see" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Im Labor stehen drei Gläser: Zuckerwasser, Salzsäure und Natronlauge. Alle drei sehen aus wie Wasser.
+            Ein Prüfgerät mit einer Lampe hilft weiter. Fließt Strom durch die Flüssigkeit, leuchtet die Lampe.
+            Was steckt in den Gläsern?
+          en: |
+            In the lab there are three glasses: sugar water, hydrochloric acid and sodium hydroxide solution.
+            All three look like water. A tester with a lamp helps.
+            If a current flows through the liquid, the lamp lights up.
+            What is in the glasses?
+      - type: single-choice
+        id: vermutung-lampe
+        text:
+          { de: "Bei welcher Flüssigkeit leuchtet die Lampe nicht?", en: "For which liquid does the lamp stay dark?" }
+        options:
+          - text: { de: "Zuckerwasser", en: "sugar water" }
+            correct: true
+            info:
+              {
+                de: "Was macht die Lampe bei Zuckerwasser? Prüfe das im Versuch.",
+                en: "What does the lamp do in sugar water? Check in the experiment.",
+              }
+          - text: { de: "Salzsäure", en: "hydrochloric acid" }
+            correct: false
+            info:
+              {
+                de: "Was macht die Lampe bei Salzsäure? Prüfe das im Versuch.",
+                en: "What does the lamp do in hydrochloric acid? Check in the experiment.",
+              }
+          - text: { de: "Natronlauge", en: "sodium hydroxide solution" }
+            correct: false
+            info:
+              {
+                de: "Was macht die Lampe bei Natronlauge? Prüfe das im Versuch.",
+                en: "What does the lamp do in sodium hydroxide solution? Check in the experiment.",
+              }
+        explanation:
+          {
+            de: "Sieh im Versuch nach, wann die Lampe leuchtet.",
+            en: "Watch in the experiment when the lamp lights up.",
+          }
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [leitfaehigkeit]
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              {
+                de: "Ein Becherglas mit Prüfgerät für Strom. Was man sieht, steht im Satz darunter.",
+                en: "A beaker with a conductivity tester. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            lampeAn: { de: Lampe an, en: Lamp on }
+            lampeAus: { de: Lampe aus, en: Lamp off }
+          schritte:
+            - satz:
+                {
+                  de: "Im Glas ist Zuckerwasser. Das Prüfgerät mit der Lampe taucht ein, die Lampe bleibt aus.",
+                  en: "The glass holds sugar water. The tester with the lamp dips in and the lamp stays off.",
+                }
+              inhalt: { fluessig: 0.7, farbe: farblos }
+              stand: { lampe: false }
+            - satz:
+                {
+                  de: "Neues Glas mit Salzsäure. Die Lampe leuchtet.",
+                  en: "A new glass with hydrochloric acid. The lamp lights up.",
+                }
+              inhalt: { fluessig: 0.7, farbe: farblos }
+              stand: { lampe: true }
+            - satz:
+                {
+                  de: "Neues Glas mit Natronlauge. Die Lampe leuchtet.",
+                  en: "A new glass with sodium hydroxide solution. The lamp lights up.",
+                }
+              inhalt: { fluessig: 0.7, farbe: farblos }
+              stand: { lampe: true }
+        nojs:
+          {
+            de: "Versuch mit Schutzbrille. Die Lampe bleibt bei Zuckerwasser aus und leuchtet bei Salzsäure und bei Natronlauge.",
+            en: "Experiment with safety goggles. The lamp stays off in sugar water and lights up in hydrochloric acid and in sodium hydroxide solution.",
+          }
+  - type: section
+    id: erklaerung
+    title: { de: "So erklärst du es", en: "How to explain it" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Salzsäure ist eine saure Lösung. Natronlauge ist eine alkalische Lösung. Alkalisch ist das Gegenstück zu sauer.
+
+            Strom fließt durch eine Lösung, wenn geladene Teilchen darin wandern. Salzsäure und Natronlauge enthalten also viele **Ionen**,
+            Zuckerwasser fast keine. Im Teilchenbild sähe es fast wie reines Wasser aus, nur mit Zucker-Molekülen
+            dazwischen. Schalte zwischen Salzsäure, reinem Wasser und Natronlauge um: Welche Ionen siehst du, und von welchem
+            mehr? Das Bild ist kein Maßstab.
+            Die Namen im Bild werden darunter erklärt.
+          en: |
+            Hydrochloric acid is an acidic solution. Sodium hydroxide solution is an alkaline solution. Alkaline is the counterpart of acidic.
+
+            A current flows through a solution when charged particles move in it. So hydrochloric acid and sodium hydroxide solution
+            contain many **ions**, sugar water hardly any. In a particle picture it would look almost like pure water, just with sugar molecules
+            in between. Switch between hydrochloric acid, pure water and sodium hydroxide solution: which ions do you see,
+            and which are there more of? The picture is not to scale.
+            The names in the picture are explained below it.
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: ion
+          texte:
+            ebene: { de: Teilchen, en: Particles }
+            wahl: { de: Lösung, en: Solution }
+            pause: { de: Pause, en: Pause }
+            weiter: { de: Bewegen, en: Move }
+          arten:
+            - id: w
+              name: { de: "Wasser-Molekül", en: "water molecule" }
+              kugeln:
+                [
+                  { symbol: { de: H, en: H }, x: -18, y: 13 },
+                  { symbol: { de: H, en: H }, x: 18, y: 13 },
+                  { symbol: { de: O, en: O }, x: 0, y: 0 },
+                ]
+            - id: h3o
+              name: { de: "Oxonium-Ion", en: "oxonium ion" }
+              ladung: 1
+              kugeln:
+                [
+                  { symbol: { de: H, en: H }, x: -18, y: 13 },
+                  { symbol: { de: H, en: H }, x: 18, y: 13 },
+                  { symbol: { de: H, en: H }, x: 0, y: -20 },
+                  { symbol: { de: O, en: O }, x: 0, y: 0 },
+                ]
+            - id: oh
+              name: { de: "Hydroxid-Ion", en: "hydroxide ion" }
+              ladung: -1
+              kugeln: [{ symbol: { de: H, en: H }, x: 18, y: 0 }, { symbol: { de: O, en: O }, x: 0, y: 0 }]
+            - id: cl
+              name: { de: "Chlorid-Ion", en: "chloride ion" }
+              ladung: -1
+              kugeln: [{ symbol: { de: Cl, en: Cl }, x: 0, y: 0 }]
+            - id: na
+              name: { de: "Natrium-Ion", en: "sodium ion" }
+              ladung: 1
+              kugeln: [{ symbol: { de: Na, en: Na }, x: 0, y: 0 }]
+          szenen:
+            - id: sauer
+              name: { de: "Salzsäure", en: "Hydrochloric acid" }
+              anordnung: fluessig
+              satz:
+                {
+                  de: "Viele Oxonium-Ionen und Chlorid-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Hydroxid-Ionen fehlen im Bild.",
+                  en: "Many oxonium ions and chloride ions between water molecules. The very few hydroxide ions are not drawn.",
+                }
+              teilchen:
+                [
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: cl, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                ]
+            - id: neutral
+              name: { de: "Reines Wasser", en: "Pure water" }
+              anordnung: fluessig
+              satz:
+                {
+                  de: "Fast nur Wasser-Moleküle, dazu gleich viele Oxonium-Ionen und Hydroxid-Ionen. In echt sind sie viel seltener.",
+                  en: "Almost only water molecules, plus equal numbers of oxonium and hydroxide ions. In reality they are much rarer.",
+                }
+              teilchen:
+                [
+                  { art: w, anzahl: 6 },
+                  { art: h3o, anzahl: 1 },
+                  { art: w, anzahl: 6 },
+                  { art: oh, anzahl: 1 },
+                  { art: w, anzahl: 6 },
+                ]
+            - id: alkalisch
+              name: { de: "Natronlauge", en: "Sodium hydroxide solution" }
+              anordnung: fluessig
+              satz:
+                {
+                  de: "Viele Hydroxid-Ionen und Natrium-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Oxonium-Ionen fehlen im Bild.",
+                  en: "Many hydroxide ions and sodium ions between water molecules. The very few oxonium ions are not drawn.",
+                }
+              teilchen:
+                [
+                  { art: w, anzahl: 2 },
+                  { art: na, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: oh, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: na, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: oh, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: na, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                  { art: oh, anzahl: 1 },
+                  { art: w, anzahl: 2 },
+                ]
+        nojs:
+          de: |
+            Salzsäure: Viele Oxonium-Ionen und Chlorid-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Hydroxid-Ionen fehlen im Bild. Reines Wasser: Fast nur Wasser-Moleküle, dazu gleich viele Oxonium-Ionen und Hydroxid-Ionen. In echt sind sie viel seltener. Natronlauge: Viele Hydroxid-Ionen und Natrium-Ionen zwischen Wasser-Molekülen. Die sehr wenigen Oxonium-Ionen fehlen im Bild.
+          en: |
+            Hydrochloric acid: Many oxonium ions and chloride ions between water molecules. The very few hydroxide ions are not drawn. Pure water: Almost only water molecules, plus equal numbers of oxonium and hydroxide ions. In reality they are much rarer. Sodium hydroxide solution: Many hydroxide ions and sodium ions between water molecules. The very few oxonium ions are not drawn.
+      - type: definition
+        term: { de: "Ion", en: "Ion" }
+        explanation: { de: "Ein geladenes Teilchen.", en: "A charged particle." }
+      - type: definition
+        term: { de: "Oxonium-Ion (H₃O⁺)", en: "Oxonium ion (H₃O⁺)" }
+        explanation:
+          {
+            de: "Ein Wasser-Molekül mit einem Wasserstoff-Ion mehr, also einem Wasserstoff-Atom ohne sein Elektron. Saure Lösungen enthalten mehr davon als reines Wasser.",
+            en: "A water molecule with one extra hydrogen ion, that is, a hydrogen atom without its electron. Acidic solutions contain more of them than pure water.",
+          }
+      - type: definition
+        term: { de: "Hydroxid-Ion (OH⁻)", en: "Hydroxide ion (OH⁻)" }
+        explanation:
+          {
+            de: "Ein negativ geladenes Teilchen aus O und H. Alkalische Lösungen enthalten mehr davon als reines Wasser.",
+            en: "A negatively charged particle of O and H. Alkaline solutions contain more of them than pure water.",
+          }
+      - type: text
+        text:
+          de: |
+            Chlorwasserstoff (HCl) ist ein Gas. Als Formel: Aus HCl und Wasser entstehen Ionen. So bildet sich Salzsäure.
+
+            Natriumhydroxid (NaOH) ist ein weißer Feststoff. Darin stecken schon Ionen. Im Wasser trennen sie sich. So entsteht Natronlauge.
+          en: |
+            Hydrogen chloride (HCl) is a gas. As a formula: HCl and water form ions. This gives hydrochloric acid.
+
+            Sodium hydroxide (NaOH) is a white solid. It already consists of ions. In water they separate. This gives sodium hydroxide solution.
+      - type: formula
+        formula: '\ce{HCl + H2O -> H3O+ + Cl-}'
+      - type: formula
+        formula: '\ce{NaOH -> Na+ + OH-}'
+      - type: text
+        text:
+          de: |
+            **Sauer:** mehr Oxonium-Ionen als Hydroxid-Ionen. **Alkalisch:** mehr Hydroxid-Ionen als Oxonium-Ionen.
+            **Neutral:** gleich viele. Die Lampe zeigt jede Art von Ionen, auch Chlorid- und Natrium-Ionen.
+          en: |
+            **Acidic:** more oxonium ions than hydroxide ions. **Alkaline:** more hydroxide ions than oxonium ions.
+            **Neutral:** equally many. The lamp shows any kind of ion, chloride and sodium ions too.
+      - type: definition
+        term: { de: "Base", en: "Base" }
+        explanation:
+          {
+            de: "Ein Teilchen, das ein Wasserstoff-Ion aufnehmen kann. Das Hydroxid-Ion ist eine: Nimmt es eines auf, wird es zum Wasser-Molekül. Alkalische Lösungen enthalten also diese Base.",
+            en: "A particle that can take up a hydrogen ion. The hydroxide ion is one: when it takes one up, it becomes a water molecule. So alkaline solutions contain this base.",
+          }
+  - type: section
+    id: uebung
+    title: { de: "Übung", en: "Practice" }
+    blocks:
+      - type: matching
+        id: teilchen-zuordnen
+        text:
+          {
+            de: "Ein winziger Ausschnitt jeder Probe wurde gezählt (Zahlen ausgedacht). Ordne zu.",
+            en: "A tiny part of each sample was counted (made-up numbers). Match them.",
+          }
+        pairs:
+          - left: { de: "200 H₃O⁺ und 2 OH⁻", en: "200 H₃O⁺ and 2 OH⁻" }
+            right: { de: sauer, en: acidic }
+          - left: { de: "20 H₃O⁺ und 20 OH⁻", en: "20 H₃O⁺ and 20 OH⁻" }
+            right: { de: neutral, en: neutral }
+          - left: { de: "5 H₃O⁺ und 80 OH⁻", en: "5 H₃O⁺ and 80 OH⁻" }
+            right: { de: alkalisch, en: alkaline }
+        hint:
+          {
+            de: "Vergleiche in jeder Probe die beiden Zahlen miteinander, nicht mit den anderen Proben.",
+            en: "In each sample compare the two numbers with each other, not with the other samples.",
+          }
+        explanation:
+          {
+            de: "Es zählt, welches Ion in der Probe überwiegt, nicht, wie viele es insgesamt sind.",
+            en: "What matters is which ion predominates in the sample, not how many there are in total.",
+          }
+      - type: true-false
+        id: reines-wasser
+        text: { de: "Reines Wasser enthält keine Ionen.", en: "Pure water contains no ions." }
+        answer: false
+        hint:
+          {
+            de: "Schalte im Bild im Abschnitt „So erklärst du es“ auf reines Wasser.",
+            en: "In the section “How to explain it”, switch the picture to pure water.",
+          }
+        explanation:
+          {
+            de: "Auch reines Wasser enthält beide Ionen, gleich viele und sehr wenige. Für die Lampe reicht das nicht.",
+            en: "Pure water contains both ions too, equally many and very few. That is not enough for the lamp.",
+          }
+      - type: multiple-choice
+        id: salzsaeure-inhalt
+        text:
+          {
+            de: "Was ist in Salzsäure? Wähle alles Passende.",
+            en: "What is in hydrochloric acid? Choose all that apply.",
+          }
+        options:
+          - text: { de: "Wasser-Moleküle", en: "water molecules" }
+            correct: true
+            info: { de: "Sie sind die größte Gruppe.", en: "They are the largest group." }
+          - text: { de: "viele ganze HCl-Moleküle", en: "many whole HCl molecules" }
+            correct: false
+            info:
+              {
+                de: "Sieh dir die Formel im Abschnitt „So erklärst du es“ an: Was entsteht aus HCl und Wasser?",
+                en: "Look at the formula in the section “How to explain it”: what forms from HCl and water?",
+              }
+          - text: { de: "Oxonium-Ionen", en: "oxonium ions" }
+            correct: true
+            info: { de: "Sie machen die Lösung sauer.", en: "They make the solution acidic." }
+          - text: { de: "Chlorid-Ionen", en: "chloride ions" }
+            correct: true
+            info:
+              { de: "Sie entstehen zusammen mit den Oxonium-Ionen.", en: "They form together with the oxonium ions." }
+          - text: { de: "Luft zwischen den Teilchen", en: "air between the particles" }
+            correct: false
+            info:
+              {
+                de: "Zwischen Teilchen ist nichts, auch keine Luft.",
+                en: "There is nothing between particles, not even air.",
+              }
+          - text: { de: "sehr wenige Hydroxid-Ionen", en: "very few hydroxide ions" }
+            correct: true
+            info:
+              {
+                de: "Sie stammen aus dem Wasser und sind auch in sauren Lösungen da.",
+                en: "They come from the water and are present in acidic solutions too.",
+              }
+        explanation:
+          {
+            de: "Salzsäure besteht vor allem aus Wasser; aus HCl und Wasser sind Ionen entstanden.",
+            en: "Hydrochloric acid is mostly water; HCl and water have formed ions.",
+          }
+      - type: single-choice
+        id: lampe-salzwasser
+        text:
+          {
+            de: "Bei Kochsalzlösung (Natriumchlorid in Wasser) leuchtet die Lampe auch. Ist die Lösung sauer?",
+            en: "With common salt solution (sodium chloride in water) the lamp lights up too. Is the solution acidic?",
+          }
+        options:
+          - text: { de: "ja, weil sie Strom leitet", en: "yes, because it conducts" }
+            correct: false
+            info:
+              {
+                de: "Auch die Natronlauge leitet, und sie ist nicht sauer.",
+                en: "Sodium hydroxide solution conducts too, and it is not acidic.",
+              }
+          - text: { de: "ja, weil Salz salzig schmeckt", en: "yes, because salt tastes salty" }
+            correct: false
+            info:
+              {
+                de: "Geschmack ist keine Probe. Im Labor kostest du nie.",
+                en: "Taste is no test. In the lab you never taste.",
+              }
+          - text:
+              {
+                de: "nein, dafür müssten die Oxonium-Ionen überwiegen",
+                en: "no, for that oxonium ions would have to predominate",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Lampe zeigt nur, dass Ionen da sind, nicht welche.",
+                en: "The lamp only shows that there are ions, not which ones.",
+              }
+          - text: { de: "nein, weil sie gar keine Ionen enthält", en: "no, because it contains no ions at all" }
+            correct: false
+            info: { de: "Ohne Ionen bliebe die Lampe aus.", en: "Without ions the lamp would stay off." }
+        explanation:
+          {
+            de: "Leiten heißt: Ionen sind da. Sauer heißt: Oxonium-Ionen überwiegen.",
+            en: "Conducting means there are ions. Acidic means oxonium ions predominate.",
+          }
+      - type: text
+        text:
+          de: |
+            Du kennst jetzt die Ionen hinter sauer und alkalisch. Was passiert mit ihnen, wenn Wasser dazukommt?
+          en: |
+            You now know the ions behind acidic and alkaline. What happens to them when water is added?
